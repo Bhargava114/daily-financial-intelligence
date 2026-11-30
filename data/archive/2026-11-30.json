@@ -1,0 +1,376 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T18:55:19.104517+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 12,
+    "actions": 12,
+    "candidates": 176,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "BoJ Governor Ueda signaled possible policy tightening, raising yen expectations and adding pressure on INR via capital flows.",
+    "RBI announced a 23,000 cr auction of 7.06% 2041 bonds, likely lifting G‑sec yields and attracting FII inflows.",
+    "Hurricane Isaias threatens Gulf Coast production, supporting Brent crude and raising India’s import bill.",
+    "RBI released Q2 house‑price index (+1.9% YoY), indicating modest real‑estate demand and potential credit risk for banks.",
+    "RBI’s weighted average lending rate on rupee loans rose to 9.06%, squeezing bank margins and influencing Nifty banking stocks."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "b3363414496b",
+      "bucket": "global",
+      "headline": "BoJ Governor Ueda signals possible policy tightening amid wage‑growth concerns",
+      "what_happened": "In a speech in Nagoya, Governor Kazuo Ueda warned that rising wages could fuel inflation, hinting at a future rate hike or reduction of YCC adjustments.",
+      "why_it_matters": "Tighter Japanese policy could strengthen the yen, affect carry‑trade dynamics, and indirectly influence INR and FII flows into India.",
+      "action": "Watch yen‑INR cross‑rates and adjust currency‑hedge ratios for overseas exposure.",
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 7,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+        "published": "2026-11-30T01:05:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "04676ddfe7f5",
+      "bucket": "global",
+      "headline": "BoJ publishes schedule for outright JGB purchases (Oct‑Dec 2026)",
+      "what_happened": "The Bank of Japan released its competitive‑auction schedule for outright purchases of Japanese Government Bonds for the October‑December 2026 period.",
+      "why_it_matters": "Increased JGB buying can lower Japanese yields, affect global yield curves and the USD/JPY carry, which in turn influences investor allocation to Indian bonds.",
+      "action": "Assess relative value of Indian 10Y versus JGB yields for duration positioning.",
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 7,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+        "published": "2026-11-30T08:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "20c781ab0919",
+      "bucket": "global",
+      "headline": "RBI issues new directions for call, notice and term‑money markets",
+      "what_happened": "The RBI released updated operational guidelines for the call, notice and term‑money markets, affecting the mechanics of short‑term funding.",
+      "why_it_matters": "Changes to short‑term money‑market operations can shift repo and MIBOR rates, influencing liquidity conditions for banks and the pricing of short‑duration Indian debt.",
+      "action": "Check alignment of fund‑manager cash‑management rules with the new RBI directives.",
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 6,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+        "published": "2026-11-30T13:24:09.677719+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "eb6d1752861b",
+      "bucket": "india_economy",
+      "headline": "RBI to auction ₹36,000 cr of dated government securities, including ₹23,000 cr of 7.06% 2041 bonds",
+      "what_happened": "The Reserve Bank of India announced a re‑issue auction of two dated securities, totalling ₹36 bn, with the larger tranche being a 7.06% bond due 2041.",
+      "why_it_matters": "The supply of a long‑dated 7.06% bond will push India 10Y G‑sec yields higher and may draw FII inflows seeking yield, influencing the INR and equity valuations.",
+      "action": "Watch auction pricing and subsequent yield movement; revisit duration positioning in the G‑sec curve.",
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083",
+        "published": "2026-11-30T13:24:10.648907+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e1addb137acd",
+      "bucket": "india_economy",
+      "headline": "Weighted average lending rate on rupee loans climbs to 9.06% in November",
+      "what_happened": "RBI’s November data shows the weighted average lending rate (WALR) on outstanding rupee loans of scheduled commercial banks increased to 9.06%.",
+      "why_it_matters": "Rising loan rates compress bank net interest margins and can pressure banking‑sector equities while also affecting credit‑costs for corporates.",
+      "action": "Re‑assess banking stock exposure and check sensitivity of corporate borrowers to higher funding costs.",
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 6,
+        "market": 6,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
+        "published": "2026-11-30T13:24:10.649161+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4756b2ff62ca",
+      "bucket": "india_economy",
+      "headline": "RBI Q2 House Price Index rises 1.9% YoY, signaling modest real‑estate demand",
+      "what_happened": "The RBI released the All‑India House Price Index for Q2‑2026/27, showing a 1.9% year‑on‑year increase across 18 major cities.",
+      "why_it_matters": "Higher house prices support mortgage‑linked loan growth but also raise credit‑risk exposure for banks; the data feeds into real‑estate sector weightings in the Nifty.",
+      "action": "Monitor bank loan‑to‑value ratios and credit‑risk metrics for housing‑related exposure.",
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 5,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079",
+        "published": "2026-11-30T13:24:10.649244+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "9e8c9b6c84fb",
+      "bucket": "india_economy",
+      "headline": "RBI reports private corporate sector performance for Q2‑2026/27",
+      "what_happened": "The RBI published a summary of quarterly financial results for 3,346 listed non‑government, non‑financial companies, covering Q2‑2026/27.",
+      "why_it_matters": "Sector‑wide profit and revenue trends signal credit‑quality outlook for corporate bonds and inform expectations for G‑sec yield spreads.",
+      "action": "Update credit‑risk models for corporate bond portfolios based on the disclosed earnings trends.",
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 5,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64077",
+        "published": "2026-11-30T13:24:10.649577+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "a9e2a6681064",
+      "bucket": "india_economy",
+      "headline": "India’s international trade in services grew 9.1% YoY in October 2026",
+      "what_happened": "RBI released October 2026 data showing exports of services rose 9.1% YoY, while imports fell 0.9% YoY.",
+      "why_it_matters": "Strong services exports improve the current‑account balance, support rupee stability and can attract foreign portfolio inflows into service‑oriented equities.",
+      "action": "Track FX hedging requirements for export‑linked clients and consider overweighting high‑export‑exposure equities.",
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 5,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
+        "published": "2026-11-30T13:24:10.649015+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "65a842a08c07",
+      "bucket": "markets",
+      "headline": "Hurricane Isaias threatens Gulf Coast crude production, supporting Brent prices",
+      "what_happened": "The U.S. National Oceanic and Atmospheric Administration expects Hurricane Isaias to make landfall on the Gulf Coast, risking significant shutdowns of oil infrastructure.",
+      "why_it_matters": "Potential supply disruptions lift Brent crude, increasing India’s import bill and pressuring the INR; higher oil prices also affect inflation expectations and commodity‑linked equities.",
+      "action": "Monitor Brent futures and hedge oil exposure for clients with large import‑heavy positions.",
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 6,
+        "market": 8,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "US EIA (energy)",
+        "tier": "data",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68284",
+        "published": "2026-11-30T13:24:10.632391+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "d50163b6696d",
+      "bucket": "markets",
+      "headline": "SEBI clarifies FPI participation rules for exchange‑traded commodity derivatives",
+      "what_happened": "SEBI issued a clarification allowing foreign portfolio investors to participate in ETCDs under defined eligibility and reporting norms.",
+      "why_it_matters": "Eased FPI access can boost liquidity in Indian commodity derivatives, affecting price discovery for crude, gold and other metals that feed into portfolio allocation decisions.",
+      "action": "Review commodity‑derivative exposure limits for FPI‑linked mandates.",
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 7,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+        "published": "2026-11-30T13:24:09.435686+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e2e31b92302b",
+      "bucket": "markets",
+      "headline": "SEBI advises against reliance on grey‑market premiums for upcoming IPO pricing",
+      "what_happened": "SEBI released an advisory warning market participants that unregulated pre‑listing premiums (grey‑market premiums) are not a reliable indicator for IPO pricing.",
+      "why_it_matters": "Investors may temper expectations on IPO valuation, reducing speculative demand that can temporarily lift the Nifty’s base‑stock component.",
+      "action": "Adjust short‑term Nifty exposure around upcoming high‑profile IPOs.",
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 5,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html",
+        "published": "2026-11-30T13:24:09.436225+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "008d199759bf",
+      "bucket": "ca_work",
+      "headline": "RBI releases 2026 guidelines for licensing and classification of urban co‑operative banks",
+      "what_happened": "The RBI issued new regulatory guidelines governing the licensing, scheduling and classification of urban co‑operative banks for 2026.",
+      "why_it_matters": "The revised framework may affect the compliance workload for CA clients operating co‑ops and could influence their funding costs and risk‑weighting under Basel norms.",
+      "action": "Inform co‑operative‑bank clients of the new classification criteria and update audit checklists.",
+      "priority": 4,
+      "scores": {
+        "ca": 5,
+        "business": 3,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+        "published": "2026-11-30T13:24:09.677554+00:00"
+      },
+      "also_reported_by": [
+        "RBI",
+        "RBI Notifications"
+      ]
+    }
+  ]
+}
