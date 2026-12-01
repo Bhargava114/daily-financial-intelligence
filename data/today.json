@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T18:55:19.104517+05:30",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T02:23:36.277196+05:30",
   "scoring": "groq",
   "stats": {
-    "items": 12,
-    "actions": 12,
-    "candidates": 176,
+    "items": 9,
+    "actions": 0,
+    "candidates": 190,
     "sources_ok": 24,
     "sources_failed": 5,
     "sources_blocked": 10
   },
   "five_minutes": [
-    "BoJ Governor Ueda signaled possible policy tightening, raising yen expectations and adding pressure on INR via capital flows.",
-    "RBI announced a 23,000 cr auction of 7.06% 2041 bonds, likely lifting G‑sec yields and attracting FII inflows.",
-    "Hurricane Isaias threatens Gulf Coast production, supporting Brent crude and raising India’s import bill.",
-    "RBI released Q2 house‑price index (+1.9% YoY), indicating modest real‑estate demand and potential credit risk for banks.",
-    "RBI’s weighted average lending rate on rupee loans rose to 9.06%, squeezing bank margins and influencing Nifty banking stocks."
+    "RBI's Q2 balance of payments shows a $19.2bn current‑account deficit (2% of GDP), widening the external gap and pressuring INR and FII flows.",
+    "FX‑reserve variation data reveal net capital inflows offsetting a higher import bill, underscoring RBI's capacity to intervene in the forex market.",
+    "RBI will run a ₹1 cr overnight variable‑rate repo auction on Dec 2, signalling near‑term liquidity tightening and keeping short‑term money‑market rates near 5.7%.",
+    "State‑government bond re‑issues at ~7.5% attracted strong demand, bolstering the 10‑yr G‑sec yield floor and supporting sovereign bond valuations.",
+    "Call‑money rates held at 5.72% on Nov 30, indicating tight short‑term funding and likely pressure on corporate borrowing costs."
   ],
   "theses": [
     {
@@ -68,293 +68,224 @@
   ],
   "items": [
     {
-      "id": "b3363414496b",
-      "bucket": "global",
-      "headline": "BoJ Governor Ueda signals possible policy tightening amid wage‑growth concerns",
-      "what_happened": "In a speech in Nagoya, Governor Kazuo Ueda warned that rising wages could fuel inflation, hinting at a future rate hike or reduction of YCC adjustments.",
-      "why_it_matters": "Tighter Japanese policy could strengthen the yen, affect carry‑trade dynamics, and indirectly influence INR and FII flows into India.",
-      "action": "Watch yen‑INR cross‑rates and adjust currency‑hedge ratios for overseas exposure.",
-      "priority": 9,
-      "scores": {
-        "ca": 0,
-        "business": 3,
-        "market": 7,
-        "global": 4
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Bank of Japan",
-        "tier": "primary",
-        "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
-        "published": "2026-11-30T01:05:00+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "04676ddfe7f5",
-      "bucket": "global",
-      "headline": "BoJ publishes schedule for outright JGB purchases (Oct‑Dec 2026)",
-      "what_happened": "The Bank of Japan released its competitive‑auction schedule for outright purchases of Japanese Government Bonds for the October‑December 2026 period.",
-      "why_it_matters": "Increased JGB buying can lower Japanese yields, affect global yield curves and the USD/JPY carry, which in turn influences investor allocation to Indian bonds.",
-      "action": "Assess relative value of Indian 10Y versus JGB yields for duration positioning.",
+      "id": "f0ef27c47abe",
+      "bucket": "india_economy",
+      "headline": "RBI data show FX‑reserve changes driven by net capital inflows offset by a larger import bill",
+      "what_happened": "RBI released a table detailing sources of variation in foreign‑exchange reserves for April‑September 2026.",
+      "why_it_matters": "The figures highlight that reserve growth stems mainly from capital account inflows, while a widening trade deficit drags on reserves, informing expectations of future RBI forex interventions and INR pressure.",
+      "action": null,
       "priority": 8,
       "scores": {
         "ca": 0,
-        "business": 2,
-        "market": 7,
-        "global": 5
+        "business": 1,
+        "market": 0,
+        "global": 0
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "Bank of Japan",
+        "name": "RBI",
         "tier": "primary",
-        "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
-        "published": "2026-11-30T08:00:00+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+        "published": "2026-12-01T20:52:50.078678+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times · Economy"
+      ]
+    },
+    {
+      "id": "36525cc959b4",
+      "bucket": "india_economy",
+      "headline": "Q2 balance‑of‑payments shows $19.2bn current‑account deficit (2% of GDP)",
+      "what_happened": "Preliminary BoP data for July‑September 2026 reveal a current‑account gap of $19.2bn, equivalent to 2% of GDP.",
+      "why_it_matters": "A sizable deficit raises external financing needs, potentially weighing on the INR and influencing FII/FPI flows, while also affecting sovereign yield expectations and fiscal policy focus.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+        "published": "2026-12-01T20:52:50.078535+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "20c781ab0919",
-      "bucket": "global",
-      "headline": "RBI issues new directions for call, notice and term‑money markets",
-      "what_happened": "The RBI released updated operational guidelines for the call, notice and term‑money markets, affecting the mechanics of short‑term funding.",
-      "why_it_matters": "Changes to short‑term money‑market operations can shift repo and MIBOR rates, influencing liquidity conditions for banks and the pricing of short‑duration Indian debt.",
-      "action": "Check alignment of fund‑manager cash‑management rules with the new RBI directives.",
-      "priority": 7,
+      "id": "b6119ad46a86",
+      "bucket": "india_economy",
+      "headline": "RBI Digital Payments Index climbs to 536.85 in March 2026",
+      "what_happened": "The RBI‑DPI for March 2026 reached 536.85, up from 516.76 in September 2025.",
+      "why_it_matters": "Rising DPI reflects faster adoption of digital payments, supporting fintech growth and potentially improving the efficiency of monetary transmission through reduced cash usage.",
+      "action": null,
+      "priority": 5,
       "scores": {
         "ca": 0,
-        "business": 3,
-        "market": 6,
-        "global": 2
+        "business": 1,
+        "market": 0,
+        "global": 0
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+        "published": "2026-12-01T20:52:50.079530+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "008d199759bf",
+      "bucket": "india_economy",
+      "headline": "RBI issues new licensing and classification guidelines for urban co‑operative banks",
+      "what_happened": "Guidelines released on Nov 30, 2026 set eligibility, application procedures, and regulatory classification for urban co‑operative banks.",
+      "why_it_matters": "Enhanced regulatory standards may constrain expansion of UCBs, influencing rural credit supply and the broader banking sector's risk profile.",
+      "action": null,
+      "priority": 4,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
         "name": "RBI Notifications",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
-        "published": "2026-11-30T13:24:09.677719+00:00"
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+        "published": "2026-12-01T20:52:50.383148+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "2eb196528356",
+      "bucket": "markets",
+      "headline": "RBI adds ₹1 cr of short‑term liquidity via overnight variable‑rate repo auction on Dec 2",
+      "what_happened": "RBI announced a Variable Rate Repo (VRR) auction of ₹1 cr for one‑day tenor on Dec 2, 2026.",
+      "why_it_matters": "The auction signals RBI's view that near‑term liquidity is tight, helping anchor short‑term money‑market rates near 5.7% and influencing funding costs for banks and corporates. It may also modestly support the INR by absorbing excess demand for dollars.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+        "published": "2026-12-01T20:52:50.078259+00:00"
       },
       "also_reported_by": [
         "RBI"
       ]
     },
     {
-      "id": "eb6d1752861b",
-      "bucket": "india_economy",
-      "headline": "RBI to auction ₹36,000 cr of dated government securities, including ₹23,000 cr of 7.06% 2041 bonds",
-      "what_happened": "The Reserve Bank of India announced a re‑issue auction of two dated securities, totalling ₹36 bn, with the larger tranche being a 7.06% bond due 2041.",
-      "why_it_matters": "The supply of a long‑dated 7.06% bond will push India 10Y G‑sec yields higher and may draw FII inflows seeking yield, influencing the INR and equity valuations.",
-      "action": "Watch auction pricing and subsequent yield movement; revisit duration positioning in the G‑sec curve.",
-      "priority": 9,
-      "scores": {
-        "ca": 0,
-        "business": 0,
-        "market": 7,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083",
-        "published": "2026-11-30T13:24:10.648907+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "e1addb137acd",
-      "bucket": "india_economy",
-      "headline": "Weighted average lending rate on rupee loans climbs to 9.06% in November",
-      "what_happened": "RBI’s November data shows the weighted average lending rate (WALR) on outstanding rupee loans of scheduled commercial banks increased to 9.06%.",
-      "why_it_matters": "Rising loan rates compress bank net interest margins and can pressure banking‑sector equities while also affecting credit‑costs for corporates.",
-      "action": "Re‑assess banking stock exposure and check sensitivity of corporate borrowers to higher funding costs.",
-      "priority": 8,
-      "scores": {
-        "ca": 0,
-        "business": 6,
-        "market": 6,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
-        "published": "2026-11-30T13:24:10.649161+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "4756b2ff62ca",
-      "bucket": "india_economy",
-      "headline": "RBI Q2 House Price Index rises 1.9% YoY, signaling modest real‑estate demand",
-      "what_happened": "The RBI released the All‑India House Price Index for Q2‑2026/27, showing a 1.9% year‑on‑year increase across 18 major cities.",
-      "why_it_matters": "Higher house prices support mortgage‑linked loan growth but also raise credit‑risk exposure for banks; the data feeds into real‑estate sector weightings in the Nifty.",
-      "action": "Monitor bank loan‑to‑value ratios and credit‑risk metrics for housing‑related exposure.",
-      "priority": 6,
-      "scores": {
-        "ca": 0,
-        "business": 5,
-        "market": 5,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079",
-        "published": "2026-11-30T13:24:10.649244+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "9e8c9b6c84fb",
-      "bucket": "india_economy",
-      "headline": "RBI reports private corporate sector performance for Q2‑2026/27",
-      "what_happened": "The RBI published a summary of quarterly financial results for 3,346 listed non‑government, non‑financial companies, covering Q2‑2026/27.",
-      "why_it_matters": "Sector‑wide profit and revenue trends signal credit‑quality outlook for corporate bonds and inform expectations for G‑sec yield spreads.",
-      "action": "Update credit‑risk models for corporate bond portfolios based on the disclosed earnings trends.",
-      "priority": 6,
-      "scores": {
-        "ca": 0,
-        "business": 5,
-        "market": 5,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64077",
-        "published": "2026-11-30T13:24:10.649577+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "a9e2a6681064",
-      "bucket": "india_economy",
-      "headline": "India’s international trade in services grew 9.1% YoY in October 2026",
-      "what_happened": "RBI released October 2026 data showing exports of services rose 9.1% YoY, while imports fell 0.9% YoY.",
-      "why_it_matters": "Strong services exports improve the current‑account balance, support rupee stability and can attract foreign portfolio inflows into service‑oriented equities.",
-      "action": "Track FX hedging requirements for export‑linked clients and consider overweighting high‑export‑exposure equities.",
-      "priority": 5,
-      "scores": {
-        "ca": 0,
-        "business": 4,
-        "market": 5,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
-        "published": "2026-11-30T13:24:10.649015+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "65a842a08c07",
+      "id": "be9a6a7be912",
       "bucket": "markets",
-      "headline": "Hurricane Isaias threatens Gulf Coast crude production, supporting Brent prices",
-      "what_happened": "The U.S. National Oceanic and Atmospheric Administration expects Hurricane Isaias to make landfall on the Gulf Coast, risking significant shutdowns of oil infrastructure.",
-      "why_it_matters": "Potential supply disruptions lift Brent crude, increasing India’s import bill and pressuring the INR; higher oil prices also affect inflation expectations and commodity‑linked equities.",
-      "action": "Monitor Brent futures and hedge oil exposure for clients with large import‑heavy positions.",
-      "priority": 8,
-      "scores": {
-        "ca": 0,
-        "business": 6,
-        "market": 8,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Carried over from yesterday with new reporting.",
-      "source": {
-        "name": "US EIA (energy)",
-        "tier": "data",
-        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68284",
-        "published": "2026-11-30T13:24:10.632391+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "d50163b6696d",
-      "bucket": "markets",
-      "headline": "SEBI clarifies FPI participation rules for exchange‑traded commodity derivatives",
-      "what_happened": "SEBI issued a clarification allowing foreign portfolio investors to participate in ETCDs under defined eligibility and reporting norms.",
-      "why_it_matters": "Eased FPI access can boost liquidity in Indian commodity derivatives, affecting price discovery for crude, gold and other metals that feed into portfolio allocation decisions.",
-      "action": "Review commodity‑derivative exposure limits for FPI‑linked mandates.",
+      "headline": "Call‑money rates sit at 5.72% on Nov 30, indicating tight short‑term funding",
+      "what_happened": "Money‑market data show the weighted average call‑money rate at 5.72% with a range of 4.30‑5.85% for the day.",
+      "why_it_matters": "Persistently high call rates signal constrained liquidity, which can translate into higher short‑term borrowing costs for banks and corporates and feed through to the sovereign yield curve.",
+      "action": null,
       "priority": 7,
       "scores": {
         "ca": 0,
-        "business": 4,
-        "market": 7,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Carried over from yesterday with new reporting.",
-      "source": {
-        "name": "SEBI",
-        "tier": "primary",
-        "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
-        "published": "2026-11-30T13:24:09.435686+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "e2e31b92302b",
-      "bucket": "markets",
-      "headline": "SEBI advises against reliance on grey‑market premiums for upcoming IPO pricing",
-      "what_happened": "SEBI released an advisory warning market participants that unregulated pre‑listing premiums (grey‑market premiums) are not a reliable indicator for IPO pricing.",
-      "why_it_matters": "Investors may temper expectations on IPO valuation, reducing speculative demand that can temporarily lift the Nifty’s base‑stock component.",
-      "action": "Adjust short‑term Nifty exposure around upcoming high‑profile IPOs.",
-      "priority": 5,
-      "scores": {
-        "ca": 0,
-        "business": 5,
-        "market": 5,
+        "business": 0,
+        "market": 1,
         "global": 0
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "SEBI",
+        "name": "RBI",
         "tier": "primary",
-        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html",
-        "published": "2026-11-30T13:24:09.436225+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
+        "published": "2026-12-01T20:52:50.079894+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "008d199759bf",
-      "bucket": "ca_work",
-      "headline": "RBI releases 2026 guidelines for licensing and classification of urban co‑operative banks",
-      "what_happened": "The RBI issued new regulatory guidelines governing the licensing, scheduling and classification of urban co‑operative banks for 2026.",
-      "why_it_matters": "The revised framework may affect the compliance workload for CA clients operating co‑ops and could influence their funding costs and risk‑weighting under Basel norms.",
-      "action": "Inform co‑operative‑bank clients of the new classification criteria and update audit checklists.",
-      "priority": 4,
+      "id": "4e9081e762cd",
+      "bucket": "markets",
+      "headline": "Strong demand for state‑government bond re‑issues at ~7.5% supports sovereign yield floor",
+      "what_happened": "The RBI auction of state government securities on Dec 1, 2026 saw full subscription of re‑issues with coupons around 7.5% for Andhra Pradesh and Delhi bonds.",
+      "why_it_matters": "Robust appetite for higher‑yielding state debt reinforces the lower bound for the 10‑year G‑sec yield, limiting upside pressure on sovereign borrowing costs and guiding portfolio allocations toward Indian bonds.",
+      "action": null,
+      "priority": 6,
       "scores": {
-        "ca": 5,
-        "business": 3,
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092",
+        "published": "2026-12-01T20:52:50.079288+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "20c781ab0919",
+      "bucket": "markets",
+      "headline": "RBI updates call, notice and term‑money market directions for 2026",
+      "what_happened": "The RBI issued new directions governing operations in the call, notice and term‑money markets, effective from early 2026.",
+      "why_it_matters": "Adjustments to market operating rules can shift short‑term rates and liquidity distribution, affecting funding costs for banks and corporates and feeding into sovereign yield dynamics.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+        "published": "2026-12-01T20:52:50.383828+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "54930aea4265",
+      "bucket": "ca_work",
+      "headline": "RBI tightens KYC rules for payment banks under 2026 amendment directions",
+      "what_happened": "The RBI issued amendment directions on Know‑Your‑Customer requirements for payment banks, focusing on account operation and money‑mule prevention.",
+      "why_it_matters": "Stricter KYC may curb misuse of payment‑bank deposits, potentially limiting their funding base and affecting competition in the retail payments space.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 0,
         "market": 0,
         "global": 0
       },
@@ -364,11 +295,10 @@
       "source": {
         "name": "RBI Notifications",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
-        "published": "2026-11-30T13:24:09.677554+00:00"
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
+        "published": "2026-12-01T20:52:50.384103+00:00"
       },
       "also_reported_by": [
-        "RBI",
         "RBI Notifications"
       ]
     }

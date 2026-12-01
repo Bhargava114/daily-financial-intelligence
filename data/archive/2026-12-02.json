@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T02:23:36.277196+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 9,
+    "actions": 0,
+    "candidates": 190,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "RBI's Q2 balance of payments shows a $19.2bn current‑account deficit (2% of GDP), widening the external gap and pressuring INR and FII flows.",
+    "FX‑reserve variation data reveal net capital inflows offsetting a higher import bill, underscoring RBI's capacity to intervene in the forex market.",
+    "RBI will run a ₹1 cr overnight variable‑rate repo auction on Dec 2, signalling near‑term liquidity tightening and keeping short‑term money‑market rates near 5.7%.",
+    "State‑government bond re‑issues at ~7.5% attracted strong demand, bolstering the 10‑yr G‑sec yield floor and supporting sovereign bond valuations.",
+    "Call‑money rates held at 5.72% on Nov 30, indicating tight short‑term funding and likely pressure on corporate borrowing costs."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "f0ef27c47abe",
+      "bucket": "india_economy",
+      "headline": "RBI data show FX‑reserve changes driven by net capital inflows offset by a larger import bill",
+      "what_happened": "RBI released a table detailing sources of variation in foreign‑exchange reserves for April‑September 2026.",
+      "why_it_matters": "The figures highlight that reserve growth stems mainly from capital account inflows, while a widening trade deficit drags on reserves, informing expectations of future RBI forex interventions and INR pressure.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+        "published": "2026-12-01T20:52:50.078678+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times · Economy"
+      ]
+    },
+    {
+      "id": "36525cc959b4",
+      "bucket": "india_economy",
+      "headline": "Q2 balance‑of‑payments shows $19.2bn current‑account deficit (2% of GDP)",
+      "what_happened": "Preliminary BoP data for July‑September 2026 reveal a current‑account gap of $19.2bn, equivalent to 2% of GDP.",
+      "why_it_matters": "A sizable deficit raises external financing needs, potentially weighing on the INR and influencing FII/FPI flows, while also affecting sovereign yield expectations and fiscal policy focus.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+        "published": "2026-12-01T20:52:50.078535+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "b6119ad46a86",
+      "bucket": "india_economy",
+      "headline": "RBI Digital Payments Index climbs to 536.85 in March 2026",
+      "what_happened": "The RBI‑DPI for March 2026 reached 536.85, up from 516.76 in September 2025.",
+      "why_it_matters": "Rising DPI reflects faster adoption of digital payments, supporting fintech growth and potentially improving the efficiency of monetary transmission through reduced cash usage.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+        "published": "2026-12-01T20:52:50.079530+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "008d199759bf",
+      "bucket": "india_economy",
+      "headline": "RBI issues new licensing and classification guidelines for urban co‑operative banks",
+      "what_happened": "Guidelines released on Nov 30, 2026 set eligibility, application procedures, and regulatory classification for urban co‑operative banks.",
+      "why_it_matters": "Enhanced regulatory standards may constrain expansion of UCBs, influencing rural credit supply and the broader banking sector's risk profile.",
+      "action": null,
+      "priority": 4,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+        "published": "2026-12-01T20:52:50.383148+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "2eb196528356",
+      "bucket": "markets",
+      "headline": "RBI adds ₹1 cr of short‑term liquidity via overnight variable‑rate repo auction on Dec 2",
+      "what_happened": "RBI announced a Variable Rate Repo (VRR) auction of ₹1 cr for one‑day tenor on Dec 2, 2026.",
+      "why_it_matters": "The auction signals RBI's view that near‑term liquidity is tight, helping anchor short‑term money‑market rates near 5.7% and influencing funding costs for banks and corporates. It may also modestly support the INR by absorbing excess demand for dollars.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+        "published": "2026-12-01T20:52:50.078259+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "be9a6a7be912",
+      "bucket": "markets",
+      "headline": "Call‑money rates sit at 5.72% on Nov 30, indicating tight short‑term funding",
+      "what_happened": "Money‑market data show the weighted average call‑money rate at 5.72% with a range of 4.30‑5.85% for the day.",
+      "why_it_matters": "Persistently high call rates signal constrained liquidity, which can translate into higher short‑term borrowing costs for banks and corporates and feed through to the sovereign yield curve.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
+        "published": "2026-12-01T20:52:50.079894+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4e9081e762cd",
+      "bucket": "markets",
+      "headline": "Strong demand for state‑government bond re‑issues at ~7.5% supports sovereign yield floor",
+      "what_happened": "The RBI auction of state government securities on Dec 1, 2026 saw full subscription of re‑issues with coupons around 7.5% for Andhra Pradesh and Delhi bonds.",
+      "why_it_matters": "Robust appetite for higher‑yielding state debt reinforces the lower bound for the 10‑year G‑sec yield, limiting upside pressure on sovereign borrowing costs and guiding portfolio allocations toward Indian bonds.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092",
+        "published": "2026-12-01T20:52:50.079288+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "20c781ab0919",
+      "bucket": "markets",
+      "headline": "RBI updates call, notice and term‑money market directions for 2026",
+      "what_happened": "The RBI issued new directions governing operations in the call, notice and term‑money markets, effective from early 2026.",
+      "why_it_matters": "Adjustments to market operating rules can shift short‑term rates and liquidity distribution, affecting funding costs for banks and corporates and feeding into sovereign yield dynamics.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+        "published": "2026-12-01T20:52:50.383828+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "54930aea4265",
+      "bucket": "ca_work",
+      "headline": "RBI tightens KYC rules for payment banks under 2026 amendment directions",
+      "what_happened": "The RBI issued amendment directions on Know‑Your‑Customer requirements for payment banks, focusing on account operation and money‑mule prevention.",
+      "why_it_matters": "Stricter KYC may curb misuse of payment‑bank deposits, potentially limiting their funding base and affecting competition in the retail payments space.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 0,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
+        "published": "2026-12-01T20:52:50.384103+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    }
+  ]
+}
