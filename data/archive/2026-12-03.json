@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:31:56.096710+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 7,
+    "actions": 0,
+    "candidates": 183,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "RBI schedules another overnight variable‑rate repo auction on Dec 3, extending short‑term liquidity and keeping call‑money rates near 5.7%.",
+    "The latest Treasury‑bill auction posted yields of 6.1‑6.7%, establishing a near‑term floor for 10‑yr G‑sec yields.",
+    "SEBI opens ETCD market to FPIs, widening access to gold and other commodities and potentially boosting gold demand.",
+    "RBI invites comments on draft directions for treating wilful defaulters, a move that could tighten credit monitoring for banks and NBFCs.",
+    "RBI tightens KYC rules for payment banks under 2026 amendments, raising compliance costs for the sector."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "challenges",
+      "note": "SEBI's decision to allow FPIs to trade exchange‑traded commodity derivatives, including gold, signals renewed appetite that could lift gold prices."
+    },
+    {
+      "thesis": "Nifty 29‑Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "4bedef1e3e31",
+      "bucket": "india_economy",
+      "headline": "RBI schedules another overnight variable‑rate repo auction, extending short‑term liquidity support",
+      "what_happened": "RBI announced a ₹1 cr overnight variable‑rate repo auction for Dec 3 to inject liquidity.",
+      "why_it_matters": "You will see call‑money rates stay near current tight levels, supporting short‑term funding costs for banks and influencing the INR's near‑term trajectory.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 8,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
+        "published": "2026-12-03T02:01:08.971441+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "20c781ab0919",
+      "bucket": "india_economy",
+      "headline": "RBI updates Call, Notice and Term‑Money market directions for 2026",
+      "what_happened": "RBI issued new regulatory directions for call, notice and term‑money markets.",
+      "why_it_matters": "The guidance shapes short‑term interest‑rate benchmarks, affecting money‑market fund yields and the pricing of overnight funding for corporates.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 6,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+        "published": "2026-12-03T02:01:09.274472+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "d7a939cf6aff",
+      "bucket": "india_economy",
+      "headline": "RBI seeks comments on draft directions for treating wilful and large defaulters",
+      "what_happened": "RBI released a draft framework to tighten reporting and remediation of wilful loan defaults, inviting stakeholder feedback.",
+      "why_it_matters": "Stricter defaulter treatment could increase provisioning pressure on banks and NBFCs, affecting credit growth and sector earnings.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 5,
+        "business": 6,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+        "published": "2026-12-03T02:01:08.971363+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "141198951b4a",
+      "bucket": "markets",
+      "headline": "Treasury‑bill auction yields settle at 6.1‑6.7%, setting a floor for G‑sec yields",
+      "what_happened": "Competitive bids for 91‑day, 182‑day and 364‑day T‑bills resulted in cut‑off yields of 6.1081%, 6.6413% and 6.7% respectively.",
+      "why_it_matters": "Higher T‑bill yields anchor the short‑end of the yield curve, influencing 10‑yr G‑sec pricing and the relative attractiveness of Indian bonds versus USD assets.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 7,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103",
+        "published": "2026-12-03T02:01:08.971686+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "d50163b6696d",
+      "bucket": "markets",
+      "headline": "SEBI permits FPIs to trade exchange‑traded commodity derivatives, expanding gold exposure",
+      "what_happened": "SEBI issued an order allowing foreign portfolio investors to participate in ETCDs, including gold contracts.",
+      "why_it_matters": "Increased FPI access may boost gold futures volumes, supporting higher gold prices and influencing commodity‑linked portfolios.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 6,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+        "published": "2026-12-03T02:01:08.831895+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "54930aea4265",
+      "bucket": "ca_work",
+      "headline": "RBI tightens KYC rules for payment banks under 2026 amendment directions",
+      "what_happened": "RBI issued amended KYC requirements targeting payment‑bank accounts and money‑ mule operations.",
+      "why_it_matters": "Your compliance checks will need to incorporate the new customer‑identification standards, raising operational costs for payment‑bank clients.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 4,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
+        "published": "2026-12-03T02:01:09.274881+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "e0ccb55ecb5c",
+      "bucket": "ca_work",
+      "headline": "SEBI advisory warns against investment in unregulated products, including foreign securities",
+      "what_happened": "SEBI released guidance highlighting risks of unregulated investment avenues and foreign securities.",
+      "why_it_matters": "Clients holding or considering such products may face regulatory scrutiny; you should review advisory compliance for affected portfolios.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 4,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
+        "published": "2026-12-03T02:01:08.831046+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
