@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:39:07.473364+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 12,
+    "actions": 2,
+    "candidates": 173,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "Strong Indian services activity (PMI 56.0) confirms underlying domestic economic momentum, even as employment sub-indexes signal hiring slowdown.",
+    "Market expectations build around the upcoming RBI MPC rate decision amid ongoing systemic liquidity constraints.",
+    "RBI extends liquidity support via a 3-day ₹75,000 crore VRR auction to manage short-term interbank rate volatility.",
+    "US Senate grilling of Nvidia leadership over AI chip flows to China signals tightening technology export restriction risks.",
+    "India-US trade negotiations progress toward securing preferential market access for Indian exporters."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "d2f71ea38afa",
+      "bucket": "global",
+      "headline": "US Senate probe into Nvidia chip leakage threatens tighter export controls on global AI supply chains",
+      "what_happened": "Nvidia CEO Jensen Huang faced intense Senate questioning over semiconductor smuggling into China and national security compliance.",
+      "why_it_matters": "Strict oversight and prospective US legislative restrictions on AI hardware exports risk curtailing tech sector earnings visibility and disrupting global AI capex investment cycles.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 1,
+        "business": 8,
+        "market": 8,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-03T23:02:31+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "21caed04bdca",
+      "bucket": "global",
+      "headline": "Record US power generation absorbed by gas and renewables without triggering energy price spikes",
+      "what_happened": "U.S. power generation reached record highs this summer driven by cooling demand, met primarily by increased natural gas and solar/wind output.",
+      "why_it_matters": "Stable US natural gas supply keeps global energy input inflation muted, providing margin relief to power-dependent manufacturing globally.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 6,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "US EIA (energy)",
+        "tier": "data",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+        "published": "2026-12-03T14:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "aedb4c4e0907",
+      "bucket": "india_economy",
+      "headline": "Resilient November services activity signals domestic strength, while employment sub-index signals hiring slowdown",
+      "what_happened": "India's Services PMI rose to a five-month high of 56.0 in November, driven by domestic and foreign demand, while the employment sub-index dipped to 49.9.",
+      "why_it_matters": "Strong service sector momentum supports Q3 GDP growth projections, taking pressure off immediate fiscal stimulus. However, the drop in hiring indicates services firms are facing margin pressure from input costs.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 3,
+        "business": 8,
+        "market": 8,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-services-pmi-hits-5-month-high-in-november-as-domestic-and-export-demand-rebound-pmi-shows/articleshow/136402572.cms",
+        "published": "2026-12-03T05:23:33+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine",
+        "Mint · Economy"
+      ]
+    },
+    {
+      "id": "a41486a6b4da",
+      "bucket": "india_economy",
+      "headline": "Debate over RBI rate path intensifies ahead of upcoming MPC decision",
+      "what_happened": "Market participants are evaluating policy options for the upcoming RBI MPC meeting following recent rate and inflation dynamics.",
+      "why_it_matters": "Any shift in policy stance or benchmark rates directly impacts G-sec yield curves, short-term funding costs for NBFCs, and banking net interest margins.",
+      "action": "Revisit short-duration debt exposure and rate-sensitive equity sector hedges ahead of the decision.",
+      "priority": 8,
+      "scores": {
+        "ca": 4,
+        "business": 8,
+        "market": 9,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-will-governor-sanjay-malhotra-deliver-50-bps-rate-hike-check-date-time-expectations-where-to-watch-11796290544164.html",
+        "published": "2026-12-03T10:32:15+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine",
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "88be781df9af",
+      "bucket": "india_economy",
+      "headline": "Progress in India-US trade talks targets preferential market access over baseline tariff parity",
+      "what_happened": "Commerce Minister Piyush Goyal stated India and the US are closing in on a trade agreement following delegation visits from November 30 to December 2.",
+      "why_it_matters": "Securing lower tariffs and market access in the US reduces trade friction for Indian exporters, supporting the current account balance and long-term INR stability.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 3,
+        "business": 7,
+        "market": 7,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
+        "published": "2026-12-03T19:16:48+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine",
+        "Economic Times · Economy"
+      ]
+    },
+    {
+      "id": "b0d69ffc03c6",
+      "bucket": "india_economy",
+      "headline": "Updated RBI licensing norms streamline Small Finance Bank transitions into Universal Banks",
+      "what_happened": "RBI issued amendment guidelines specifying voluntary transition parameters for Small Finance Banks seeking Universal Bank status.",
+      "why_it_matters": "Clear transition pathways allow eligible SFBs to diversify into full commercial banking, lowering funding costs and providing structural re-rating potential for listed SFBs.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 4,
+        "business": 8,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+        "published": "2026-12-04T04:07:24.325054+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "824d2a602f09",
+      "bucket": "india_economy",
+      "headline": "Mandatory FX transaction disclosure rules force transparency on bank foreign exchange margins",
+      "what_happened": "RBI instructed Authorised Dealer Category-I banks to disclose pricing and fee structures on cross-border and foreign exchange transactions.",
+      "why_it_matters": "Transparent fee disclosures will compress fee margins for commercial banks while lowering transaction costs for corporate importers and exporters.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 5,
+        "business": 7,
+        "market": 6,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+        "published": "2026-12-04T04:07:24.325122+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4a7414cc90d0",
+      "bucket": "india_economy",
+      "headline": "RBI amends Foreign Exchange Risk Reserve rules to align bank derivative risk buffers",
+      "what_happened": "RBI issued amendments to the Master Direction on Risk Management and Inter-Bank Dealings regarding the Foreign Exchange Risk Reserve (FERR).",
+      "why_it_matters": "Alters reserve provisioning requirements for Authorised Dealers handling currency hedges, impacting bank capital allocation against FX market exposures.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 6,
+        "business": 6,
+        "market": 6,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+        "published": "2026-12-04T04:07:24.445066+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "60450ab4d901",
+      "bucket": "markets",
+      "headline": "SEBI revises REIT exit offer rules to safeguard minority unitholders during sponsor transitions",
+      "what_happened": "SEBI reviewed and updated the framework governing exit offers required when a sponsor changes in Real Estate Investment Trusts.",
+      "why_it_matters": "Standardized exit terms enhance investor protection and liquidity during real estate trust ownership changes, supporting institutional confidence in Indian REITs.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 5,
+        "business": 6,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+        "published": "2026-12-04T04:07:24.332077+00:00"
+      },
+      "also_reported_by": [
+        "SEBI"
+      ]
+    },
+    {
+      "id": "cc409ef1fb08",
+      "bucket": "ca_work",
+      "headline": "Finalized RBI Model Risk Management guidelines enforce strict credit and valuation model audits",
+      "what_happened": "RBI released final Guidance on Regulatory Principles for Model Risk Management 2026 following stakeholder feedback.",
+      "why_it_matters": "Mandates structured model governance, validation frameworks, and audit trails for banks and NBFCs, requiring financial institutions and auditors to update FY27 compliance reviews.",
+      "action": "Update NBFC and bank audit programs to include model risk validation standards.",
+      "priority": 7,
+      "scores": {
+        "ca": 9,
+        "business": 7,
+        "market": 5,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+        "published": "2026-12-04T04:07:24.325006+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "2e9eac8d8c38",
+      "bucket": "watchlist",
+      "headline": "RBI extends liquidity injection with ₹75,000 crore 3-day VRR auction to cap call rate volatility",
+      "what_happened": "The RBI announced a 3-day Variable Rate Repo (VRR) auction of ₹75,000 crore on December 04, 2026, to manage systemic liquidity conditions.",
+      "why_it_matters": "Firmed up liquidity support following yesterday's overnight repo keeps short-term interbank money rates anchored near the policy rate, preventing yield spikes in commercial paper and T-bills.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 7,
+        "market": 8,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
+        "published": "2026-12-04T04:07:24.324951+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "265538ffe2c7",
+      "bucket": "watchlist",
+      "headline": "Upcoming ₹36,000 crore G-sec underwriting auction will test dealer appetite under liquidity deficit",
+      "what_happened": "Government announced sale and underwriting auction of ₹36,000 crore in Government Securities on December 04, 2026.",
+      "why_it_matters": "Underwriting auction bidding rates will reveal primary dealer risk pricing and yield expectations for benchmark sovereign bonds.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 8,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
+        "published": "2026-12-04T04:07:24.325182+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
