@@ -1,40 +1,39 @@
 {
   "kind": "weekly",
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T17:51:50.568226+05:30",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T18:04:53.037029+05:30",
   "scoring": "gemini",
   "days_covered": 7,
-  "title": "US Growth Acceleration, Central Bank Liquidity Anchors, and Expanding Trade Treaties",
+  "title": "Surprise RBI Rate Hike and US Payroll Contraction Fracture Global Policy Alignment",
   "changed": [
-    "US Q3 GDP was revised up to 4.3% annualised alongside a 0.7% month-over-month rise in personal income, reinforcing US dollar strength and maintaining elevated US Treasury yields. Globally, monetary policy paths diverged further: BoJ board member Tamura reaffirmed an ultra-easy stance, while the ECB remained constrained by sticky euro-area inflation expectations. Global trade policy saw parallel shifts as proposed US tariffs on China and the EU prompted supply chain rerouting, while India advanced bilateral trade architecture with an imminent US trade deal and the scheduled December 16 signing of the India-EU free-trade agreement covering 93% of Indian exports.",
-    "Physical commodity markets reflected concentrated supply and demand shifts. Brent crude faced persistent upside pressure from US Gulf Coast hurricane shut-ins, threatening India's current account bill. Gold recovered off 14-month lows to reach ₹1.26 lakh per 10 grams on the MCX following a 40% year-over-year drop in domestic gold imports. In global equities, Nvidia added approximately $1 trillion in market capitalization before Washington political scrutiny introduced volatility across AI hardware supply chains, directly affecting valuation multiples for technology exporters.",
-    "In India, systemic liquidity tightness prompted repeated RBI intervention, including multiple ₹50,000 crore VRR injections that anchored short-term money market rates near 5.72% and pulled 91-day T-bill yields down to 5.88%. Persistent sovereign debt supply kept 10-year G-sec cut-offs at 7.11% and SDL switch auction yields near 8.0%, while Deutsche Bank projected India's FY28 fiscal deficit flat at 4.3%. Meanwhile, domestic activity indicators stayed strong: October expansion hit 9%, H1 FY27 private investment announcements jumped 58.5% year-over-year to ₹26.6 lakh crore, and festive auto retail reached a record 5.525 million units.",
-    "Domestic equity markets de-risked as a four-week Nifty rally paused ahead of upcoming Q2 GDP data, despite single-stock buffers like HDFC Bank's 4% surge. Primary market sentiment split cleanly between strong real demand and fading speculative froth: organized jewellery stocks rallied up to 244% year-to-date despite a 30% pullback in physical gold, while PSU issuances faced pressure as Mahanadi Coalfields' grey market premium dropped 92%. SEBI opened the domestic commodity derivatives (ETCD) market to FPIs and issued advisories targeting unregulated IPO grey market premiums.",
-    "For your compliance and audit workflows, the RBI delegated FEMA compounding powers to regional offices and simplified export-import documentation categories. Bank client engagements require operational updates after the RBI mandated standardized SOPs for freezing suspected money mule accounts and reaffirmed higher CET1 buffers for SBI, HDFC Bank, and ICICI Bank. Additionally, SEBI streamlined the KRA risk framework to reduce client onboarding turnaround times across portfolio management entities and institutional brokerages."
+    "Global macro decoupled sharply at the week's close. A contraction in November US payrolls locked in expectations for Federal Reserve rate cuts and softened US dollar support, even as the Bank of Japan signaled potential policy tightening and stubborn domestic data fueled Canadian rate hike bets. Simultaneously, confirmation at a US Senate hearing of Nvidia chip smuggling into China triggered a slide in tech equities and raised the prospect of stricter hardware export restrictions.",
+    "Domestically, the monetary trajectory moved in the opposite direction. The RBI delivered a surprise repo rate hike to counter domestic inflation risks, reversing easing expectations and immediately lifting money market benchmarks. The policy move followed a Q2 current-account deficit print of $19.2 billion (2% of GDP). Persistent cash deficits kept call-money rates at 5.72%, prompting the RBI to inject ₹50,000 crore via overnight variable-rate repo before rolling over consecutive ₹75,000 crore operations to cap overnight volatility.",
+    "Sovereign and state debt markets faced heavy supply alongside higher benchmark costs. The RBI scheduled ₹36,000 crore of dated securities auctions, anchored by ₹23,000 crore in 7.06% 2041 paper, while state governments queued a ₹31,960 crore bond pipeline following re-issues at approximately 7.5%. With Treasury-bill yields settling between 6.1% and 6.7% and the weighted average rupee lending rate reaching 9.06% in November, funding costs adjusted upward across the banking sector and corporate debt curves.",
+    "Market infrastructure and banking compliance requirements tightened across several fronts. SEBI operationalized rules allowing foreign portfolio investors direct access to exchange-traded commodity derivatives, broadening institutional hedging avenues in gold and energy. Concurrently, the RBI finalized its Model Risk Management framework mandating credit and valuation model audits for banks and NBFCs, while updating Foreign Exchange Risk Reserve rules, formalizing payment bank KYC guidelines, and establishing standardized SOPs for freezing money mule accounts."
   ],
   "threads": [
     {
-      "name": "RBI Money Market Interventions",
-      "note": "Repeated ₹50,000 crore VRR injections maintain money market rates near the 6.50% repo rate, but persistent domestic supply and imported inflation risks will determine whether short-end yields can stay anchored."
+      "name": "RBI monetary tightening and liquidity deficits",
+      "note": "Consecutive ₹75,000 crore VRR injections and an unexpected repo hike anchor short-term borrowing costs near policy limits. Sustained call rates above the repo floor confirm systemic tightness, while moderating inflation surveys would break it."
     },
     {
-      "name": "Energy Import Costs and Brent Crude",
-      "note": "US Gulf Coast hurricane output shut-ins keep Brent crude elevated, which directly impacts India's import bill and rupee stability unless physical production normalizes quickly."
+      "name": "US labor cooling versus Fed easing",
+      "note": "The November payroll contraction solidifies rate cut pricing and checks US dollar strength. Soft upcoming activity prints confirm the trajectory, while resilient services output breaks it."
     },
     {
-      "name": "Primary Market Regulation and Grey Markets",
-      "note": "SEBI advisories against informal IPO grey market premiums and the 92% GMP collapse in Mahanadi Coalfields mark a regulatory tightening that will reduce speculative flipping in retail and HNI tranches."
+      "name": "Sovereign and sub-sovereign debt absorption",
+      "note": "Supplying ₹36,000 crore in dated G-secs alongside ₹31,960 crore in state paper tests primary dealer capacity under tighter policy rates. Widening state development loan spreads over benchmark G-secs confirm balance sheet strain."
     },
     {
-      "name": "Global Tech Capex and Semiconductor Volatility",
-      "note": "Nvidia's $1 trillion market cap swing and subsequent political scrutiny expose high-beta Indian IT exporters and hardware stocks to pullbacks if tech capex expectations moderate."
+      "name": "Institutional commodity derivatives access",
+      "note": "SEBI's framework allowing FPI trading in domestic commodity derivatives opens onshore gold and crude contracts to foreign capital. Rising exchange open interest confirms institutional adoption."
     }
   ],
   "next_week": [
-    "India Q2 GDP data release following the pre-data equity market de-risking.",
-    "RBI Variable Rate Repo (VRR) auction cut-off yields and systemic liquidity balance updates.",
-    "Movements in Brent crude physical spot pricing amid Gulf Coast supply shut-ins.",
-    "Implementation of SEBI's updated KRA framework across brokerage and portfolio management client onboarding workflows.",
-    "Preparatory trade flow data ahead of the December 16 India-EU free-trade agreement signing."
+    "US ISM services data to evaluate broader economic activity following the November payroll drop",
+    "Underwriting auction bidding rates on the RBI's ₹36,000 crore dated G-sec issuance",
+    "Spread pricing and bid coverage on the ₹31,960 crore state government bond pipeline",
+    "Implementation of audit frameworks under finalized RBI Model Risk Management guidelines",
+    "Physical crude production recovery in the Gulf Coast following Hurricane Isaias disruptions"
   ]
 }
