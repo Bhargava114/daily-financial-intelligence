@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T17:18:08.314782+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 13,
+    "actions": 5,
+    "candidates": 184,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "US non-farm payrolls unexpectedly contracted by 6,000 in November, sharply boosting Federal Reserve rate cut odds and pressuring the US dollar.",
+    "In a surprise hawkish move, the RBI MPC raised the policy repo rate, driving an immediate reset across money market rates and bond yields.",
+    "Nvidia led a broad Wall Street decline after CEO Jensen Huang confirmed AI chip smuggling into China during bruising Senate testimony.",
+    "State and central supply pressure mounts as state governments announce ₹31,960 crore in bond sales alongside ₹23,000 crore in weekly T-bills.",
+    "Bitcoin sank to a two-year low as major tech companies warned of AI-driven vulnerabilities in standard encryption systems."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "challenges",
+      "note": "Bitcoin sank to a two-year low on technical encryption concerns rather than acting as a rising recession hedge."
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "77ce00dedf88",
+      "bucket": "must_know",
+      "headline": "Surprise RBI repo rate hike sharply tightens policy rates and funding costs",
+      "what_happened": "The RBI Monetary Policy Committee announced an increase in the policy repo rate under the Liquidity Adjustment Facility, with automatic upward revisions flowing into Primary Dealer standing liquidity facilities and penal rates for CRR/SLR shortfalls.",
+      "why_it_matters": "This reverses prevailing expectations of monetary easing, triggering an immediate upward repricing in short-term money market rates, bank deposit competition, and front-end G-sec yields while supporting the rupee.",
+      "action": "Re-evaluate duration exposure across debt holdings and adjust bank and NBFC net interest margin projections for higher funding costs.",
+      "priority": 10,
+      "scores": {
+        "ca": 6,
+        "business": 9,
+        "market": 10,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+        "published": "2026-12-05T11:46:40.849992+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "2ce1c08b52d6",
+      "bucket": "must_know",
+      "headline": "November US payroll contraction locks in Fed rate cut expectations and weakens dollar support",
+      "what_happened": "US non-farm payrolls dropped by 6,000 in November, confounding consensus forecasts that had anticipated an expansion of 90,000 jobs ahead of the upcoming FOMC meeting.",
+      "why_it_matters": "A sudden contraction in US employment solidifies the case for Fed easing, putting downward pressure on US Treasury yields, checking the US dollar, and easing external pressure on emerging market FX.",
+      "action": "Review US Treasury yield assumptions and check positioning for rate-sensitive exporters and Indian IT services.",
+      "priority": 9,
+      "scores": {
+        "ca": 2,
+        "business": 8,
+        "market": 9,
+        "global": 10
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-04T14:59:42+00:00"
+      },
+      "also_reported_by": [
+        "CNBC · Economy",
+        "Mint · Economy"
+      ]
+    },
+    {
+      "id": "9d62babcbc88",
+      "bucket": "global",
+      "headline": "Nvidia tumble drags tech benchmarks lower after Senate hearing confirms China chip smuggling",
+      "what_happened": "Nvidia shares plunged and pulled US equity indices lower after CEO Jensen Huang acknowledged in Senate testimony that AI processors had been smuggled into China, despite public backing from Donald Trump.",
+      "why_it_matters": "Direct confirmation of leakage bypasses will trigger stricter US export controls and enforcement actions, risking further margin compression and capex reassessments across the global AI hardware supply chain.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 2,
+        "business": 8,
+        "market": 9,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-04T21:14:42+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "52834d756088",
+      "bucket": "india_economy",
+      "headline": "RBI rolls over liquidity infusion with fresh ₹75,000 crore overnight VRR auction",
+      "what_happened": "The Reserve Bank scheduled an overnight Variable Rate Repo auction for ₹75,000 crore on December 07 to relieve persistent near-term liquidity stress in the banking system.",
+      "why_it_matters": "Repeated VRR operations indicate that structural deficits persist in the interbank market, forcing the central bank to supply temporary cash to prevent the weighted average call rate from spiking above the repo corridor.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 4,
+        "business": 7,
+        "market": 8,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+        "published": "2026-12-05T11:46:41.412793+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "6a09dda5d1d3",
+      "bucket": "india_economy",
+      "headline": "Draft RBI framework permits general purpose bond issuances to broaden bank liability mix",
+      "what_happened": "The Reserve Bank issued a draft regulatory framework for public feedback that allows commercial banks to issue general-purpose bonds, expanding issuance flexibility beyond capital instruments and specialized infrastructure debt.",
+      "why_it_matters": "Giving banks access to general-purpose senior debt will help optimize asset-liability tenors and relieve intense pressure on deposit mobilization amid persistent credit growth demand.",
+      "action": "Review draft bond issuance guidelines for client treasury teams and NBFC competitor funding dynamics.",
+      "priority": 7,
+      "scores": {
+        "ca": 7,
+        "business": 8,
+        "market": 7,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+        "published": "2026-12-05T11:46:41.412357+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "cdc8a4ffa8da",
+      "bucket": "india_economy",
+      "headline": "Revised RBI directions update foreign portfolio debt investment norms",
+      "what_happened": "The Reserve Bank issued the Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026, updating the regulatory terms for foreign capital participation in domestic debt.",
+      "why_it_matters": "These directions govern the operational pipes for offshore debt inflows, directly impacting FPI appetite for corporate and sovereign paper as India navigates global bond index inclusions.",
+      "action": "Examine compliance conditions in the new Master Direction for foreign institutional investor mandates.",
+      "priority": 7,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 7,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+        "published": "2026-12-05T11:46:40.849551+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "843cec9d55bd",
+      "bucket": "india_economy",
+      "headline": "RBI formalizes licensing amendments for Small Finance Bank universal transitions",
+      "what_happened": "The Reserve Bank issued the Universal Banks – Licensing Amendment Guidelines, 2026, formalizing criteria for eligible Small Finance Banks applying to convert into Universal Banks.",
+      "why_it_matters": "Codifies the transition process for qualifying SFBs, paving the way for lower priority sector lending burdens and broader wholesale deposit access for transition candidates.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 6,
+        "business": 7,
+        "market": 6,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+        "published": "2026-12-05T11:46:40.850178+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "6cc077934095",
+      "bucket": "india_economy",
+      "headline": "RBI forward-looking surveys show consumer confidence and household inflation trends",
+      "what_happened": "The Reserve Bank published the November 2026 rounds of its Urban and Rural Consumer Confidence Surveys, Inflation Expectations Survey of Households, and Survey of Professional Forecasters.",
+      "why_it_matters": "These survey metrics reveal whether consumer inflation expectations are unmoored, providing the underlying domestic demand data that motivated the MPC's hawkish rate move.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+        "published": "2026-12-05T11:46:41.413632+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "21655da740eb",
+      "bucket": "markets",
+      "headline": "Heavy ₹31,960 crore state bond pipeline and T-bill auctions test primary dealer balance sheets",
+      "what_happened": "Indian state governments announced plans to auction ₹31,960 crore in State Government Securities, while the central government slated ₹23,000 crore across 91, 182, and 364-day Treasury Bills.",
+      "why_it_matters": "The heavy wave of sub-sovereign debt coming right after the RBI's policy rate hike will widen state development loan spreads over sovereign benchmarks and pressure short-end yields.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 3,
+        "business": 6,
+        "market": 8,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
+        "published": "2026-12-05T11:46:41.412605+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "63ae024cf5eb",
+      "bucket": "markets",
+      "headline": "Bitcoin slides to two-year low on AI cryptographic vulnerability warnings",
+      "what_happened": "Bitcoin tumbled to its weakest level in two years after major technology corporations urged businesses to upgrade encryption protocols against potential AI-based decryption attacks.",
+      "why_it_matters": "The drop undermines crypto positioning as an independent store of value or recession hedge, reflecting how technological vulnerability headlines can drive rapid speculative unwinding.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 7,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-04T10:09:32+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4b09c7e65bcd",
+      "bucket": "markets",
+      "headline": "US exchanges launch 24-hour trading to capture continuous global equity flows",
+      "what_happened": "Five US stock exchanges, including Nasdaq, are introducing 24-hour continuous equity trading starting this Sunday.",
+      "why_it_matters": "Continuous trading compresses overnight gap risk on US megacaps and allows Asian market participants to react in real time to overnight earnings and macro releases.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 7,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-04T13:26:00+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "60450ab4d901",
+      "bucket": "ca_work",
+      "headline": "SEBI reviews REIT exit offer requirements during sponsor transitions",
+      "what_happened": "SEBI initiated a formal review of the regulatory exit offer framework required for Real Estate Investment Trusts whenever there is a change in the trust sponsor.",
+      "why_it_matters": "Changes to mandatory buyout mechanisms will redefine minority unitholder protection and pricing benchmarks during private equity sponsor exits across commercial real estate vehicles.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 6,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+        "published": "2026-12-05T11:46:41.825104+00:00"
+      },
+      "also_reported_by": [
+        "SEBI"
+      ]
+    },
+    {
+      "id": "4a7414cc90d0",
+      "bucket": "ca_work",
+      "headline": "RBI amends Foreign Exchange Risk Reserve guidelines for inter-bank dealers",
+      "what_happened": "The Reserve Bank notified changes to the Master Direction on Risk Management and Inter-Bank Dealings regarding the maintenance and treatment of the Foreign Exchange Risk Reserve by Authorized Dealers.",
+      "why_it_matters": "Alters provisioning and balance sheet capital treatment for bank treasury desks executing foreign exchange spot and derivative contracts.",
+      "action": "Check bank audit compliance checklists for the revised Foreign Exchange Risk Reserve requirements.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 5,
+        "market": 5,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+        "published": "2026-12-05T11:46:40.850856+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
