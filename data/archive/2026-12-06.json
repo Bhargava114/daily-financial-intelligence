@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T17:20:34.810648+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 12,
+    "actions": 7,
+    "candidates": 140,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "RBI expanded its policy rate hike to the Bank Rate, raising penal borrowing costs for banks with CRR/SLR shortfalls.",
+    "Markets are focused on the upcoming US Fed meeting decision to determine foreign institutional flow direction and Nifty benchmark momentum.",
+    "RBI deployed a ₹75,000 crore overnight VRR auction to stabilize money market interest rates post-policy tightening.",
+    "A heavy combined sovereign bond pipeline of ₹54,960 crore across state loans and T-bills will test yield support.",
+    "Revised foreign debt investment directions formalize FPI access channels to Indian fixed income instruments."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "challenges",
+      "note": "MCX gold trading at ₹1,30,159 per 10g sits ₹50,500 below its record high of ₹1,80,779, contradicting the premise that gold remains anchored at all-time highs."
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "4391f87249a2",
+      "bucket": "must_know",
+      "headline": "Repo rate hike extends to penal Bank Rate, increasing liquidity borrowing costs for bank shortfalls",
+      "what_happened": "Following the MPC's policy repo rate increase, RBI adjusted the Bank Rate under the Standing Liquidity Facility and updated penal interest charges for bank CRR/SLR shortfalls.",
+      "why_it_matters": "Tightened policy rates directly elevate overnight interbank funding costs and raise penalty charges on bank reserve shortfalls, forcing conservative asset-liability management across Indian lenders.",
+      "action": "Review bank liability duration and short-term liquidity buffer costs post-hike.",
+      "priority": 9,
+      "scores": {
+        "ca": 6,
+        "business": 8,
+        "market": 9,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+        "published": "2026-12-06T11:43:49.127815+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "2bb67f83dcdd",
+      "bucket": "global",
+      "headline": "Fed rate decision will dictate near-term FII flows and Indian equity benchmark momentum",
+      "what_happened": "Indian equity markets consolidated after November gains, with investor focus shifting entirely to the upcoming US Federal Reserve policy announcement and foreign institutional flow direction.",
+      "why_it_matters": "Fed policy clarity determines dollar yield trajectory and global risk appetite; any dovish confirmation will support FII inflows into Indian equities and relieve USD/INR pressure.",
+      "action": "Track FII net daily cash and index futures positioning leading into the Fed rate decision.",
+      "priority": 9,
+      "scores": {
+        "ca": 3,
+        "business": 7,
+        "market": 9,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html",
+        "published": "2026-12-06T05:12:56+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Economy",
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "92d30ef2f5b4",
+      "bucket": "global",
+      "headline": "US Senate scrutiny over tech supply chains threatens cap-ex momentum in AI hardware sector",
+      "what_happened": "Big tech CEOs faced congressional grilling over chip supply chains and regulatory oversight as political leadership shifts in Washington.",
+      "why_it_matters": "Heightened regulatory risks around AI chip sales and cross-border tech restrictions could disrupt hardware capex forecasts and spill over into broader global equity valuations.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 7,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-06T01:04:36+00:00"
+      },
+      "also_reported_by": [
+        "MarketWatch"
+      ]
+    },
+    {
+      "id": "52834d756088",
+      "bucket": "india_economy",
+      "headline": "RBI deploys ₹75,000 crore VRR auction to cushion money market rates post-rate hike",
+      "what_happened": "The Reserve Bank of India announced a 1-day Variable Rate Repo (VRR) auction of ₹75,000 crore to inject short-term liquidity into the banking system.",
+      "why_it_matters": "Liquidity support prevents overnight money market rates from spiking excessively above the newly raised policy repo rate, stabilizing short-term yield transmission.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 4,
+        "business": 7,
+        "market": 8,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+        "published": "2026-12-06T11:43:49.687694+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "cdc8a4ffa8da",
+      "bucket": "india_economy",
+      "headline": "RBI updates non-resident debt investment rules to streamline foreign portfolio inflows into Indian bonds",
+      "what_happened": "RBI issued formal directions governing non-resident investment in debt instruments, consolidating channels and operational guidelines for foreign investors.",
+      "why_it_matters": "Clear foreign debt investment channels support long-term foreign capital participation in Indian government and corporate bond markets, aiding capital account stability.",
+      "action": "Review regulatory updates for foreign portfolio investor debt quota limits and compliance structures.",
+      "priority": 7,
+      "scores": {
+        "ca": 7,
+        "business": 7,
+        "market": 8,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+        "published": "2026-12-06T11:43:49.127554+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "6a09dda5d1d3",
+      "bucket": "india_economy",
+      "headline": "Draft framework for bank bond issuances expands long-term funding channels beyond infrastructure",
+      "what_happened": "RBI released a draft framework permitting banks to issue general-purpose bonds alongside existing debt capital and infrastructure bond options.",
+      "why_it_matters": "Diversifying liability options enables commercial banks to lock in long-term funding independent of deposit growth friction, supporting balance sheet expansion.",
+      "action": "Evaluate bank liability balance sheets for potential margin impacts from non-deposit bond borrowing.",
+      "priority": 7,
+      "scores": {
+        "ca": 6,
+        "business": 8,
+        "market": 7,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+        "published": "2026-12-06T11:43:49.687319+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "6cc077934095",
+      "bucket": "india_economy",
+      "headline": "RBI survey data shows household inflation expectations and consumer sentiment trends post-policy",
+      "what_happened": "RBI published its round of forward-looking surveys, including consumer confidence, household inflation expectations, and professional forecaster projections.",
+      "why_it_matters": "Household inflation expectations guide the central bank's medium-term real rate stance and consumer spending trajectory, influencing domestic economic growth projections.",
+      "action": "Assess forecaster consensus GDP and CPI estimates against RBI's latest monetary policy stance.",
+      "priority": 6,
+      "scores": {
+        "ca": 3,
+        "business": 6,
+        "market": 6,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+        "published": "2026-12-06T11:43:49.688390+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "21655da740eb",
+      "bucket": "markets",
+      "headline": "Massive ₹54,960 crore combined sovereign debt pipeline risks pushing up sovereign bond yields",
+      "what_happened": "State governments announced auctions for ₹31,960 crore of state development loans, alongside the central government's ₹23,000 crore T-bill auction.",
+      "why_it_matters": "Substantial primary paper supply coming alongside policy rate tightening pressures primary dealer balance sheets and elevates G-sec yields across tenors.",
+      "action": "Monitor cut-off yields at state loan auctions for transmission of monetary tightening.",
+      "priority": 8,
+      "scores": {
+        "ca": 4,
+        "business": 7,
+        "market": 9,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
+        "published": "2026-12-06T11:43:49.687530+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "75545f1a1e4e",
+      "bucket": "markets",
+      "headline": "Domestic gold trades ₹50,500 below peak as markets calibrate bullion ahead of Fed verdict",
+      "what_happened": "MCX gold traded at ₹1,30,159 per 10g, retaining gains above recent multi-month lows while standing significantly below historical peak levels of ₹1,80,779.",
+      "why_it_matters": "Gold's pullback from record highs alters portfolio hedge dynamics, with real rate expectations and USD movements remaining the key macro drivers.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 7,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
+        "published": "2026-12-06T02:00:26+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "843cec9d55bd",
+      "bucket": "ca_work",
+      "headline": "RBI updates Small Finance Bank universal transition rules to standardize banking license pathways",
+      "what_happened": "RBI issued amendment guidelines detailing voluntary transition requirements for Small Finance Banks seeking Universal Bank licenses.",
+      "why_it_matters": "Clear criteria provide SFBs a structured regulatory path to broaden operational scope and deposit franchises, impacting governance and compliance frameworks.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+        "published": "2026-12-06T11:43:49.128014+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "4a7414cc90d0",
+      "bucket": "ca_work",
+      "headline": "RBI amends Foreign Exchange Risk Reserve rules for Authorised Dealers to update risk management norms",
+      "what_happened": "RBI issued an amendment circular to Master Directions on Risk Management and Inter-Bank Dealings regarding Foreign Exchange Risk Reserve (FERR) requirements.",
+      "why_it_matters": "Establishes revised compliance standards for foreign exchange risk reserves among authorised bank dealers, directly affecting regulatory capital allocation.",
+      "action": "Check treasury risk management compliance guidelines for updated FERR capital requirements.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 6,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+        "published": "2026-12-06T11:43:49.128464+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "b5b48e844e17",
+      "bucket": "watchlist",
+      "headline": "RBI fixes SGB 2021-22 Series VIII premature redemption price at market benchmark",
+      "what_happened": "RBI announced the premature redemption price for Sovereign Gold Bond Scheme 2021-22 Series VIII maturing for early exit on December 07, 2026.",
+      "why_it_matters": "Provides exact benchmark pricing for investors exercising early redemption options on sovereign gold paper five years post-issuance.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 5,
+        "business": 5,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+        "published": "2026-12-06T11:43:49.687789+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
