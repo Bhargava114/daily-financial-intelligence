@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T18:37:13.295159+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 11,
+    "actions": 2,
+    "candidates": 177,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "BoJ’s latest government‑bond purchases raise yen‑bond yields, tightening Asian FX and commodity pricing.",
+    "RBI’s Standing Liquidity Facility adds ₹75 bn of overnight funding, capping money‑market rates after the repo hike.",
+    "RBI’s new penal‑interest rule on CRR/SLR shortfalls hikes bank funding costs, pressuring bank stocks and NBFC spreads.",
+    "Nifty IT index surged 3% to 34,033, driven by strong buying in TCS and Tech Mahindra, lifting the equity market.",
+    "Premature redemption of SGB 2021‑22 Series III may increase gold‑bond supply, modestly supporting gold demand."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "challenges",
+      "note": "IT index jumped 3% and lifted broader equity momentum, contrary to a near‑term drop in Nifty futures."
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "f60d4360018e",
+      "bucket": "global",
+      "headline": "Bank of Japan’s latest government‑bond purchases tighten Asian FX and commodity pricing",
+      "what_happened": "The Bank of Japan reported its November transactions with the government, indicating continued large‑scale bond buying.",
+      "why_it_matters": "Higher BOJ demand pushes yen‑denominated yields up, strengthening the yen, which can pressure Indian exporters and weigh on commodity imports.",
+      "action": null,
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 5,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+        "published": "2026-12-06T23:50:00+00:00"
+      },
+      "also_reported_by": [
+        "Bank of Japan"
+      ]
+    },
+    {
+      "id": "cb051b22904e",
+      "bucket": "global",
+      "headline": "UK business secretary warns against laws that could slow AI development",
+      "what_happened": "The UK business secretary cautioned that restrictive legislation may hinder AI progress.",
+      "why_it_matters": "Potential regulatory headwinds could delay AI‑related capex globally, affecting Indian IT exporters and AI‑focused firms.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 2,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-06T14:43:37+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "7822005c11ea",
+      "bucket": "global",
+      "headline": "OpenAI chief says US government seeks closer ties with AI firms over security risks",
+      "what_happened": "OpenAI’s CEO indicated that the US government wants stronger collaboration with AI companies to address security concerns.",
+      "why_it_matters": "Enhanced US‑AI cooperation may accelerate funding and deployment of advanced models, influencing global AI capex cycles and Indian export opportunities.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 2,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-07T10:47:52+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "f5c3aefb527d",
+      "bucket": "india_economy",
+      "headline": "RBI penal‑interest rule on CRR/SLR shortfalls hikes bank funding costs",
+      "what_happened": "RBI issued a circular changing the bank rate applied as penal interest on shortfalls in CRR and SLR requirements.",
+      "why_it_matters": "Higher penal interest raises borrowing costs for banks with liquidity gaps, tightening margins for banks and NBFCs and potentially denting their stock performance.",
+      "action": "Review exposure to banks with low CRR/SLR buffers and adjust credit‑risk assumptions.",
+      "priority": 9,
+      "scores": {
+        "ca": 1,
+        "business": 7,
+        "market": 3,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+        "published": "2026-12-07T13:06:40.327427+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "cdc8a4ffa8da",
+      "bucket": "india_economy",
+      "headline": "RBI issues new directions for non‑resident investment in debt instruments",
+      "what_happened": "The RBI released updated guidelines governing foreign portfolio investments in Indian debt securities.",
+      "why_it_matters": "Easier access for NRIs can boost FII inflows into Indian bonds, lowering G‑sec yields and supporting rupee stability.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 6,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+        "published": "2026-12-07T13:06:40.327155+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "9b4d93cb4ef4",
+      "bucket": "india_economy",
+      "headline": "RBI publishes October data on ECB, FCCB and RDB issuances",
+      "what_happened": "The RBI released figures on external commercial borrowings, foreign‑currency convertible bonds and rupee‑denominated bonds for October 2026.",
+      "why_it_matters": "Higher external borrowing could raise the dollar‑denominated debt burden, affecting FX pressure on the rupee and corporate financing costs.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 4,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+        "published": "2026-12-07T13:06:40.887027+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4a7414cc90d0",
+      "bucket": "india_economy",
+      "headline": "Amendment to Foreign Exchange Risk Reserve (FERR) rules",
+      "what_happened": "The RBI amended the Master Direction on Foreign Exchange Risk Reserve, updating compliance requirements for authorised dealers.",
+      "why_it_matters": "Stricter FERR compliance may tighten FX funding for banks, influencing intra‑day rupee volatility and FX‑linked exposures.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 2,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+        "published": "2026-12-07T13:06:40.329466+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "2e63e3a93767",
+      "bucket": "india_economy",
+      "headline": "India’s push to become a chip powerhouse faces significant hurdles",
+      "what_happened": "Experts say that despite government support, catching up with Taiwan or South Korea in semiconductor manufacturing will take time.",
+      "why_it_matters": "Delays in domestic chip production could limit AI hardware capex for Indian IT firms, shaping sector growth expectations.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 6,
+        "market": 3,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-07T00:28:13+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4391f87249a2",
+      "bucket": "markets",
+      "headline": "RBI’s Standing Liquidity Facility adds ₹75 bn overnight funding",
+      "what_happened": "The RBI announced a standing liquidity facility for primary dealers, providing up to ₹75 bn of overnight funds.",
+      "why_it_matters": "The facility caps money‑market rates after the repo hike, stabilising short‑term yields and supporting G‑sec pricing.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 7,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+        "published": "2026-12-07T13:06:40.327484+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "27d29cd70011",
+      "bucket": "markets",
+      "headline": "Nifty IT index jumps 3% to 34,033",
+      "what_happened": "The Nifty IT index rose nearly 3% driven by strong buying in IT stocks such as TCS and Tech Mahindra.",
+      "why_it_matters": "IT sector strength lifts broader equity sentiment and supports exposure to Indian exporters and the technology theme.",
+      "action": "Re‑evaluate IT sector weightings in equity portfolios.",
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 7,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html",
+        "published": "2026-12-07T04:37:53+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "79c364e1a61d",
+      "bucket": "markets",
+      "headline": "Premature redemption of SGB 2021‑22 Series III opens",
+      "what_happened": "The RBI announced that premature redemption of the 2021‑22 Sovereign Gold Bond series is permitted after the fifth year.",
+      "why_it_matters": "Redemption may increase supply of gold‑linked bonds, modestly supporting demand for physical gold and influencing gold‑related portfolios.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 6,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
+        "published": "2026-12-07T13:06:40.886651+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
