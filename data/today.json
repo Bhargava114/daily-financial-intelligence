@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T19:48:01.470380+05:30",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T21:57:38.171828+05:30",
   "scoring": "gemini",
   "stats": {
-    "items": 11,
-    "actions": 5,
-    "candidates": 187,
+    "items": 9,
+    "actions": 3,
+    "candidates": 198,
     "sources_ok": 24,
     "sources_failed": 5,
     "sources_blocked": 10
   },
   "five_minutes": [
-    "Widening US trade deficit to $120.3 billion signals a drag on US Q4 GDP growth while pressuring USD sentiment.",
-    "Nvidia delayed financial filing and internal control warnings threaten global AI capex equity momentum.",
-    "Oversubscribed ₹1 lakh crore VRR auction confirms elevated banking system liquidity demand in India.",
-    "RBI finalized SFB-to-Universal Bank transition rules, setting clearer capital and structural milestones for aspirational lenders.",
-    "Formal non-resident debt directions take effect, streamlining foreign portfolio access to Indian G-Sec markets."
+    "Escalating political pressure on the Fed complicates US rate expectations and risks spiking Treasury yields.",
+    "Smuggling charges over Nvidia chip diversions to China deepen US export sanction risks for global tech supply chains.",
+    "RBI formalizes debt investment directions for non-residents, streamlining FPI capital inflow routes into Indian paper.",
+    "Indian short-term paper yields stay firm as the 364-day T-bill cut-off settles at 6.75%.",
+    "Bank liquidity costs tighten further as RBI aligns penal interest rates for CRR and SLR shortfalls."
   ],
   "theses": [
     {
-      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "thesis": "Crypto is rising because markets expect a global recession",
       "verdict": "no_signal",
       "note": ""
     },
     {
-      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline",
       "verdict": "supports",
-      "note": "US trade deficit widened sharply by $15.8 billion to $120.3 billion in October as import growth outpaced exports, creating a heavy drag on net trade and Q4 GDP estimates."
+      "note": "Political friction between the administration and the Fed over interest rates risks damaging monetary policy credibility and destabilizing bond markets."
     },
     {
-      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "thesis": "Gold and silver will NOT rise further even in a recession",
       "verdict": "no_signal",
       "note": ""
     },
@@ -68,69 +68,45 @@
   ],
   "items": [
     {
-      "id": "dad0d1507716",
+      "id": "4b292c0b09a0",
       "bucket": "global",
-      "headline": "Widening US trade deficit to $120.3 billion signals a drag on Q4 GDP growth and pressures the dollar",
-      "what_happened": "The U.S. goods and services trade deficit widened from $104.5 billion in September to $120.3 billion in October 2026, driven by a $14.6 billion expansion in the goods deficit as imports outpaced exports.",
-      "why_it_matters": "A deteriorating net export calculation directly subtracts from US Q4 real GDP tracking estimates, easing US Treasury yields and softening dollar momentum. For your cross-asset portfolio, a softer greenback provides tactical relief to emerging market FX including USD/INR.",
-      "action": "Adjust US Q4 GDP tracking models downward to reflect the net trade drag.",
+      "headline": "Heightened political pressure on Fed rate policy risks unanchoring US inflation expectations and driving Treasury yields higher",
+      "what_happened": "The Federal Reserve faces an upcoming rate decision while under public pressure from Donald Trump to execute immediate rate cuts.",
+      "why_it_matters": "Political interference in monetary policy creates friction around the Fed's rate path, threatening higher long-term Treasury yields. Volatile US bond markets will keep dollar strength elevated, maintaining headwind pressure on FII inflows into Indian equities.",
+      "action": "Review US duration exposure and monitor Fed communications for shifts in terminal rate guidance.",
       "priority": 8,
       "scores": {
         "ca": 1,
-        "business": 8,
-        "market": 8,
-        "global": 9
+        "business": 6,
+        "market": 9,
+        "global": 10
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "US BEA (GDP, PCE)",
-        "tier": "data",
-        "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-        "published": "2026-12-08T13:30:00+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "843cec9d55bd",
-      "bucket": "india_economy",
-      "headline": "RBI's updated SFB licensing amendment creates clear structural roadmap for transition to universal banks",
-      "what_happened": "RBI issued amendment guidelines regarding voluntary transition of Small Finance Banks to Universal Banks to provide structural clarity to aspiring SFBs.",
-      "why_it_matters": "A formal pathway allows qualifying SFBs to lower borrowing costs and expand operational scope once converted. This enhances long-term equity valuations for top-tier SFBs while shifting competitive dynamics in retail banking.",
-      "action": "Check eligibility criteria against listed SFB balance sheets to identify transition candidates.",
-      "priority": 7,
-      "scores": {
-        "ca": 6,
-        "business": 8,
-        "market": 7,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI Notifications",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
-        "published": "2026-12-08T14:13:14.983114+00:00"
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-09T16:08:33+00:00"
       },
       "also_reported_by": [
-        "RBI Notifications"
+        "CNBC · Economy",
+        "Guardian Business"
       ]
     },
     {
       "id": "cdc8a4ffa8da",
       "bucket": "india_economy",
-      "headline": "RBI non-resident debt rules take effect, consolidating framework for FII flows into Indian G-Secs",
-      "what_happened": "RBI published the comprehensive Non-resident Investment in Debt Instruments Directions 2026 alongside FEMA debt instrument amendment regulations.",
-      "why_it_matters": "The finalized directions streamline foreign portfolio investor access to rupee debt, improving operational transparency. Clearer entry rules support steady foreign inflows into 10Y G-Secs, helping cap domestic sovereign yields.",
+      "headline": "RBI debt investment directions operationalize consolidated framework for foreign portfolio capital inflows",
+      "what_happened": "The RBI released the Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 alongside FEMA debt amendment regulations.",
+      "why_it_matters": "Following yesterday's regulatory update, this gives institutional investors definitive ground rules for non-resident capital allocation into sovereign and corporate bonds. Clearer access channels support structural FPI inflows into G-secs and help anchor domestic yields.",
       "action": null,
       "priority": 7,
       "scores": {
-        "ca": 7,
-        "business": 6,
-        "market": 8,
+        "ca": 5,
+        "business": 7,
+        "market": 9,
         "global": 6
       },
       "confidence": "high",
@@ -140,48 +116,102 @@
         "name": "RBI Notifications",
         "tier": "primary",
         "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
-        "published": "2026-12-08T14:13:14.982671+00:00"
+        "published": "2026-12-09T16:26:17.503475+00:00"
       },
       "also_reported_by": [
         "RBI Notifications"
       ]
     },
     {
-      "id": "ef2df57d55c1",
-      "bucket": "markets",
-      "headline": "Nvidia internal control weaknesses and delayed financial filing threaten AI momentum and tech valuations",
-      "what_happened": "Nvidia shares declined after disclosing material weaknesses in internal controls over financial reporting that delayed its official filing, alongside Congressional scrutiny over non-public acquisition agreements.",
-      "why_it_matters": "Governance glitches at the anchor stock of the AI capex boom risk derailing global tech sector multiples and broad risk sentiment. Indian IT exporters and domestic tech sentiment face spillover volatility if US tech capex assumptions are questioned.",
-      "action": "Review tactical exposure to global tech funds and Indian IT export plays sensitive to US tech sentiment.",
-      "priority": 8,
+      "id": "4391f87249a2",
+      "bucket": "india_economy",
+      "headline": "RBI adjusts Standing Liquidity Facility terms for Primary Dealers following repo rate modification",
+      "what_happened": "The RBI updated the Standing Liquidity Facility guidelines for Primary Dealers to align facility borrowing rates with the latest MPC repo rate stance.",
+      "why_it_matters": "Advancing yesterday's liquidity framework changes, higher facility borrowing costs tighten backstop liquidity for Primary Dealers. This directly increases short-term funding costs in interbank and money markets.",
+      "action": null,
+      "priority": 7,
       "scores": {
-        "ca": 3,
-        "business": 9,
-        "market": 9,
-        "global": 8
+        "ca": 4,
+        "business": 6,
+        "market": 8,
+        "global": 4
       },
       "confidence": "high",
-      "is_update": false,
-      "update_note": null,
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
       "source": {
-        "name": "BBC Business",
-        "tier": "wire",
-        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-07T21:16:30+00:00"
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+        "published": "2026-12-09T16:26:17.503725+00:00"
       },
-      "also_reported_by": []
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
     },
     {
-      "id": "16b56a1d0060",
+      "id": "843cec9d55bd",
+      "bucket": "india_economy",
+      "headline": "RBI sets clear transition criteria for Small Finance Banks aiming for universal bank conversion",
+      "what_happened": "RBI released the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026.",
+      "why_it_matters": "Building on yesterday's structural update, the guidelines provide a regulatory roadmap for SFBs to scale their capital base and deposit mix before filing universal banking applications.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 6,
+        "business": 7,
+        "market": 6,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+        "published": "2026-12-09T16:26:17.503898+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "f46a552a699f",
       "bucket": "markets",
-      "headline": "Strong 14-day VRR demand of ₹1.33 lakh crore highlights persistent tightness in Indian banking liquidity",
-      "what_happened": "RBI's 14-day VRR auction received ₹1,32,690 crore in bids against a notified ₹1,00,000 crore, allotting ₹1,00,016 crore at a cut-off rate of 6.01% and weighted average rate of 6.02%.",
-      "why_it_matters": "High bid-to-cover ratios demonstrate that commercial banks are aggressively absorbing central bank liquidity to meet reserve needs. This keeps short-end money market yields firm, sustaining elevated short-term funding costs for NBFCs.",
+      "headline": "Smuggling charges over Nvidia chip diversions to China deepen tech supply chain and regulatory risks",
+      "what_happened": "An executive linked to Megaspeed was charged with illegally rerouting billions of dollars in restricted Nvidia AI hardware to China.",
+      "why_it_matters": "Expanding on yesterday's governance concerns surrounding Nvidia, tougher US sanction enforcement will increase compliance drag and restrict upside across global hardware supply chains. This prolongs valuation risks for global and Indian tech exporters tied to the AI capex ecosystem.",
       "action": null,
       "priority": 7,
       "scores": {
         "ca": 2,
         "business": 7,
+        "market": 8,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-08T18:58:15+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "6aba9b67dbf3",
+      "bucket": "markets",
+      "headline": "Indian T-bill auction cut-offs show persistent tightness at the short end with 364-day paper yielding 6.75%",
+      "what_happened": "RBI auctioned ₹23,000 crore across 91-day (6.14%), 182-day (6.65%), and 364-day (6.75%) Treasury Bills with strong bid coverage.",
+      "why_it_matters": "Firm short-end yields demonstrate that money market conditions remain tight despite heavy institutional participation. Elevated T-bill rates keep short-term commercial paper costs high for domestic banks and NBFCs.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 5,
         "market": 8,
         "global": 3
       },
@@ -191,132 +221,26 @@
       "source": {
         "name": "RBI",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147",
-        "published": "2026-12-08T14:13:14.552940+00:00"
-      },
-      "also_reported_by": [
-        "BusinessLine",
-        "Mint · Markets",
-        "RBI"
-      ]
-    },
-    {
-      "id": "4391f87249a2",
-      "bucket": "markets",
-      "headline": "Standing Liquidity Facility implementation provides liquidity backstop for Primary Dealers",
-      "what_happened": "RBI issued operational guidelines updating the Standing Liquidity Facility for Primary Dealers following the policy repo rate adjustment.",
-      "why_it_matters": "Ensuring structured liquidity access for primary dealers stabilizes government bond auction underwriting and prevents sharp spikes in short-term G-Sec yields during supply absorption.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 4,
-        "business": 5,
-        "market": 7,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
-      "source": {
-        "name": "RBI Notifications",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
-        "published": "2026-12-08T14:13:14.982966+00:00"
-      },
-      "also_reported_by": [
-        "RBI Notifications"
-      ]
-    },
-    {
-      "id": "66f9c6ed8cc8",
-      "bucket": "markets",
-      "headline": "Call money rate holding at 6.06% reflects sustained interbank liquidity tightness",
-      "what_happened": "RBI money market data for December 07 showed overnight segment volume of ₹8.04 lakh crore with Call Money weighted average rate at 6.06% and Triparty Repo at 5.97%.",
-      "why_it_matters": "Call money floating near the repo ceiling indicates tight friction in money distribution across commercial banks, reinforcing firm short-end money market yields.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 1,
-        "business": 5,
-        "market": 7,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
-        "published": "2026-12-08T14:13:14.553147+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "2b1e726538cc",
-      "bucket": "markets",
-      "headline": "State bond auctions clear around 8.10% yields, defining benchmark spreads over 10Y G-Secs",
-      "what_happened": "RBI completed the state government securities auction for Assam, Bihar, and Chhattisgarh, issuing long-tenor state debt (2036-2051) with re-issues around 8.10% cut-offs.",
-      "why_it_matters": "State development loan yields near 8.10% establish the term premium for sub-sovereign paper over 10Y G-Secs, offering corporate bond desks an attractive yield anchor for long-duration statutory allocation.",
-      "action": null,
-      "priority": 5,
-      "scores": {
-        "ca": 2,
-        "business": 4,
-        "market": 6,
-        "global": 1
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
-        "published": "2026-12-08T14:13:14.552667+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156",
+        "published": "2026-12-09T16:26:19.527563+00:00"
       },
       "also_reported_by": [
         "RBI"
       ]
-    },
-    {
-      "id": "8881b07ac00a",
-      "bucket": "ca_work",
-      "headline": "RBI draft directions mandate standardized interest rate disclosures across REs and microfinance lenders",
-      "what_happened": "RBI released draft amendment directions for regulated entities reviewing existing instructions on interest rate disclosures on loans and microfinance products.",
-      "why_it_matters": "Harmonizing rate disclosure rules increases regulatory compliance rigor for retail lenders and NBFCs, curtailing opaque fee structures. Margins on high-yield microfinance and retail loan books could face compression as rate transparency increases.",
-      "action": "Review client loan disclosure templates for compliance with the draft RBI framework.",
-      "priority": 7,
-      "scores": {
-        "ca": 8,
-        "business": 7,
-        "market": 6,
-        "global": 1
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
-        "published": "2026-12-08T14:13:14.552758+00:00"
-      },
-      "also_reported_by": []
     },
     {
       "id": "f5c3aefb527d",
       "bucket": "ca_work",
-      "headline": "Revised Bank Rate penal interest structure solidifies non-compliance penalties on CRR and SLR shortfalls",
-      "what_happened": "RBI notified changes in penal interest calculations on CRR/SLR shortfalls tied to the updated Bank Rate announced in the monetary policy statement.",
-      "why_it_matters": "Higher penalty rates raise the explicit cost of liquidity mismanagement for commercial banks. Balance sheet managers will need to maintain stricter reserve buffers, adding minor marginal cost pressure during liquidity squeezes.",
+      "headline": "Bank Rate adjustment increases penal interest costs on bank CRR and SLR reserve shortfalls",
+      "what_happened": "RBI updated the penal interest structure for bank shortfalls in CRR and SLR requirements following the policy Bank Rate revision.",
+      "why_it_matters": "Continuing yesterday's penalty framework release, commercial banks face steeper daily penalties for reserve default. Treasury desks must hold larger liquidity buffers, raising the cost of statutory compliance.",
       "action": null,
-      "priority": 7,
+      "priority": 6,
       "scores": {
-        "ca": 8,
-        "business": 5,
-        "market": 6,
-        "global": 1
+        "ca": 7,
+        "business": 6,
+        "market": 7,
+        "global": 2
       },
       "confidence": "high",
       "is_update": true,
@@ -325,32 +249,57 @@
         "name": "RBI Notifications",
         "tier": "primary",
         "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-        "published": "2026-12-08T14:13:14.982932+00:00"
+        "published": "2026-12-09T16:26:17.503685+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "79c364e1a61d",
-      "bucket": "watchlist",
-      "headline": "Redemption price finalized for SGB 2021-22 Series III premature exit window",
-      "what_happened": "RBI announced the redemption price for premature redemption of Sovereign Gold Bond 2021-22 Series III due on December 08, 2026, marking five years since issuance.",
-      "why_it_matters": "Investors exercising the 5-year exit window can rebalance physical vs paper gold exposure. For your asset allocation framework, evaluating exit yields versus current spot gold levels helps determine whether to lock in sovereign gold gains.",
-      "action": "Compare client SGB redemption proceeds against spot gold prices for portfolio tax-efficient rebalancing.",
+      "id": "b590eb436c68",
+      "bucket": "ca_work",
+      "headline": "RBI opens premature exit window for Sovereign Gold Bond 2019-20 Series VII",
+      "what_happened": "RBI published the official premature redemption price for SGB 2019-20 Series VII ahead of its December 10, 2026 interest payment date.",
+      "why_it_matters": "Establishes the fixed liquidity exit price for investors holding five-year-old sovereign gold paper who want to reallocate capital before full maturity.",
+      "action": "Notify wealth clients holding SGB 2019-20 Series VII of the redemption valuation ahead of the December 10 deadline.",
       "priority": 6,
       "scores": {
-        "ca": 5,
+        "ca": 7,
         "business": 4,
         "market": 7,
-        "global": 4
+        "global": 3
       },
       "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
+      "is_update": false,
+      "update_note": null,
       "source": {
         "name": "RBI",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
-        "published": "2026-12-08T14:13:14.553220+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161",
+        "published": "2026-12-09T16:26:19.527285+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "716b5d11c796",
+      "bucket": "ca_work",
+      "headline": "SEBI extends implementation deadlines for Separate Business Units and half-yearly reporting",
+      "what_happened": "SEBI granted an extension for market intermediaries to comply with Separate Business Unit (SBU) ring-fencing rules and revised half-yearly submissions.",
+      "why_it_matters": "Gives entity compliance teams and statutory auditors additional time to restructure operations and update internal control reporting systems.",
+      "action": "Update client audit compliance schedules to reflect extended SEBI submission dates.",
+      "priority": 5,
+      "scores": {
+        "ca": 8,
+        "business": 5,
+        "market": 4,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+        "published": "2026-12-09T16:26:18.870818+00:00"
       },
       "also_reported_by": []
     }
