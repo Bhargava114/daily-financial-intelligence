@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:22:05.893854+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 9,
+    "actions": 3,
+    "candidates": 203,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "FOMC economic projections will recalibrate the expected policy rate path, dictating US Treasury yields and dollar strength.",
+    "US banking agencies finalized capital framework modernization rules, defining balance-sheet constraints for large lenders.",
+    "The RBI issued its Responsible AI framework, mandating formal algorithmic governance and auditability for Indian banks and NBFCs.",
+    "Bank of Japan wholesale inflation prints will guide rate normalization odds, directly affecting global yen carry trade liquidity.",
+    "The RBI fixed the premature redemption price for the 2019 Sovereign Gold Bond tranche, crystalizing multi-year gains for early holders."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "6602629b2772",
+      "bucket": "global",
+      "headline": "FOMC economic projections reset US rate path and Treasury yield trajectory",
+      "what_happened": "The Federal Reserve Board and FOMC released updated Summary of Economic Projections following the December 8-9 policy meeting.",
+      "why_it_matters": "The revised dot plot and growth outlook define market pricing for the pace of Fed easing into next year. Shifts in US policy rate expectations drive Treasury yields and the DXY, directly steering foreign institutional flows into emerging markets.",
+      "action": "Review dot plot revisions against current 10Y US Treasury yields to reassess dollar funding cost assumptions.",
+      "priority": 9,
+      "scores": {
+        "ca": 3,
+        "business": 7,
+        "market": 9,
+        "global": 10
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Federal Reserve",
+        "tier": "primary",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "published": "2026-12-09T19:00:00+00:00"
+      },
+      "also_reported_by": [
+        "Federal Reserve",
+        "Federal Reserve · All"
+      ]
+    },
+    {
+      "id": "bf080fe1dfcc",
+      "bucket": "global",
+      "headline": "Final US bank capital rules clarify balance-sheet constraints for large lenders",
+      "what_happened": "US federal banking agencies issued final rules modernizing the regulatory capital framework for large banking organizations.",
+      "why_it_matters": "Finalizing large bank capital charges dictates US money-center balance sheet capacity for corporate credit, repo intermediation, and bond market making. Regulatory certainty across top-tier lenders establishes the baseline for global dollar liquidity conditions.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 6,
+        "business": 8,
+        "market": 8,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Federal Reserve · All",
+        "tier": "primary",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+        "published": "2026-12-10T16:45:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "d193aca1899b",
+      "bucket": "global",
+      "headline": "Japan's wholesale inflation print tests Bank of Japan rate normalization pace",
+      "what_happened": "The Bank of Japan published the Corporate Goods Price Index for November 2026.",
+      "why_it_matters": "Persistent wholesale price pressures reinforce expectations that the BoJ will proceed with monetary policy normalization. Continued yield divergence tightening supports the Japanese yen, raising the hurdle for global yen carry trades and emerging market risk appetite.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 8,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+        "published": "2026-12-09T23:50:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "a88ff7ff85bd",
+      "bucket": "global",
+      "headline": "US state PCE reveals spending disparities beneath headline 2.6% growth",
+      "what_happened": "The US BEA reported that real personal consumption expenditures increased 2.6% nationally in 2025, but state performance diverged sharply from 5.6% growth in Florida to -0.1% in Nebraska and Utah.",
+      "why_it_matters": "Regional divergence demonstrates that US consumption momentum is heavily concentrated in high-inbound migration states rather than broad-based. Contraction in interior states indicates selective household balance-sheet strain under cumulative interest rate pressure.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 6,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "US BEA (GDP, PCE)",
+        "tier": "data",
+        "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+        "published": "2026-12-10T13:30:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "67bac21d4325",
+      "bucket": "india_economy",
+      "headline": "RBI's AI framework forces lenders to upgrade model governance and audit compliance",
+      "what_happened": "The Reserve Bank of India issued its Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) for the financial sector.",
+      "why_it_matters": "Regulated banks and NBFCs must now integrate formal board oversight, algorithmic risk validation, and auditability into their automated underwriting and credit systems. For your CA audit practice, this elevates technology compliance standards and operational risk review across financial clients.",
+      "action": "Verify whether banking and NBFC clients have begun formalizing model risk validation frameworks aligned with the RAAI guidance.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 5,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+        "published": "2026-12-10T19:49:39.833519+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "b8dfeec870e8",
+      "bucket": "india_economy",
+      "headline": "RBI caps rural cooperative exposure risks through finalized concentration directions",
+      "what_happened": "The Reserve Bank of India issued final directions on concentration risk management for Rural Co-operative Banks and repealed the older framework.",
+      "why_it_matters": "Standardizing single and group exposure limits reins in concentrated regional credit risk across cooperative lenders. The tighter ceilings limit large promoter exposures at the grassroots level, re-routing bulk credit demand toward commercial banks.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 4,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+        "published": "2026-12-10T19:49:40.925936+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "a01cc40d0545",
+      "bucket": "markets",
+      "headline": "SGB 2019-20 Series I premature redemption price set as investors harvest gold gains",
+      "what_happened": "The RBI fixed the premature redemption price for Sovereign Gold Bond 2019-20 Series I due on December 11, 2026, marking five years since its June 2019 issuance.",
+      "why_it_matters": "Investors exercising the early redemption window are locking in substantial cumulative capital appreciation after gold's multi-year appreciation. The capital released will test rollover demand across domestic debt securities and secondary market allocations.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 6,
+        "business": 5,
+        "market": 7,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+        "published": "2026-12-10T19:49:40.925828+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "514637929635",
+      "bucket": "ca_work",
+      "headline": "SEC recordkeeping overhaul intensifies scrutiny on off-channel communications for registered advisers",
+      "what_happened": "The SEC proposed amendments modernizing the recordkeeping rule under the Investment Advisers Act of 1940 to address off-channel communications by investment advisers and broker-dealers.",
+      "why_it_matters": "The proposal broadens digital record retention obligations to current messaging technologies, increasing compliance and audit trail requirements for offshore investment managers and cross-border advisory practices.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 5,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEC",
+        "tier": "primary",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+        "published": "2026-12-10T14:57:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "716b5d11c796",
+      "bucket": "ca_work",
+      "headline": "SEBI reporting timeline relief eases operational pressure on market intermediaries",
+      "what_happened": "SEBI extended the compliance deadlines for implementing Separate Business Units (SBUs) and submitting revised Half Yearly Reports.",
+      "why_it_matters": "The deferral grants regulated market intermediaries and corporate compliance teams operational breathing space to adjust internal structures and reporting formats before mandatory statutory filings.",
+      "action": "Update intermediary clients' regulatory compliance calendars to reflect the revised half-yearly report submission deadline.",
+      "priority": 5,
+      "scores": {
+        "ca": 8,
+        "business": 5,
+        "market": 4,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+        "published": "2026-12-10T19:49:40.189353+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
