@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T23:29:29.293920+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 9,
+    "actions": 1,
+    "candidates": 207,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "US CPI holds at 3.7% in November, keeping Fed’s near‑term rate‑cut expectations modest.",
+    "FX turnover surge indicates heightened USD demand, suggesting near‑term INR pressure.",
+    "October BoP shows widening current‑account deficit, adding to external financing needs.",
+    "RBI’s new non‑resident debt investment directions should support demand for 10‑yr G‑secs.",
+    "SLF rate hike for primary dealers passes through repo increase, tightening short‑term funding."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as a recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "6eca7b63b487",
+      "bucket": "global",
+      "headline": "US CPI holds at 3.7% in November, keeping Fed’s near‑term rate‑cut expectations modest",
+      "what_happened": "Consumer price index for November unchanged at 3.7% year‑over‑year.",
+      "why_it_matters": "Steady inflation reduces urgency for Fed cuts, supporting higher US yields and a stronger USD, which can pressure INR and affect FII flows into Indian equities and bonds.",
+      "action": "Monitor Fed’s next policy meeting for rate‑cut signals.",
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-10T14:37:50+00:00"
+      },
+      "also_reported_by": [
+        "BBC Business"
+      ]
+    },
+    {
+      "id": "42f14f8c8ec7",
+      "bucket": "india_economy",
+      "headline": "FX turnover surge indicates heightened USD demand, suggesting near‑term INR pressure",
+      "what_happened": "RBI reported increased daily merchant and inter‑bank USD transactions for the week of Nov 23‑27 2026.",
+      "why_it_matters": "Higher USD turnover points to stronger dollar demand, likely pressuring the INR lower and raising the import bill, which can affect equity exposures to import‑dependent sectors.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168",
+        "published": "2026-12-10T17:58:46.698417+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "f712f70b39a6",
+      "bucket": "india_economy",
+      "headline": "October BoP shows widening current‑account deficit, adding to external financing needs",
+      "what_happened": "Preliminary balance‑of‑payments data for October 2026 show the current‑account balance at a deficit of $18.9 billion.",
+      "why_it_matters": "A larger deficit increases reliance on capital inflows, keeping pressure on the INR and potentially lifting G‑sec yields if foreign demand softens.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+        "published": "2026-12-10T17:58:46.698149+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "cdc8a4ffa8da",
+      "bucket": "india_economy",
+      "headline": "RBI’s new non‑resident debt investment directions should support demand for 10‑yr G‑secs",
+      "what_happened": "RBI issued revised directions governing non‑resident investment in Indian debt instruments.",
+      "why_it_matters": "Eased rules are likely to attract more foreign portfolio investment into sovereign bonds, helping to keep the 10‑year yield from rising sharply.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+        "published": "2026-12-10T17:58:46.238413+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "c6bf09a6a98d",
+      "bucket": "india_economy",
+      "headline": "FEMA amendment expands foreign debt instrument channels, potentially boosting offshore dollar funding for Indian issuers",
+      "what_happened": "The Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations were notified on Dec 4 2026.",
+      "why_it_matters": "Broader permission for foreign investors to hold Indian debt may increase dollar‑denominated borrowing, affecting corporate FX exposure and the supply of rupee‑linked securities.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+        "published": "2026-12-10T17:58:46.236870+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4391f87249a2",
+      "bucket": "india_economy",
+      "headline": "SLF rate hike for primary dealers passes through repo increase, tightening short‑term funding for market makers",
+      "what_happened": "RBI increased the policy repo rate and adjusted the Standing Liquidity Facility terms for primary dealers.",
+      "why_it_matters": "Higher SLF cost raises short‑term funding rates for dealers, which can lift short‑end yields and affect bond market liquidity.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+        "published": "2026-12-10T17:58:46.238788+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "f5c3aefb527d",
+      "bucket": "markets",
+      "headline": "Penal interest rate on CRR/SLR shortfalls raised, increasing cost of reserve shortfalls for banks",
+      "what_happened": "RBI announced a higher bank rate for penal interest on CRR and SLR shortfalls.",
+      "why_it_matters": "Higher penal interest raises funding costs for banks and NBFCs with reserve deficits, potentially compressing net interest margins and influencing credit‑sector valuations.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+        "published": "2026-12-10T17:58:46.238737+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "d0be0043f4a1",
+      "bucket": "markets",
+      "headline": "RBI draft amendment on NBFC share‑acquisition aims to tighten control, could curb consolidation in the sector",
+      "what_happened": "RBI invited public comments on proposed directions regulating acquisition of shareholding or control in NBFCs.",
+      "why_it_matters": "Stricter rules may slow M&A activity among NBFCs, impacting valuations and growth prospects for the sector.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+        "published": "2026-12-10T17:58:46.698215+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "a01cc40d0545",
+      "bucket": "markets",
+      "headline": "Premature redemption option for 2019‑20 SGB may trigger outflows from gold bonds, modestly easing gold demand",
+      "what_happened": "RBI announced the redemption price for early redemption of Sovereign Gold Bond Series I.",
+      "why_it_matters": "Allowing early exits could lead investors to sell gold bonds, slightly reducing demand for physical gold and affecting gold‑related equities and the SGB market.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+        "published": "2026-12-10T17:58:46.697927+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
