@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:52:13.611878+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 14,
+    "actions": 4,
+    "candidates": 192,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "Middle East peace hopes drive crude to multi-month lows, easing India's import bill and relieving pressure on the rupee.",
+    "India's October current account deficit narrowed to $18.9 billion, stabilizing short-term external balance metrics.",
+    "Strong institutional demand at RBI's government bond auction anchored 10-year yields at 7.21%.",
+    "Draft RBI rules on NBFC ownership raise fit-and-proper hurdles for private equity acquisitions in shadow banks.",
+    "SEBI extended execution timelines for Separate Business Units, giving financial intermediaries temporary compliance relief."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "854d82dc1bc1",
+      "bucket": "global",
+      "headline": "WTO trade barometer points to Q4 resilience as global AI capex sustains electronic component demand",
+      "what_happened": "The WTO Goods Trade Barometer signaled sustained global merchandise trade strength into Q4 2026, driven by export orders, container shipping recovery, and high demand for electronic components.",
+      "why_it_matters": "Persistent international demand for tech hardware validates the ongoing global AI capex cycle, offering revenue tailwinds for Indian IT exporters and tech manufacturing supply chains.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 7,
+        "market": 7,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "WTO",
+        "tier": "primary",
+        "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+        "published": "2026-12-11T00:00:00+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "9ae23cb48356",
+      "bucket": "global",
+      "headline": "Bank of England caps funded reinsurance reliance to curtail systemic risk on UK life insurer balance sheets",
+      "what_happened": "The UK Prudential Regulation Authority finalized rules requiring life insurers to reflect funded reinsurance risks more conservatively on their balance sheets.",
+      "why_it_matters": "Stricter capital requirements on offshore risk transfers limit UK insurers' leverage, reducing liquidity inflows into global private credit and alternative assets.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of England",
+        "tier": "primary",
+        "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+        "published": "2026-12-11T10:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "005dace17c97",
+      "bucket": "global",
+      "headline": "Bank of Japan semiannual report highlights ongoing liquidity absorption as policy normalization proceeds",
+      "what_happened": "The Bank of Japan released the summary of its Semiannual Report on Currency and Monetary Control, detailing operations amid shifting policy settings.",
+      "why_it_matters": "Confirms steady BoJ monetary tightening, keeping global markets alert to potential unwinding of yen carry trades and global cross-asset volatility.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+        "published": "2026-12-11T05:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "0c00a0b4fb36",
+      "bucket": "india_economy",
+      "headline": "Narrowing October current account deficit at $18.9 billion stabilizes domestic FX buffers despite merchandise trade drag",
+      "what_happened": "RBI preliminary balance of payments data showed October 2026 net current account deficit at $18.9 billion, down from $20.0 billion a year earlier, bringing the April-October CAD to $44.5 billion.",
+      "why_it_matters": "The monthly CAD contraction relieves immediate pressure on foreign exchange reserves and the rupee, though the cumulative seven-month deficit expansion highlights ongoing external vulnerability.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 8,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+        "published": "2026-12-11T19:21:01.766972+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "17b3704b8a73",
+      "bucket": "india_economy",
+      "headline": "RBI's proposed NBFC ownership rules raise governance hurdles for M&A and private equity buyouts in systemic lenders",
+      "what_happened": "RBI issued draft amendment directions governing the acquisition of shareholding or control in NBFCs to enhance regulatory oversight as shadow banks increase in systemic importance.",
+      "why_it_matters": "Stricter prior-approval requirements and fit-and-proper scrutiny will lengthen deal timelines and increase compliance friction for private equity and corporate buyers targeting Indian NBFCs.",
+      "action": "Review deal pipeline and acquisition structures for clients seeking strategic stakes or control in NBFCs.",
+      "priority": 8,
+      "scores": {
+        "ca": 7,
+        "business": 8,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+        "published": "2026-12-11T19:21:01.767047+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "2dc31d391ccd",
+      "bucket": "india_economy",
+      "headline": "Updated liquidity facility terms for primary dealers reflect repo rate adjustments to maintain money market stability",
+      "what_happened": "RBI adjusted the terms of the Standing Liquidity Facility for Primary Dealers following the MPC's decision to alter the policy repo rate.",
+      "why_it_matters": "Re-aligning liquidity support costs ensures primary dealers can efficiently underwrite government debt auctions without distorting short-term money market rates.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+        "published": "2026-12-11T19:21:01.894564+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "ea68da497162",
+      "bucket": "markets",
+      "headline": "RBI sets SGB 2019-20 Series I redemption price as gold investors continue capitalising on multi-year highs",
+      "what_happened": "RBI published the official premature redemption price for Sovereign Gold Bond 2019-20 Series I falling due on December 11, 2026.",
+      "why_it_matters": "Establishes exact exit pricing for clients liquidating five-year-old gold bonds, helping private wealth clients evaluate redemption yields against physical market pricing.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 3,
+        "business": 4,
+        "market": 7,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+        "published": "2026-12-11T19:21:01.766725+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e76a8c321d33",
+      "bucket": "ca_work",
+      "headline": "RBI amends FEMA debt regulations to adjust foreign portfolio limits and debt inflow structures",
+      "what_happened": "RBI notified the Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026, modifying provisions governing foreign investment in Indian debt securities.",
+      "why_it_matters": "Revisions to FEMA debt investment rules alter the operational scope for offshore funds investing in Indian fixed income, requiring updates to client cross-border investment frameworks.",
+      "action": "Check modified FEMA debt regulations against existing FPI and non-resident investor debt allocation structures.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 7,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+        "published": "2026-12-11T19:21:01.892135+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "d1e36923581c",
+      "bucket": "ca_work",
+      "headline": "Formal RAAI guidance advances RBI's push for mandatory AI audit trails and model risk management across financial firms",
+      "what_happened": "RBI released finalized Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, following up on its earlier FREE-AI committee framework.",
+      "why_it_matters": "Firms must establish explicit audit trails, model risk governance, and ethical AI controls, expanding the internal audit scope for regulated financial entities.",
+      "action": "Incorporate AI model risk and algorithmic governance checks into financial sector client audit plans.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 5,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+        "published": "2026-12-11T19:21:01.767121+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "ffd44f8af6da",
+      "bucket": "ca_work",
+      "headline": "Repeal of legacy rural co-op concentration rules finalizes RBI's streamlined exposures framework",
+      "what_happened": "RBI officially issued the Rural Co-operative Banks Concentration Risk Management Repeal Directions 2026, completing the transition away from outdated exposure guidelines.",
+      "why_it_matters": "Formalizes yesterday's concentration risk updates, removing legacy compliance overlaps and locking in unified exposure limits for co-operative bank balance sheets.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 4,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+        "published": "2026-12-11T19:21:01.890977+00:00"
+      },
+      "also_reported_by": [
+        "RBI",
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "716b5d11c796",
+      "bucket": "ca_work",
+      "headline": "SEBI extends SBU ring-fencing and half-yearly reporting deadlines, granting compliance relief to market intermediaries",
+      "what_happened": "SEBI extended implementation timelines for establishing Separate Business Units (SBUs) and submitting revised Half-Yearly Reports for regulated entities.",
+      "why_it_matters": "Provides immediate operational relief to portfolio managers and brokers restructuring business arms, delaying mandatory audit and reporting submissions for this cycle.",
+      "action": "Update regulatory compliance calendars and audit submission targets for SEBI-registered intermediary clients.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+        "published": "2026-12-11T19:21:01.360833+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "44ae5c87be04",
+      "bucket": "ca_work",
+      "headline": "Bank rate adjustment automatically shifts CRR/SLR shortfall penalty rates for commercial banks",
+      "what_happened": "RBI notified changes to penal interest rates applicable to shortfalls in CRR and SLR requirements, linked to the updated Bank Rate.",
+      "why_it_matters": "Changes statutory penalty calculations for bank treasury desks failing to meet reserve ratios, affecting treasury compliance risk models and balance-sheet provisions.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 6,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+        "published": "2026-12-11T19:21:01.894515+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "9b8e0bee4631",
+      "bucket": "watchlist",
+      "headline": "Waning Middle East risk premium drops crude to multi-month lows, easing India's import bill and inflation pressure",
+      "what_happened": "Benchmark crude oil prices fell to their lowest level since August following US-Israel diplomatic developments that raised hopes of easing hostilities in the Middle East.",
+      "why_it_matters": "A sustained pullback in oil prices reduces India's trade deficit and headline CPI risks, relieving pressure on the INR and giving the RBI greater monetary flexibility.",
+      "action": null,
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 9,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-11T13:53:36+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times",
+        "Guardian Business",
+        "MarketWatch"
+      ]
+    },
+    {
+      "id": "737da369ed60",
+      "bucket": "watchlist",
+      "headline": "Strong demand at 10Y G-Sec auction cuts off yield at 7.21%, stabilizing long-end sovereign paper",
+      "what_happened": "RBI conducted the auction for the new GS 2036, receiving competitive bids worth ₹1.07 lakh crore against a notified amount of ₹34,000 crore, setting the cut-off yield at 7.2100%.",
+      "why_it_matters": "Over 3x bid cover reflects robust institutional demand for long-duration government paper, establishing a firm benchmark for corporate bond pricing and bank HTM portfolio valuations.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 8,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179",
+        "published": "2026-12-11T19:21:01.766131+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    }
+  ]
+}
