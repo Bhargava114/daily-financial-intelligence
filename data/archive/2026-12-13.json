@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T01:18:03.657960+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 11,
+    "actions": 6,
+    "candidates": 156,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "RBI announces a fresh ₹50,000 crore 14-day VRR auction for December 14 to alleviate persistent banking system cash deficits.",
+    "Upcoming ₹30,475 crore state loan auctions threaten to widen sovereign yield spreads over benchmark G-secs.",
+    "A firmer US dollar and elevated Treasury yields drove weekly declines of 2% in gold and 5% in silver.",
+    "RBI extends its revised securitisation directions to All India Financial Institutions, enforcing derecognition and capital norms on term lenders.",
+    "SEBI grants compliance relief by extending the deadlines for establishing Separate Business Units and filing revised half-yearly reports."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "supports",
+      "note": "MCX gold lost 2% and silver dropped 5% across the week as elevated Treasury yields and a stronger dollar capped metal prices."
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "2de68979af40",
+      "bucket": "india_economy",
+      "headline": "RBI injects another ₹50,000 crore via 14-day VRR to counter persistent interbank liquidity deficits",
+      "what_happened": "Following heavy bidding in earlier operations, the Reserve Bank of India scheduled an additional 14-day Variable Rate Repo auction of ₹50,000 crore on December 14, 2026, reversing on December 28.",
+      "why_it_matters": "The follow-up term repo confirms that systemic liquidity remains tightly constrained, preventing overnight call and TREPS rates from softening prematurely. For your money market and short-duration book, it keeps money market yields anchored near the policy ceiling until advance tax outflows clear.",
+      "action": "Track auction cut-off rates on Monday morning to evaluate spread compression across short-tenor debt instruments.",
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 8,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+        "published": "2026-12-12T19:46:34.868797+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "0c64614b344d",
+      "bucket": "india_economy",
+      "headline": "Heavy ₹30,475 crore state debt supply risks steepening the sub-sovereign curve and widening G-sec spreads",
+      "what_happened": "State governments announced an aggregate auction of ₹30,475 crore in State Government Securities (SGS) across multiple tenors, including re-issuances like Andhra Pradesh 7.56% 2039.",
+      "why_it_matters": "A supply print this large will test appetite among state-run banks and provident funds, threatening to widen SDL spreads over the 10-year G-sec benchmark. Expect supply concessions to weigh on the broader duration curve heading into the weekly settlement.",
+      "action": "Assess whether SDL-G-sec spreads widen past 40-45 bps during bidding to identify relative value switches in sovereign portfolios.",
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 8,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+        "published": "2026-12-12T19:46:34.869016+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "864c96a28388",
+      "bucket": "india_economy",
+      "headline": "Stalled US bilateral trade negotiations prompt India to accelerate alternate overseas trade pacts",
+      "what_happened": "With US bilateral trade talks dragging on without resolution, Indian trade negotiators are pivoting toward finalizing bilateral deals with other foreign partners.",
+      "why_it_matters": "A prolonged delay in formalizing US trade frameworks leaves key export sectors—such as textiles, engineering goods, and pharma—vulnerable to tariff friction and currency volatility. Broadening trade channels to alternative economies will be critical for sustaining export momentum and containing the merchandise trade deficit.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 5,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms",
+        "published": "2026-12-12T09:15:13+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times",
+        "Economic Times · Economy"
+      ]
+    },
+    {
+      "id": "d428f70ffce2",
+      "bucket": "markets",
+      "headline": "Dollar strength and sticky Treasury yields trigger 2% weekly drop in gold and 5% drop in silver",
+      "what_happened": "MCX gold fell 2% and silver sank 5% over the week despite a minor Friday rebound, weighed down by higher US yields and broader US dollar strength.",
+      "why_it_matters": "The sharp drop demonstrates how dollar firmness and rate expectations continue to erode non-yielding metal premiums, capping further upsides in gold despite broader macro worries. Watch the USD/INR import price transmission, as higher domestic landed costs could dampen physical import demand.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 8,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-12-december-2026-mcx-gold-falls-2-silver-tanks-5-this-week-where-are-prices-headed-11797051830263.html",
+        "published": "2026-12-12T05:21:03+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "90a5c39e944c",
+      "bucket": "markets",
+      "headline": "RBI issues ₹23,000 crore Treasury bill schedule across 91-day, 182-day, and 364-day tenors",
+      "what_happened": "The central bank announced auctions for ₹8,000 crore of 91-day, ₹8,000 crore of 182-day, and ₹7,000 crore of 364-day T-bills for auction on December 16, settling December 17.",
+      "why_it_matters": "Regular front-end supply alongside ongoing VRRs provides key pricing signals for corporate commercial paper and bank CD issuances. A high cut-off yield would signal sustained funding tightness across institutional treasuries.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 3,
+        "business": 5,
+        "market": 7,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+        "published": "2026-12-12T19:46:34.869835+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "730040c8dc18",
+      "bucket": "ca_work",
+      "headline": "RBI aligns All India Financial Institutions under revised securitisation standards, raising capital governance for large lenders",
+      "what_happened": "The Reserve Bank issued the All India Financial Institutions - Securitisation Transactions Amendment Directions, 2026, amending the baseline 2025 guidelines.",
+      "why_it_matters": "This extends yesterday's regulatory tightening directly to apex term lenders (such as NABARD, SIDBI, and EXIM Bank), standardizing credit derecognition, minimum holding periods, and capital deduction treatments across wholesale institutions. Your audit and balance-sheet advisory clients must ensure that loan transfer pricing and risk-retention models comply across non-bank institutional lines.",
+      "action": "Verify if institutional lending clients with active structured credit pass-throughs require recalibration of derecognition criteria before year-end financial disclosures.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 6,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+        "published": "2026-12-12T19:46:33.754305+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "d8d61ca08bbd",
+      "bucket": "ca_work",
+      "headline": "RBI revokes registrations of 36 NBFCs in continuing compliance and minimum net owned fund crackdown",
+      "what_happened": "Exercising powers under Section 45-IA (6) of the RBI Act, 1934, the RBI cancelled the Certificate of Registration of 36 NBFCs, including Agarwal Trexim and others.",
+      "why_it_matters": "The central bank continues to aggressively purge shell entities and non-compliant balance sheets that fail to meet scale-based regulations or net owned fund thresholds. From an audit and advisory standpoint, corporate groups holding legacy NBFC licenses face immediate risk of statutory winding up or forced asset transfers.",
+      "action": "Screen client group corporate structures to ensure any retained NBFC entities satisfy current Net Owned Funds (NOF) compliance and activity criteria.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 4,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+        "published": "2026-12-12T19:46:34.869368+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "716b5d11c796",
+      "bucket": "ca_work",
+      "headline": "SEBI defers Separate Business Unit setup and revised half-yearly reporting deadlines for regulated intermediaries",
+      "what_happened": "SEBI extended the statutory timelines for intermediaries to implement Separate Business Units (SBUs) and submit the revised half-yearly reports.",
+      "why_it_matters": "This grants welcome operational breathing room for market intermediaries and compliance heads who were facing tight deadlines to ring-fence operational units and adapt reporting workflows. It delays near-term restructuring costs for institutional brokers, research analysts, and advisory shops.",
+      "action": "Update regulatory compliance calendars and audit checklists for affected intermediary clients to reflect the revised submission window.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+        "published": "2026-12-12T19:46:33.397472+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "6f2b8b5e6f65",
+      "bucket": "ca_work",
+      "headline": "RBI updates FEMA export-import regulations, altering cross-border documentation and remittance timelines",
+      "what_happened": "The Reserve Bank notified the Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026, modifying procedural rules under FEMA 23(R).",
+      "why_it_matters": "Statutory adjustments to export-import procedures alter EDPMS/IDPMS reconciliation timelines, advance remittance guidelines, and compliance certifications for cross-border businesses. For corporate advisory and CA audit practices, this impacts documentation audits for corporate clients engaged in regular merchandise and software trade.",
+      "action": "Review the amended FEMA 23(R) clauses against ongoing import/export client compliance filings to confirm altered transaction caps or reporting deadlines.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 4,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
+        "published": "2026-12-12T19:46:33.756636+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "448d02461589",
+      "bucket": "ca_work",
+      "headline": "RBI drafts revised internal grievance directions to establish standardized dispute oversight across lenders",
+      "what_happened": "The Reserve Bank issued draft amendment directions on 'Internal Grievance Redress Mechanism' for regulated entities, aiming to enhance institutional consumer protection and customer service standards.",
+      "why_it_matters": "Banks and upper-layer NBFCs will need to upgrade board-level dispute reporting, turnaround times, and internal audit oversight over customer complaints. While operational rather than capital-intensive, failure to meet these escalated standards exposes lenders to targeted supervisory penalties.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 3,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+        "published": "2026-12-12T19:46:34.869126+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "2292a61aae2c",
+      "bucket": "ca_work",
+      "headline": "RBI mandates cyber resilience and digital payment security standards for non-bank payment operators",
+      "what_happened": "The central bank released Master Directions specifying binding cyber resilience and digital payment security controls applicable to all authorized non-bank Payment System Operators (PSOs).",
+      "why_it_matters": "The framework mandates institutional-grade data security, baseline encryption, and periodic third-party cybersecurity audits for non-bank payment gateways and wallets. Fintech entities will see direct compliance and IT overhead cost increases to avoid regulatory restrictions.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 3,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+        "published": "2026-12-12T19:46:33.756500+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
