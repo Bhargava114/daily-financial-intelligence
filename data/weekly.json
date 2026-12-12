@@ -1,39 +1,39 @@
 {
   "kind": "weekly",
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T18:04:53.037029+05:30",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:25:21.362110+05:30",
   "scoring": "gemini",
   "days_covered": 7,
-  "title": "Surprise RBI Rate Hike and US Payroll Contraction Fracture Global Policy Alignment",
+  "title": "Post-Hike Interbank Cash Deficits and Global Yield Calibration",
   "changed": [
-    "Global macro decoupled sharply at the week's close. A contraction in November US payrolls locked in expectations for Federal Reserve rate cuts and softened US dollar support, even as the Bank of Japan signaled potential policy tightening and stubborn domestic data fueled Canadian rate hike bets. Simultaneously, confirmation at a US Senate hearing of Nvidia chip smuggling into China triggered a slide in tech equities and raised the prospect of stricter hardware export restrictions.",
-    "Domestically, the monetary trajectory moved in the opposite direction. The RBI delivered a surprise repo rate hike to counter domestic inflation risks, reversing easing expectations and immediately lifting money market benchmarks. The policy move followed a Q2 current-account deficit print of $19.2 billion (2% of GDP). Persistent cash deficits kept call-money rates at 5.72%, prompting the RBI to inject ₹50,000 crore via overnight variable-rate repo before rolling over consecutive ₹75,000 crore operations to cap overnight volatility.",
-    "Sovereign and state debt markets faced heavy supply alongside higher benchmark costs. The RBI scheduled ₹36,000 crore of dated securities auctions, anchored by ₹23,000 crore in 7.06% 2041 paper, while state governments queued a ₹31,960 crore bond pipeline following re-issues at approximately 7.5%. With Treasury-bill yields settling between 6.1% and 6.7% and the weighted average rupee lending rate reaching 9.06% in November, funding costs adjusted upward across the banking sector and corporate debt curves.",
-    "Market infrastructure and banking compliance requirements tightened across several fronts. SEBI operationalized rules allowing foreign portfolio investors direct access to exchange-traded commodity derivatives, broadening institutional hedging avenues in gold and energy. Concurrently, the RBI finalized its Model Risk Management framework mandating credit and valuation model audits for banks and NBFCs, while updating Foreign Exchange Risk Reserve rules, formalizing payment bank KYC guidelines, and establishing standardized SOPs for freezing money mule accounts."
+    "Global macro pricing balanced divergent US signals as November CPI held steady at 3.7% and state-level PCE showed spending concentration under a 2.6% headline rate, dampening immediate Fed rate cut bets. Concurrently, a widening US trade deficit of $120.3 billion signaled a drag on fourth-quarter GDP tracking estimates. In Japan, rising wholesale inflation and sovereign bond buying by the Bank of Japan drove yen yields higher, creating regional FX shifts while markets waited on updated FOMC economic projections to reset US Treasury paths.",
+    "For your domestic money market tracking, policy rate transmission tightened bank funding conditions across the board. The RBI passed rate hikes directly into the penal Bank Rate and the Standing Liquidity Facility, steepening daily penalties for CRR and SLR shortfalls. Interbank friction kept call money rates at 6.06% and pushed 364-day T-bill cut-offs to 6.75%. Commercial lenders turned heavily to the central bank for liquidity support, lodging ₹1.33 lakh crore in bids for a 14-day VRR and submitting ₹1.38 lakh crore in bids against a ₹50,000 crore VRR auction.",
+    "Sovereign borrowing desks faced heavy absorption requirements against this funding squeeze, navigating a ₹54,960 crore combined debt pipeline, state bond auctions clearing around 8.10%, and an upcoming ₹33,000 crore central government auction. Compounding this, a wider October current-account deficit and heightened dollar demand placed pressure on the rupee. In response, the RBI finalized and operationalized consolidated debt directions under FEMA, easing foreign portfolio investor access to domestic G-Secs and corporate bonds to expand external funding channels.",
+    "On the statutory and balance-sheet front, the RBI finalized Responsible AI guidelines requiring lenders to implement verifiable algorithmic audit trails and board-level validation, alongside new securitisation rules and standardized universal bank transition criteria for Small Finance Banks. Tier-one lenders SBI, HDFC Bank, and ICICI Bank saw D-SIB capital surcharges held unchanged, preserving balance-sheet bandwidth, while SEBI extended compliance timelines for Separate Business Units to grant operational relief."
   ],
   "threads": [
     {
-      "name": "RBI monetary tightening and liquidity deficits",
-      "note": "Consecutive ₹75,000 crore VRR injections and an unexpected repo hike anchor short-term borrowing costs near policy limits. Sustained call rates above the repo floor confirm systemic tightness, while moderating inflation surveys would break it."
+      "name": "Domestic interbank liquidity deficit",
+      "note": "Commercial bank bids outstripping VRR auction sizes by 2.75 times and call money holding at 6.06% confirm tight reserve conditions. Continued pressure on primary dealer funding and short-end yields will determine if the RBI expands liquidity support."
     },
     {
-      "name": "US labor cooling versus Fed easing",
-      "note": "The November payroll contraction solidifies rate cut pricing and checks US dollar strength. Soft upcoming activity prints confirm the trajectory, while resilient services output breaks it."
+      "name": "US rate path recalibration",
+      "note": "Steady US inflation at 3.7% and a $120.3 billion trade deficit create cross-currents for US Treasury yields and dollar momentum. The revised FOMC dot plot and growth outlook dictate whether FPI flows into emerging market debt accelerate or stall."
     },
     {
-      "name": "Sovereign and sub-sovereign debt absorption",
-      "note": "Supplying ₹36,000 crore in dated G-secs alongside ₹31,960 crore in state paper tests primary dealer capacity under tighter policy rates. Widening state development loan spreads over benchmark G-secs confirm balance sheet strain."
+      "name": "Non-resident debt investment transmission",
+      "note": "The RBI's unified FEMA debt framework aims to lower frictions for offshore capital entering Indian bond markets. Sustained FII buying in primary auctions will confirm if foreign interest offsets heavy sovereign supply and current account pressures."
     },
     {
-      "name": "Institutional commodity derivatives access",
-      "note": "SEBI's framework allowing FPI trading in domestic commodity derivatives opens onshore gold and crude contracts to foreign capital. Rising exchange open interest confirms institutional adoption."
+      "name": "Algorithmic governance and tech capex",
+      "note": "Nifty IT reached 34,033 even as Nvidia faced financial filing delays and US Senate hardware supply chain scrutiny. The RBI's finalized Responsible AI framework introduces mandatory compliance audits for automated lending models."
     }
   ],
   "next_week": [
-    "US ISM services data to evaluate broader economic activity following the November payroll drop",
-    "Underwriting auction bidding rates on the RBI's ₹36,000 crore dated G-sec issuance",
-    "Spread pricing and bid coverage on the ₹31,960 crore state government bond pipeline",
-    "Implementation of audit frameworks under finalized RBI Model Risk Management guidelines",
-    "Physical crude production recovery in the Gulf Coast following Hurricane Isaias disruptions"
+    "Absorption rates and cut-off yields for the Government of India's ₹33,000 crore sovereign bond auction.",
+    "Interbank call money behavior relative to the 6.06% mark and commercial bank participation in RBI liquidity operations.",
+    "FII debt allocation volumes under the operationalized non-resident investment framework.",
+    "Cross-asset response to updated FOMC economic projections and Treasury yield movements.",
+    "Audit preparations for lenders implementing the RBI's finalized Responsible AI and securitisation standards."
   ]
 }
