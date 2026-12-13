@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T22:58:53.125748+05:30",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:44:52.989422+05:30",
   "scoring": "gemini",
   "stats": {
-    "items": 10,
-    "actions": 4,
+    "items": 8,
+    "actions": 3,
     "candidates": 173,
     "sources_ok": 24,
     "sources_failed": 5,
     "sources_blocked": 10
   },
   "five_minutes": [
-    "RBI scheduled another ₹50,000 crore 14-day VRR auction for December 14, signaling that systemic banking liquidity remains under sustained pressure.",
-    "A heavy ₹30,475 crore state loan auction scheduled next week risks widening State Development Loan spreads over benchmark G-secs.",
-    "The Directorate General of Foreign Trade eliminated import duties and volume caps on raw sugar through July 2027 to curb food inflation risks.",
-    "Gold's 31% drawdown from 2026 record highs resets portfolio entry points following an extended correction.",
-    "RBI cancelled registrations for 36 non-banking financial companies as part of ongoing regulatory enforcement on shadow balance sheets."
+    "RBI raised Standing Liquidity Facility lending rates and reserve shortfall penalties in lockstep with the repo rate hike, lifting primary dealer funding costs.",
+    "The central bank consolidated non-resident debt rules and FEMA schedules, reshaping the operational framework for foreign bond inflows.",
+    "State governments drew ₹18,509 crore in weekly RBI advances, signaling intensifying sub-national cash crunches that could widen SDL spreads.",
+    "RBI released responsible AI guidance for financial institutions, creating new board-level audit requirements for algorithmic underwriting and risk models.",
+    "Macquarie targeted Nifty 29,000 led by large-cap banks and autos, presenting an institutional counterweight to near-term bearish derivative positioning."
   ],
   "theses": [
     {
@@ -30,13 +30,13 @@
     },
     {
       "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
-      "verdict": "challenges",
-      "note": "Gold has fallen nearly 31% from its record peak, contradicting the assumption that bullion prices are currently pinned at all-time highs."
+      "verdict": "no_signal",
+      "note": ""
     },
     {
       "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
-      "verdict": "no_signal",
-      "note": ""
+      "verdict": "challenges",
+      "note": "Macquarie set a Nifty target of 29,000 driven by improving economic conditions and bank earnings, challenging assumptions of an imminent plunge below 23,000."
     }
   ],
   "markets": [],
@@ -68,227 +68,18 @@
   ],
   "items": [
     {
-      "id": "58bd2140f2db",
-      "bucket": "india_economy",
-      "headline": "Second ₹50,000 crore VRR injection confirms persistent liquidity deficit in the banking system",
-      "what_happened": "RBI announced a 14-day Variable Rate Repo auction of ₹50,000 crore scheduled for December 14, with reversal set for December 28.",
-      "why_it_matters": "Following the heavy demand seen in the prior round, this operational move shows interbank liquidity remains in deficit, keeping short-term money market rates anchored near the upper policy corridor.",
-      "action": "Track auction cutoff yields on December 14 to assess ongoing funding cost pressure across bank liabilities.",
-      "priority": 8,
-      "scores": {
-        "ca": 3,
-        "business": 6,
-        "market": 8,
-        "global": 4
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
-        "published": "2026-12-13T17:27:38.924007+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "dd4d97f6b2c6",
-      "bucket": "india_economy",
-      "headline": "Uncapped duty-free raw sugar imports aim to cap food inflation at the expense of mill margins",
-      "what_happened": "The Directorate General of Foreign Trade shifted raw sugar imports to the 'Free' category, removing duties and volume limits until July 2027.",
-      "why_it_matters": "The decision dampens domestic sweetener price pressures to protect consumer inflation, though it creates a price ceiling for domestic sugar mills and distillery margins.",
-      "action": null,
-      "priority": 7,
-      "scores": {
-        "ca": 5,
-        "business": 7,
-        "market": 6,
-        "global": 4
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "BusinessLine",
-        "tier": "paper",
-        "url": "https://www.thehindubusinessline.com/economy/govt-allows-duty-free-raw-sugar-imports-without-volume-cap-until-july-2027/article71810052.ece",
-        "published": "2026-12-13T05:28:03+00:00"
-      },
-      "also_reported_by": [
-        "BusinessLine",
-        "Mint · Markets"
-      ]
-    },
-    {
-      "id": "51ca5ecc5360",
-      "bucket": "india_economy",
-      "headline": "India-Canada trade accord secures potash imports to moderate farm input cost pressures",
-      "what_happened": "A trade pact formalized during the prime ministerial visit to Canada focuses on securing bilateral imports of potash for India.",
-      "why_it_matters": "Securing long-term potash supplies relieves pressure on government fertilizer subsidy outlays and curbs price volatility for agricultural inputs.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 2,
-        "business": 6,
-        "market": 5,
-        "global": 5
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Economic Times",
-        "tier": "paper",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
-        "published": "2026-12-13T02:07:02+00:00"
-      },
-      "also_reported_by": [
-        "Economic Times · Economy"
-      ]
-    },
-    {
-      "id": "14bdc77736e4",
-      "bucket": "markets",
-      "headline": "Heavy ₹30,475 crore state loan auction threatens to widen spreads over benchmark G-secs",
-      "what_happened": "State governments have offered to sell securities for an aggregate ₹30,475 crore across multiple tenors, including a re-issue of Andhra Pradesh's 7.56% 2039 paper.",
-      "why_it_matters": "A concentrated supply of state paper absorbs long-end institutional appetite and could widen State Development Loan spreads relative to 10-year sovereign bonds.",
-      "action": "Watch cutoff spreads at the auction to gauge whether duration demand from insurers and pension funds is softening.",
-      "priority": 7,
-      "scores": {
-        "ca": 2,
-        "business": 5,
-        "market": 8,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
-        "published": "2026-12-13T17:27:38.924296+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "aa0add794a66",
-      "bucket": "markets",
-      "headline": "A 31% drop from record highs reopens entry levels for gold allocations",
-      "what_happened": "Gold declined approximately 31% after touching record highs in early 2026, though historical series show it still finished higher in 36 of the past 46 years.",
-      "why_it_matters": "The substantial correction alters risk-reward metrics for the metal as a sovereign and portfolio hedge, resetting valuations away from peak-cycle extremes.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 1,
-        "business": 4,
-        "market": 7,
-        "global": 7
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Mint · Markets",
-        "tier": "paper",
-        "url": "https://www.livemint.com/market/commodities/golds-2026-roller-coaster-prices-fall-31-from-peak-how-often-has-gold-crashed-but-still-ended-year-with-gains-11797091092423.html",
-        "published": "2026-12-12T16:03:25+00:00"
-      },
-      "also_reported_by": [
-        "Mint · Markets"
-      ]
-    },
-    {
-      "id": "1bb33027149a",
-      "bucket": "ca_work",
-      "headline": "RBI cancels licenses of 36 NBFCs in continued shadow banking cleanup",
-      "what_happened": "The Reserve Bank invoked Section 45-IA (6) of the RBI Act to cancel Certificates of Registration for 36 non-banking financial entities.",
-      "why_it_matters": "The regulator continues to prune dormant and non-compliant entities, highlighting the need to verify corporate treasury counterparties and borrowing vehicles against the updated register.",
-      "action": "Screen client treasury exposures and lending counterparties against the newly cancelled entity list.",
-      "priority": 6,
-      "scores": {
-        "ca": 7,
-        "business": 6,
-        "market": 4,
-        "global": 1
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
-        "published": "2026-12-13T17:27:38.924743+00:00"
-      },
-      "also_reported_by": [
-        "RBI"
-      ]
-    },
-    {
-      "id": "716b5d11c796",
-      "bucket": "ca_work",
-      "headline": "SEBI extends implementation timeline for Separate Business Units and half-yearly reporting",
-      "what_happened": "SEBI granted an extension of compliance timelines for establishing Separate Business Units and submitting revised half-yearly reports.",
-      "why_it_matters": "The deferral affords breathing space for regulated financial intermediaries restructuring operations to comply with business segregation mandates.",
-      "action": "Adjust reporting and compliance calendars for corporate advisory and intermediary clients.",
-      "priority": 6,
+      "id": "4391f87249a2",
+      "bucket": "must_know",
+      "headline": "Policy repo rate adjustment feeds into primary dealer refinancing costs and reserve shortfall penalties",
+      "what_happened": "The RBI notified higher interest rates on the Standing Liquidity Facility for Primary Dealers and updated penal interest charges on CRR and SLR shortfalls following the MPC's policy repo rate increase.",
+      "why_it_matters": "This steepens the penalty for banks mismanaging reserve balances and raises carry costs for primary dealers, which will pass through directly into overnight money market and short-term CP yields.",
+      "action": "Stress-test treasury liquidity forecasts and statutory reserve buffers against the elevated penal borrowing band.",
+      "priority": 9,
       "scores": {
         "ca": 8,
-        "business": 5,
-        "market": 3,
-        "global": 1
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Carried over from yesterday with new reporting.",
-      "source": {
-        "name": "SEBI",
-        "tier": "primary",
-        "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
-        "published": "2026-12-13T17:27:38.742282+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "6cc6bbbb4e67",
-      "bucket": "ca_work",
-      "headline": "RBI drafts unified grievance redress rules to enforce tighter dispute controls on lenders",
-      "what_happened": "The Reserve Bank issued Draft Amendment Directions on Internal Grievance Redress Mechanisms across regulated lending entities.",
-      "why_it_matters": "Commercial lenders and NBFCs face higher compliance overheads as customer complaint handling, root-cause analysis, and internal audit oversight are formalized.",
-      "action": null,
-      "priority": 5,
-      "scores": {
-        "ca": 7,
-        "business": 5,
-        "market": 3,
-        "global": 1
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-        "published": "2026-12-13T17:27:38.924431+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "3706080f12ea",
-      "bucket": "ca_work",
-      "headline": "RBI repeals concentration risk directions for rural co-operatives to harmonize sector rules",
-      "what_happened": "The Reserve Bank notified the Rural Co-operative Banks – Concentration Risk Management Repeal Directions, 2026, officially rescinding the existing directives.",
-      "why_it_matters": "Repealing these standalone instructions streamlines statutory compliance by removing redundant prudential requirements for rural lending institutions.",
-      "action": null,
-      "priority": 5,
-      "scores": {
-        "ca": 7,
-        "business": 4,
-        "market": 3,
-        "global": 1
+        "business": 8,
+        "market": 9,
+        "global": 6
       },
       "confidence": "high",
       "is_update": false,
@@ -296,26 +87,51 @@
       "source": {
         "name": "RBI Notifications",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
-        "published": "2026-12-13T17:27:38.297997+00:00"
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+        "published": "2026-12-13T19:12:41.080985+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "cdc8a4ffa8da",
+      "bucket": "india_economy",
+      "headline": "RBI recasts foreign debt investment rules to streamline non-resident bond market access",
+      "what_happened": "The RBI issued comprehensive Non-resident Investment in Debt Instruments Directions, 2026 alongside the Foreign Exchange Management (Debt Instruments) Fifth Amendment Regulations.",
+      "why_it_matters": "The consolidated framework redefines the channels and limits through which foreign portfolio investors and non-residents access Indian sovereign and corporate debt, influencing near-term debt inflow velocity and hedging practices.",
+      "action": "Check institutional debt allocation limits and custody documentation against the amended FEMA debt investment schedules.",
+      "priority": 8,
+      "scores": {
+        "ca": 7,
+        "business": 7,
+        "market": 8,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+        "published": "2026-12-13T19:12:41.080749+00:00"
       },
       "also_reported_by": [
         "RBI Notifications"
       ]
     },
     {
-      "id": "16ce63853913",
-      "bucket": "watchlist",
-      "headline": "₹23,000 crore T-bill auction tests short-end yields amidst tight funding conditions",
-      "what_happened": "RBI announced the auction of ₹23,000 crore in Treasury Bills on December 16, divided into ₹8,000 crore for 91-day, ₹8,000 crore for 182-day, and ₹7,000 crore for 364-day tenors.",
-      "why_it_matters": "With banking liquidity constrained, consistent supply at the front end will dictate yields for mutual fund liquid portfolios and corporate commercial paper issuances.",
+      "id": "dfa7339d183a",
+      "bucket": "india_economy",
+      "headline": "State governments draw ₹18,509 crore in weekly RBI advances, signaling mounting sub-national fiscal stress",
+      "what_happened": "RBI's Weekly Statistical Supplement showed central bank loans and advances to state governments surged by ₹18,509 crore week-on-week to reach ₹34,444 crore.",
+      "why_it_matters": "The sudden reliance on short-term RBI liquidity facilities reflects sharp intra-month cash mismatches across state treasuries, which will likely keep state development loan (SDL) spreads wide over benchmark G-secs.",
       "action": null,
-      "priority": 6,
+      "priority": 7,
       "scores": {
-        "ca": 2,
-        "business": 4,
-        "market": 7,
-        "global": 2
+        "ca": 4,
+        "business": 6,
+        "market": 8,
+        "global": 3
       },
       "confidence": "high",
       "is_update": false,
@@ -323,10 +139,141 @@
       "source": {
         "name": "RBI",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
-        "published": "2026-12-13T17:27:38.925343+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+        "published": "2026-12-13T19:12:40.675723+00:00"
       },
       "also_reported_by": []
+    },
+    {
+      "id": "71c5e4d830fe",
+      "bucket": "markets",
+      "headline": "Macquarie sets 29,000 Nifty target on bank earnings recovery, challenging bearish positioning",
+      "what_happened": "Macquarie initiated a 29,000 target for the Nifty 50, citing earnings growth and macroeconomic stability, with specific overweights in large-cap banks, capital market firms, power, and industrials.",
+      "why_it_matters": "Sustained bullish institutional calls on major lenders offer fundamental support against short derivatives positioning, reinforcing domestic cyclicals over defensive sectors.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 7,
+        "market": 8,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-macquarie-flags-two-key-drivers-bullish-on-banks-autos-and-power-stocks-11797145888223.html",
+        "published": "2026-12-13T07:25:47+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "67bac21d4325",
+      "bucket": "ca_work",
+      "headline": "RBI mandates AI governance standards across banks, requiring formal model audit trails",
+      "what_happened": "The RBI published its Guidance on Responsible Adoption of Artificial Intelligence (RAAI) in the Financial Sector, outlining requirements for governance, explainability, and risk mitigation in algorithmic applications.",
+      "why_it_matters": "Supervised banks and NBFCs must now establish auditable controls around automated credit scoring and customer profiling models, widening the scope of internal audit and statutory compliance reviews.",
+      "action": "Add algorithmic model validation and data governance controls to banking and NBFC audit checklists.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 4,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+        "published": "2026-12-13T19:12:41.078905+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "6cc6bbbb4e67",
+      "bucket": "ca_work",
+      "headline": "RBI draft directions mandate stronger escalation and board oversight for customer grievances",
+      "what_happened": "The RBI issued draft amendment directions on Internal Grievance Redress Mechanisms to improve turnaround times and customer protection frameworks across regulated entities.",
+      "why_it_matters": "These changes will require lenders to upgrade reporting lines to board committees and allocate additional operational risk capital toward resolving customer disputes.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 3,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+        "published": "2026-12-13T19:12:40.674664+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "3706080f12ea",
+      "bucket": "ca_work",
+      "headline": "RBI repeals standalone concentration risk directions for rural co-operative banks",
+      "what_happened": "The Reserve Bank issued the Rural Co-operative Banks – Concentration Risk Management Repeal Directions, 2026, rescinding legacy sector-specific exposure rules.",
+      "why_it_matters": "Rural co-operatives will have to transition their single- and group-borrower exposure limits to harmonized prudential lending frameworks, affecting client loan renewals and concentration audits.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 4,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+        "published": "2026-12-13T19:12:41.076525+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "5ee28b79ebb4",
+      "bucket": "ca_work",
+      "headline": "SEBI attaches bank accounts of DHFL promoter to enforce recovery certificate",
+      "what_happened": "SEBI issued an attachment notice covering the bank and postal accounts of Sarang Wadhawan under Recovery Certificate No. 9268 of 2026 in the Dewan Housing Finance Corporation matter.",
+      "why_it_matters": "Highlights regulatory resolve in pursuing personal asset attachments in legacy non-bank collapses, providing a clear reference point for tracing promoter liabilities in forensic audit engagements.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 6,
+        "business": 4,
+        "market": 4,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
+        "published": "2026-12-13T19:12:39.940633+00:00"
+      },
+      "also_reported_by": [
+        "SEBI"
+      ]
     }
   ]
 }
