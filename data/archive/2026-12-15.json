@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:29:30.796918+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 8,
+    "actions": 1,
+    "candidates": 197,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "Persistent banking liquidity demand drew ₹47,797 crore in bids at a 6.01% cut-off in RBI's 14-day VRR auction, anchoring money market rates near the policy floor.",
+    "A fresh ₹33,000 crore GoI dated security auction, dominated by ₹19,000 crore in 2031 paper, adds duration supply across the domestic yield curve.",
+    "BP agreed to a $3.6 billion North Sea divestment, signaling ongoing capital reallocation by major oil producers away from mature, high-tax basins.",
+    "The ECB issued opinions on appointments for its next President and two Executive Board members, structuring the leadership that will oversee Eurozone rate normalization.",
+    "RBI revoked the operating certificates of 36 NBFCs under Section 45-IA, continuing regulatory cleanup across non-bank balance sheets."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "439477734e5f",
+      "bucket": "global",
+      "headline": "BP's $3.6 billion North Sea exit accelerates capital reallocation away from mature upstream basins",
+      "what_happened": "BP reached a $3.6 billion agreement to sell its North Sea oil and gas assets, ending its 60-year operational footprint in the UK offshore basin.",
+      "why_it_matters": "This divestment illustrates the broader trend among European integrated energy producers to exit high-operating-cost, high-tax legacy fields in favor of higher-margin or low-carbon assets, altering long-term Atlantic basin crude supply.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 7,
+        "market": 6,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-14T12:31:22+00:00"
+      },
+      "also_reported_by": [
+        "Guardian Business"
+      ]
+    },
+    {
+      "id": "a77c1e4a7b93",
+      "bucket": "global",
+      "headline": "ECB prepares leadership slate for President and Board, framing Eurozone policy governance",
+      "what_happened": "The European Central Bank formally adopted opinions on the appointment of its incoming President and two new Executive Board members.",
+      "why_it_matters": "The appointments will shape the governing council's reaction function and tolerance for inflation divergence across the euro area, influencing the trajectory of EUR rates and the euro's cross-currency pricing against the dollar.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 1,
+        "business": 4,
+        "market": 6,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "ECB",
+        "tier": "primary",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "published": "2026-12-14T15:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "06504dc885d6",
+      "bucket": "global",
+      "headline": "BoJ publishes December Tankan summary, setting baseline business sentiment ahead of policy meeting",
+      "what_happened": "The Bank of Japan issued the summary and outline for its quarterly December Tankan survey of domestic corporate sentiment and capex intentions.",
+      "why_it_matters": "The Tankan's corporate health readings serve as the central input for the BoJ's rate hike deliberations, directly driving yen volatility and Japanese government bond yields.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+        "published": "2026-12-13T23:50:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "1bb33027149a",
+      "bucket": "india_economy",
+      "headline": "RBI cancels licenses of 36 NBFCs, advancing regulatory scrutiny of dormant and non-compliant lenders",
+      "what_happened": "The Reserve Bank of India cancelled the Certificates of Registration of 36 non-banking financial companies under Section 45-IA (6) of the RBI Act, 1934.",
+      "why_it_matters": "For your CA and banking coverage, this step highlights ongoing regulatory pruning of inactive or under-capitalized shadow banking entities, reinforcing the need to verify registration standing for non-bank counterparties.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+        "published": "2026-12-14T18:58:25.395988+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "3460821337da",
+      "bucket": "markets",
+      "headline": "System absorbs ₹47,797 crore in 14-day VRR at 6.01%, underscoring firm banking liquidity demand",
+      "what_happened": "The RBI allotted ₹47,797 crore against a notified ₹50,000 crore in its 14-day Variable Rate Repo auction, setting a cut-off rate of 6.01% and a weighted average rate of 6.02%.",
+      "why_it_matters": "High uptake close to the notified limit keeps short-term money market rates anchored near the policy rate, sustaining elevated short-end borrowing costs for commercial banks and NBFCs.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 8,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191",
+        "published": "2026-12-14T18:58:25.395104+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "716b5d11c796",
+      "bucket": "ca_work",
+      "headline": "SEBI grants extension for Separate Business Unit implementation and half-yearly compliance reporting",
+      "what_happened": "SEBI issued an extension of timelines for market intermediaries to comply with Separate Business Unit (SBU) ring-fencing and the submission of revised half-yearly reports.",
+      "why_it_matters": "For your CA compliance advisory, this relief delays mandatory operational segregation deadlines and offers intermediary clients additional time to reconcile internal reporting systems.",
+      "action": "Check modified deadlines against intermediary clients' half-yearly audit and reporting schedules.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 4,
+        "market": 3,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+        "published": "2026-12-14T18:58:24.531523+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "b6f70b2d6453",
+      "bucket": "ca_work",
+      "headline": "SEC approves $349.9 million PCAOB budget, increasing cross-border audit oversight funding",
+      "what_happened": "The US SEC approved the 2027 Public Company Accounting Oversight Board budget of $349.9 million, a 3.4% ($12.2 million) increase alongside its accounting support fee.",
+      "why_it_matters": "A better-funded audit regulator sustains heightened inspection intensity on US-listed foreign issuers and audit network firms, touching cross-border compliance practices.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 3,
+        "market": 2,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEC",
+        "tier": "primary",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+        "published": "2026-12-14T16:45:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "7b8bd7eed66d",
+      "bucket": "watchlist",
+      "headline": "RBI tenders ₹33,000 crore in GoI dated securities, testing duration demand with ₹19,000 crore in 2031 debt",
+      "what_happened": "The Government of India announced the re-issue sale of two dated securities for a notified amount of ₹33,000 crore, featuring ₹19,000 crore in the 6.53% GS 2031.",
+      "why_it_matters": "The concentration of supply in the intermediate bucket will gauge institutional duration appetite and could lift secondary market benchmark yields ahead of settlement.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 8,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+        "published": "2026-12-14T18:58:25.394396+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    }
+  ]
+}
