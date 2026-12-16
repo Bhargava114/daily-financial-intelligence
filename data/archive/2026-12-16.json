@@ -1,21 +1,21 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:26:36.235369+05:30",
+  "generated_at": "2026-12-16T19:43:32.861803+05:30",
   "scoring": "gemini",
   "stats": {
-    "items": 12,
-    "actions": 2,
-    "candidates": 204,
+    "items": 11,
+    "actions": 1,
+    "candidates": 199,
     "sources_ok": 24,
     "sources_failed": 5,
     "sources_blocked": 10
   },
   "five_minutes": [
-    "US-India interim trade deal sets a 17% US tariff baseline targeting $500 billion in trade, clarifying export competitiveness.",
-    "RBI expands liquidity support with a ₹2 lakh crore 14-day VRR auction to ease banking system cash tightness.",
-    "UK regular pay growth slows to 3.4% in October, reinforcing Bank of England rate cut expectations.",
-    "BoJ's full Tankan survey dataset confirms sustained corporate capex, preserving rate hike normalization odds.",
-    "SEBI standardises AMC executive remuneration disclosure formats, introducing new compliance reporting standards."
+    "UK inflation held steady as falling fuel prices offset rising food costs, maintaining a cautious rate cut trajectory for the Bank of England.",
+    "Banking system demand for central bank liquidity expanded sharply, with RBI allotting ₹1,83,708 crore in its 14-day VRR auction at 6.01%.",
+    "US Senate scrutiny over Nvidia chip sales to China exposes persistent technology trade friction that could weigh on global AI capex spending.",
+    "RBI updated its FCNR(B) swap facility guidelines to fine-tune foreign exchange liquidity management and mitigate currency volatility.",
+    "SEBI introduced standardized vaulting operational rules for Electronic Gold Receipts, strengthening market infrastructure for physical gold assets."
   ],
   "theses": [
     {
@@ -25,8 +25,8 @@
     },
     {
       "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
-      "verdict": "mixed",
-      "note": "Bilateral trade deals lower tariffs on US exports, though partner tariff structures like India's 17% present a complex outlook for trade balances."
+      "verdict": "no_signal",
+      "note": ""
     },
     {
       "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
@@ -35,8 +35,8 @@
     },
     {
       "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
-      "verdict": "challenges",
-      "note": "Nifty trading flat near 25,930 keeps the spot benchmark well above the 23,000 downside target."
+      "verdict": "no_signal",
+      "note": ""
     }
   ],
   "markets": [],
@@ -68,69 +68,15 @@
   ],
   "items": [
     {
-      "id": "7d4696480f4d",
-      "bucket": "must_know",
-      "headline": "US-India interim trade deal sets 17% tariff baseline to shape export competitiveness and FPI sentiment",
-      "what_happened": "India and the US reached an interim trade agreement targeting $500 billion in bilateral trade, setting a 17% tariff rate on Indian exports to the US.",
-      "why_it_matters": "A defined 17% tariff clears policy uncertainty for Indian exporters targeting the US market. The $500 billion bilateral trade goal provides visibility for capital flows and cross-border investment planning.",
-      "action": "Assess tariff impact on revenue models for export-oriented client portfolios.",
-      "priority": 9,
-      "scores": {
-        "ca": 4,
-        "business": 9,
-        "market": 8,
-        "global": 9
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Economic Times · Economy",
-        "tier": "paper",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-trade-deal-targets-500-billion-gives-india-17-us-tariff/videoshow/136743985.cms",
-        "published": "2026-12-15T01:29:01+00:00"
-      },
-      "also_reported_by": [
-        "BBC Business",
-        "Economic Times",
-        "Mint · Economy"
-      ]
-    },
-    {
-      "id": "222846d5e8bf",
-      "bucket": "must_know",
-      "headline": "RBI expands 14-day VRR push to ₹2 lakh crore as money market liquidity demands grow",
-      "what_happened": "The Reserve Bank of India announced a ₹2,00,000 crore 14-day Variable Rate Repo auction scheduled for December 16, 2026.",
-      "why_it_matters": "Building on yesterday's ₹47,797 crore VRR absorption, this expansion shows the RBI acting aggressively to keep short-term money market rates anchored near the repo rate. Additional central bank supply will prevent money market yields from hardening under seasonal cash drain.",
-      "action": null,
-      "priority": 8,
-      "scores": {
-        "ca": 3,
-        "business": 6,
-        "market": 9,
-        "global": 5
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
-        "published": "2026-12-15T22:55:21.068019+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "9787b5766264",
+      "id": "c5c0c753e850",
       "bucket": "global",
-      "headline": "UK wage growth slowdown to 3.4% reinforces BoE rate cut expectations",
-      "what_happened": "UK regular pay growth slowed to 3.4% year-on-year in the three months to October, leaving real wage growth unchanged.",
-      "why_it_matters": "Decelerating pay growth reduces wage-push inflation concerns for the Bank of England, clearing the path toward policy rate cuts. Softer UK yields relieve upward pressure on global interest rate differentials.",
+      "headline": "Steady UK inflation keeps Bank of England on a cautious rate-cutting path, limiting yield downside for G10 sovereign debt",
+      "what_happened": "UK headline inflation held steady as lower petrol and diesel prices offset price pressures in food and clothing, according to the Office for National Statistics.",
+      "why_it_matters": "Sticky headline inflation prevents aggressive rate cuts by the BoE, keeping UK Gilt yields elevated and reinforcing a higher-for-longer rate environment across G10 bond markets. This limits immediate global yield easing, maintaining cross-border yield differentials against emerging market debt.",
       "action": null,
       "priority": 7,
       "scores": {
-        "ca": 1,
+        "ca": 0,
         "business": 5,
         "market": 7,
         "global": 9
@@ -141,47 +87,76 @@
       "source": {
         "name": "BBC Business",
         "tier": "wire",
-        "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-15T08:44:20+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-16T09:11:30+00:00"
+      },
+      "also_reported_by": [
+        "Guardian Business"
+      ]
+    },
+    {
+      "id": "2f683a39f4bd",
+      "bucket": "global",
+      "headline": "US Senate hearing on Nvidia chip exports highlights heightened trade friction that threatens global AI capex momentum",
+      "what_happened": "US Commerce Secretary Howard Lutnick faces questioning before the Senate Banking Committee regarding Nvidia's semiconductor sales and chip policy constraints toward China.",
+      "why_it_matters": "Tighter enforcement on US chip exports directly risks constraining revenue growth for global semiconductor leaders and disrupting the hardware supply chain underpinning the global AI capex cycle. If US-China technology controls broaden, tech sector valuations and capital expenditure assumptions will face downside pressure.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 6,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-16T05:55:59+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "e64398d97e5d",
-      "bucket": "global",
-      "headline": "BoJ Tankan detailed dataset confirms firm capex plans and inflation trends",
-      "what_happened": "The Bank of Japan published the comprehensive data set for the December Tankan business survey.",
-      "why_it_matters": "Following yesterday's baseline sentiment summary, the detailed data confirms solid business investment plans and price-setting behavior. Sustained corporate confidence keeps Bank of Japan monetary normalization and upward JGB yield repricing intact.",
+      "id": "4ee40ccfeca5",
+      "bucket": "india_economy",
+      "headline": "Banking system demand for RBI liquidity surges nearly fourfold, pushing 14-day VRR allotment to ₹1,83,708 crore at 6.01%",
+      "what_happened": "The RBI allotted ₹1,83,708 crore against bids received in its 14-day Variable Rate Repo auction at a cut-off rate of 6.01% and weighted average rate of 6.02%.",
+      "why_it_matters": "Following yesterday's ₹47,797 crore absorption, today's dramatic surge in VRR borrowing confirms tightening systemic liquidity in the Indian banking system ahead of tax outflows. This keeps short-term money market rates anchored near the policy repo rate and supports bank short-duration borrowing costs.",
       "action": null,
-      "priority": 7,
+      "priority": 8,
       "scores": {
         "ca": 1,
-        "business": 5,
-        "market": 7,
-        "global": 9
+        "business": 4,
+        "market": 8,
+        "global": 2
       },
       "confidence": "high",
       "is_update": true,
       "update_note": "Continues yesterday's story.",
       "source": {
-        "name": "Bank of Japan",
+        "name": "RBI",
         "tier": "primary",
-        "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-        "published": "2026-12-14T23:50:00+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
+        "published": "2026-12-16T14:12:20.254930+00:00"
       },
-      "also_reported_by": []
+      "also_reported_by": [
+        "RBI"
+      ]
     },
     {
       "id": "8a3beddc3823",
       "bucket": "india_economy",
-      "headline": "RBI updates FCNR(B) deposit swap facility rules to support foreign currency buffers",
-      "what_happened": "The RBI issued updated directions modifying operational guidelines for the swap facility against Foreign Currency Non-Resident (Bank) deposits.",
-      "why_it_matters": "Clarifying terms for banks to swap FCNR(B) dollar deposits incentivizes hard-currency inflows into the domestic banking channel. This builds RBI's foreign exchange reserves, dampening direct spot market intervention pressure on USD/INR.",
+      "headline": "RBI updates FCNR(B) swap facility guidelines to preserve foreign exchange liquidity and support USD/INR stability",
+      "what_happened": "The Reserve Bank of India issued operational modifications to the swap facility for Foreign Currency Non-Resident (Bank) deposits for Authorized Dealer Category-I banks.",
+      "why_it_matters": "FCNR(B) swap tweaks provide banks with refined mechanisms to hedge dollar deposits, directly aiding RBI's management of external capital flows. This supports domestic FX liquidity and cushions the rupee against sudden FII capital outflow pressures.",
       "action": null,
       "priority": 7,
       "scores": {
-        "ca": 5,
-        "business": 6,
+        "ca": 2,
+        "business": 4,
         "market": 8,
         "global": 6
       },
@@ -192,23 +167,23 @@
         "name": "RBI Notifications",
         "tier": "primary",
         "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
-        "published": "2026-12-15T22:55:20.651600+00:00"
+        "published": "2026-12-16T14:12:21.064373+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "9e949a26768f",
-      "bucket": "india_economy",
-      "headline": "RBI fortnightly bank position tracking shows steady systemic credit expansion",
-      "what_happened": "The Reserve Bank of India published the Scheduled Banks' Statement of Position in India for the fortnight ending November 30, 2026.",
-      "why_it_matters": "Detailed scheduled bank data monitors loan-to-deposit balances and credit expansion rates across commercial lenders, providing fundamental inputs for Indian bank equity valuations.",
+      "id": "7b33c7bedc4f",
+      "bucket": "markets",
+      "headline": "RBI conducts GoI bond switches to smooth sovereign redemption profile and mitigate long-duration supply overhang",
+      "what_happened": "The Reserve Bank of India executed conversion and switch operations of Government of India dated securities with market participants to manage debt liability maturity timing.",
+      "why_it_matters": "By swapping near-maturity paper into longer-dated securities, RBI reduces immediate refinancing bottlenecks for the government while recalibrating duration supply across the India 10Y G-sec curve.",
       "action": null,
       "priority": 6,
       "scores": {
-        "ca": 5,
-        "business": 6,
+        "ca": 0,
+        "business": 3,
         "market": 7,
-        "global": 3
+        "global": 2
       },
       "confidence": "high",
       "is_update": false,
@@ -216,24 +191,49 @@
       "source": {
         "name": "RBI",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
-        "published": "2026-12-15T22:55:21.069373+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+        "published": "2026-12-16T14:12:20.254694+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "dc6406563fdb",
+      "bucket": "markets",
+      "headline": "SEBI releases standardized vaulting SOPs for Electronic Gold Receipts, improving institutional access to physical gold assets",
+      "what_happened": "SEBI issued a comprehensive framework for Electronic Gold Receipts (EGRs) and standard operating procedures for vaulting services underlying bullion-backed instruments.",
+      "why_it_matters": "Establishing rigid vaulting and audit standards reduces operational friction for exchange-traded physical gold in India. This enhances liquidity and price transparency for institutional portfolio allocation into gold.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 3,
+        "business": 4,
+        "market": 7,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+        "published": "2026-12-16T14:12:19.581583+00:00"
       },
       "also_reported_by": []
     },
     {
       "id": "4c31355efd37",
       "bucket": "markets",
-      "headline": "RBI announces premature redemption price for Sovereign Gold Bond 2020-21 Series III",
-      "what_happened": "The RBI set the premature redemption price for SGB 2020-21 Series III maturing on December 16, 2026.",
-      "why_it_matters": "Establishes the cash exit valuation for 5-year SGB holders, enabling portfolio rebalancing between bullion-linked assets and domestic paper assets.",
+      "headline": "RBI fixes premature redemption price for Sovereign Gold Bond 2020-21 Series III as five-year window opens",
+      "what_happened": "The RBI notified the premature redemption terms and price for SGB 2020-21 Series III issued in June 2020, eligible after completion of its fifth year.",
+      "why_it_matters": "Provides investors holding 2020 series gold bonds an official exit valuation benchmark, allowing wealth managers to evaluate premature redemptions against current spot gold holdings and secondary market prices.",
       "action": null,
-      "priority": 6,
+      "priority": 5,
       "scores": {
-        "ca": 4,
-        "business": 5,
-        "market": 7,
-        "global": 4
+        "ca": 2,
+        "business": 3,
+        "market": 6,
+        "global": 2
       },
       "confidence": "high",
       "is_update": false,
@@ -242,104 +242,23 @@
         "name": "RBI",
         "tier": "primary",
         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
-        "published": "2026-12-15T22:55:21.068120+00:00"
+        "published": "2026-12-16T14:12:20.255469+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "ed837d7c0d5b",
-      "bucket": "markets",
-      "headline": "State government bond auction yields set borrowing spreads over G-Secs",
-      "what_happened": "RBI published auction results for State Government Securities issued by Gujarat, Goa, and Andhra Pradesh.",
-      "why_it_matters": "State debt yields establish the borrowing spread over benchmark 10Y India G-Secs, reflecting state-level supply absorption across domestic institutional balance sheets.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 3,
-        "business": 5,
-        "market": 7,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
-        "published": "2026-12-15T22:55:21.068864+00:00"
-      },
-      "also_reported_by": [
-        "RBI"
-      ]
-    },
-    {
-      "id": "078569c972ec",
-      "bucket": "markets",
-      "headline": "Overnight call money rates average 5.78% across ₹7.35 lakh crore liquidity volume",
-      "what_happened": "RBI published money market data for December 14 showing overnight segment turnover of ₹7.35 lakh crore at a weighted average rate of 5.78%.",
-      "why_it_matters": "Confirms short-term rate alignment with the policy corridor ahead of the RBI's large-scale VRR liquidity injection.",
-      "action": null,
-      "priority": 5,
-      "scores": {
-        "ca": 2,
-        "business": 4,
-        "market": 7,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195",
-        "published": "2026-12-15T22:55:21.069715+00:00"
-      },
-      "also_reported_by": [
-        "RBI"
-      ]
-    },
-    {
-      "id": "8a84fe51c2c2",
-      "bucket": "markets",
-      "headline": "Godrej Properties H1 bookings up 7% to ₹167 billion on urban residential demand",
-      "what_happened": "Godrej Properties reported gross sales bookings of ₹167 billion for H1 FY27, prompting broker price target upgrades.",
-      "why_it_matters": "Pre-sales momentum signals continued cash flow generation in prime real estate markets, supporting sector valuations despite elevated interest rate conditions.",
-      "action": null,
-      "priority": 5,
-      "scores": {
-        "ca": 2,
-        "business": 7,
-        "market": 6,
-        "global": 2
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Mint · Markets",
-        "tier": "paper",
-        "url": "https://www.livemint.com/market/stock-market-news/godrej-properties-share-price-icici-securities-raises-target-sees-36-upside-despite-14-rally-buy-sell-or-hold-11797321741644.html",
-        "published": "2026-12-15T09:15:10+00:00"
-      },
-      "also_reported_by": [
-        "Mint · Markets"
-      ]
-    },
-    {
       "id": "f363cb3c4f10",
       "bucket": "ca_work",
-      "headline": "SEBI standardises AMC executive compensation disclosures to strengthen governance",
-      "what_happened": "SEBI issued a circular rationalising and harmonising disclosure requirements for executive remuneration across asset management companies.",
-      "why_it_matters": "This updates regulatory audit requirements for mutual funds, mandating consistent reporting of key managerial personnel pay structures across the fund industry.",
-      "action": "Review AMC disclosure templates to ensure compliance with updated SEBI reporting standards.",
+      "headline": "SEBI standardizes AMC executive remuneration disclosures, tightening corporate governance mandates for asset managers",
+      "what_happened": "SEBI issued a circular rationalizing and harmonizing periodic disclosure formats for executive remuneration across Asset Management Companies.",
+      "why_it_matters": "Requires asset management clients and audit teams to update annual compliance reporting formats and governance review templates for mutual fund management entities.",
+      "action": "Review AMC compliance reporting templates to ensure alignment with updated SEBI executive remuneration formats.",
       "priority": 7,
       "scores": {
-        "ca": 9,
-        "business": 7,
-        "market": 5,
-        "global": 2
+        "ca": 8,
+        "business": 4,
+        "market": 3,
+        "global": 1
       },
       "confidence": "high",
       "is_update": false,
@@ -348,23 +267,23 @@
         "name": "SEBI",
         "tier": "primary",
         "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
-        "published": "2026-12-15T22:55:20.058601+00:00"
+        "published": "2026-12-16T14:12:19.581821+00:00"
       },
       "also_reported_by": []
     },
     {
       "id": "ae0b08e9489b",
       "bucket": "ca_work",
-      "headline": "SEBI updates periodic reporting framework for Credit Rating Agencies",
-      "what_happened": "SEBI announced a comprehensive review of the periodic reporting format for Credit Rating Agencies.",
-      "why_it_matters": "Standardised rating agency reporting enhances transparency in default risk and methodology disclosures, refining risk evaluation for fixed-income and NBFC portfolios.",
+      "headline": "SEBI updates periodic reporting format for Credit Rating Agencies to enforce stricter risk oversight",
+      "what_happened": "SEBI issued a revised periodic reporting structure for Credit Rating Agencies (CRAs) to streamline supervisory submissions.",
+      "why_it_matters": "Enhances regulatory transparency around rating methodologies and default tracking, affecting internal compliance audits for rating agencies and regulated entities relying on their ratings.",
       "action": null,
       "priority": 6,
       "scores": {
-        "ca": 8,
-        "business": 6,
-        "market": 6,
-        "global": 2
+        "ca": 7,
+        "business": 4,
+        "market": 4,
+        "global": 1
       },
       "confidence": "high",
       "is_update": false,
@@ -373,9 +292,63 @@
         "name": "SEBI",
         "tier": "primary",
         "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
-        "published": "2026-12-15T22:55:20.058551+00:00"
+        "published": "2026-12-16T14:12:19.581790+00:00"
       },
       "also_reported_by": []
+    },
+    {
+      "id": "4df72390d4b0",
+      "bucket": "ca_work",
+      "headline": "RBI finalizes Branch Authorisation directions, modifying Business Correspondent compliance rules for banks",
+      "what_happened": "RBI finalized and issued amendments to the Reserve Bank of India (Branch Authorisation) Directions following stakeholder feedback on the draft framework.",
+      "why_it_matters": "Establishes updated regulatory requirements for commercial bank branch expansion and Business Correspondent network oversight, impacting statutory audit scope and banking compliance reviews.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 2,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+        "published": "2026-12-16T14:12:20.255340+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "205202bc578f",
+      "bucket": "watchlist",
+      "headline": "Short-term sovereign yield curve settles between 6.13% and 6.73% following full allotment of T-bill auction",
+      "what_happened": "RBI auctioned 91-day, 182-day, and 364-day Treasury Bills worth ₹23,000 crore total, setting cut-off yields at 6.1342%, 6.6400%, and 6.7300% respectively.",
+      "why_it_matters": "Yield cut-offs reflect stable short-term money market demand, providing a baseline for NBFC commercial paper pricing and corporate short-term funding costs. The steepness between 3-month and 1-year paper indicates market pricing for money market conditions over the coming quarters.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 8,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
+        "published": "2026-12-16T14:12:20.254814+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
     }
   ]
 }
