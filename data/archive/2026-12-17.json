@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T15:10:49.763624+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 13,
+    "actions": 0,
+    "candidates": 213,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "RBI VRR auction cleared at a 6.01% weighted average rate, signalling strong short‑term liquidity demand and anchoring money‑market rates.",
+    "Treasury‑bill auction was fully subscribed, pushing 91‑day yields to 6.13% and tightening the short‑end G‑sec curve.",
+    "UK’s interest‑rate decision on Thursday is on a knife‑edge, with markets split on a 25‑bp hike versus hold, affecting GBP and potential FII flows into India.",
+    "BOJ flow‑of‑funds data show net foreign outflows in Q3 2026, weakening the yen and adding to dollar‑strength pressure on the INR.",
+    "SEBI’s new framework for electronic gold receipts standardises vaulting, likely boosting institutional gold demand and influencing domestic gold prices."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "0ad28f7d3ec1",
+      "bucket": "global",
+      "headline": "UK interest‑rate decision expected on knife‑edge, markets split between 25‑bp hike and hold",
+      "what_happened": "Analysts forecast a possible 25‑basis‑point increase to 4.25% or a hold at 4% in the upcoming decision, with market sentiment divided.",
+      "why_it_matters": "A rate hike would strengthen GBP and could attract FII inflows into India, while a hold may sustain risk‑off sentiment, affecting INR and equity‑market flows.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 0,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-17T00:07:29+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "5487313beb40",
+      "bucket": "global",
+      "headline": "BOJ publishes sector‑wise current‑account balances for November",
+      "what_happened": "The Bank of Japan released data showing current‑account balances broken down by sector for November.",
+      "why_it_matters": "A widening current‑account deficit points to stronger yen outflows, reinforcing USD strength and adding pressure on INR via dollar‑linked import costs.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 0,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+        "published": "2026-12-16T08:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "c9d0860fc758",
+      "bucket": "global",
+      "headline": "BOJ reports real export growth slowing and import growth accelerating",
+      "what_happened": "Japan’s real exports contracted while imports expanded in the latest reporting period.",
+      "why_it_matters": "Higher import demand supports commodity price upside, raising India’s crude import bill and feeding into INR pressure via the trade‑deficit channel.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 0,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+        "published": "2026-12-17T07:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "1edbb750daf1",
+      "bucket": "global",
+      "headline": "BOJ flow‑of‑funds accounts show net foreign outflows in Q3 2026",
+      "what_happened": "Japan’s flow‑of‑funds data indicate a net outflow of foreign capital during the third quarter of 2026.",
+      "why_it_matters": "Continued foreign outflows weaken the yen, contributing to a stronger dollar that can pressure INR and raise external financing costs for India.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 0,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+        "published": "2026-12-16T23:50:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "004341f2fc62",
+      "bucket": "global",
+      "headline": "Bank of England releases Governor’s interview transcript",
+      "what_happened": "The Bank of England published the full transcript of the Governor’s recent interview.",
+      "why_it_matters": "Insights into the BoE’s policy stance may hint at future rate moves, influencing GBP and global risk sentiment that affect Indian capital flows.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 0,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of England",
+        "tier": "primary",
+        "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+        "published": "2026-12-16T10:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "7b33c7bedc4f",
+      "bucket": "india_economy",
+      "headline": "Government‑securities conversion/switch operation executed, smoothing liability profile",
+      "what_happened": "The government completed conversion and switch transactions with market participants and the RBI to restructure its debt profile.",
+      "why_it_matters": "By reducing near‑term redemption pressure, the operation supports stability of the sovereign yield curve and limits upward pressure on G‑sec spreads.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+        "published": "2026-12-17T09:38:58.321752+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "612c198a6f56",
+      "bucket": "markets",
+      "headline": "RBI VRR auction clears at 6.01% weighted average, demand near 95% of bids",
+      "what_happened": "14‑day repo auction allotted ₹75,004 cr at a cut‑off rate of 6.01% and a weighted average of 6.02%; 94.84% of bids were filled at the cut‑off.",
+      "why_it_matters": "Strong demand for short‑term repo at 6.01% signals liquidity pressure, keeping money‑market rates elevated, which supports short‑end INR pressure and influences G‑sec yield dynamics for foreign investors.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
+        "published": "2026-12-17T09:38:58.321458+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "205202bc578f",
+      "bucket": "markets",
+      "headline": "Treasury‑bill auction fully subscribed, 91‑day yield 6.13%, 182‑day 6.64%, 364‑day 6.70%",
+      "what_happened": "All notified amounts for 91‑day, 182‑day and 364‑day T‑bills were taken up; cut‑off yields were 6.1342%, 6.6400% and 6.70% respectively.",
+      "why_it_matters": "Full subscription tightens short‑end yields, raising the benchmark for floating‑rate debt and affecting the cost of carry for foreign investors in Indian equities and bonds.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
+        "published": "2026-12-17T09:38:58.321806+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "dc6406563fdb",
+      "bucket": "markets",
+      "headline": "SEBI releases framework and SOPs for electronic gold receipts and vaulting services",
+      "what_happened": "A detailed framework and standard operating procedures were issued for electronic gold receipts and the vaulting of underlying bullion.",
+      "why_it_matters": "Standardised gold receipt mechanics improve institutional access to physical gold, potentially boosting demand for gold‑linked ETFs and influencing domestic gold price dynamics.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+        "published": "2026-12-17T09:38:58.132025+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "8e96b6471fd2",
+      "bucket": "markets",
+      "headline": "Underwriting auction announced for ₹33,000 cr government securities on Dec 18",
+      "what_happened": "The government will re‑issue securities worth ₹33,000 cr through an underwriting auction on 18 December.",
+      "why_it_matters": "The sizable issuance could add supply pressure on the 10‑year yield curve; monitoring bid‑to‑cover will indicate market appetite and potential impact on sovereign spreads.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
+        "published": "2026-12-17T09:38:58.321427+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "385302336d24",
+      "bucket": "markets",
+      "headline": "RBI money‑market operations show weighted average overnight rate at 6.02% across ₹7.22 trn volume",
+      "what_happened": "Overnight segment (including call money and repo) recorded a weighted average rate of 6.02% with total volume of ₹7.22 trn.",
+      "why_it_matters": "Stable overnight rates reflect ample liquidity, limiting abrupt INR moves and supporting current G‑sec pricing and short‑term funding costs.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207",
+        "published": "2026-12-17T09:38:58.321705+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "8a3beddc3823",
+      "bucket": "ca_work",
+      "headline": "RBI extends FCNR(B) swap facility guidelines, preserving FX liquidity",
+      "what_happened": "The RBI issued a notification reiterating the FCNR(B) swap facility framework to help NRIs manage rupee exposure.",
+      "why_it_matters": "The swap facility supports USD/INR stability by enabling foreign‑currency deposits to be swapped, easing pressure on the rupee from external demand.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 1,
+        "business": 0,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+        "published": "2026-12-17T09:38:57.543733+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "f363cb3c4f10",
+      "bucket": "ca_work",
+      "headline": "SEBI finalises rationalised executive remuneration disclosure rules for AMCs",
+      "what_happened": "SEBI issued a framework to standardise and harmonise disclosure of executive remuneration by asset‑management companies.",
+      "why_it_matters": "The new template raises transparency for AMC fee structures, requiring compliance checks for fund‑related advisory clients and may affect fee‑related investment decisions.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 1,
+        "business": 0,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+        "published": "2026-12-17T09:38:58.132136+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
