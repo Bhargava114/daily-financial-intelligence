@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:34:12.682879+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 7,
+    "actions": 1,
+    "candidates": 186,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "Bank of Japan's third rate hike of 2026 tightens yen liquidity and raises global carry-trade unwinding risks.",
+    "US Q3 current-account deficit widening 39% to $361.4 billion deepens twin-deficit concerns and puts structural pressure on US Treasuries.",
+    "RBI's ₹1 lakh crore 28-day VRR injection seeks to pull overnight call money rates down from 6.11% toward the policy repo target.",
+    "State government bond supply of ₹36,550 crore will test institutional demand and threatens upward pressure on Indian long-end yields.",
+    "RBI's updated FCNR(B) deposit swap guidelines refine bank FX liquidity tools amid shifting cross-border flows."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "supports",
+      "note": "The US current account deficit expanded by 39% to $361.4 billion in Q3 2026, pointing to worsening external imbalances."
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "7a4210a13afb",
+      "bucket": "global",
+      "headline": "BoJ's third rate hike of 2026 threatens yen carry trade unwinding and tightens global liquidity",
+      "what_happened": "The Bank of Japan raised its policy interest rate again, completing its third rate increase of the year to mark its most active tightening cycle since 1989.",
+      "why_it_matters": "Higher Japanese policy rates increase home-currency yields for domestic institutional investors, raising the risk of capital repatriation back into yen assets. This tightens global cross-border liquidity and increases yield volatility for sovereign bond markets worldwide.",
+      "action": null,
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 9,
+        "global": 10
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-18T08:12:12+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "66b8fe9a537f",
+      "bucket": "global",
+      "headline": "Surging US Q3 current account deficit deepens twin-deficit risks and threatens Treasury yield pressure",
+      "what_happened": "The US current-account deficit widened by $101.5 billion, or 39.0%, to $361.4 billion in Q3 2026 according to the Bureau of Economic Analysis.",
+      "why_it_matters": "The sharp expansion in the external deficit increases the US economy's net foreign borrowing reliance at a time of elevated federal fiscal spending. Sustained capital inflow requirements put structural upward pressure on long-end US Treasury yields and exacerbate USD volatility.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 8,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "US BEA (GDP, PCE)",
+        "tier": "data",
+        "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+        "published": "2026-12-18T13:30:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "a0cbf19e9f6d",
+      "bucket": "india_economy",
+      "headline": "RBI's ₹1 lakh crore VRR injection aims to relieve persistent overnight rate elevation above policy repo",
+      "what_happened": "Following overnight call money rates averaging 6.11%, the RBI announced a 28-day Variable Rate Repo (VRR) auction of ₹1,00,000 crore scheduled for December 21, 2026.",
+      "why_it_matters": "Tight banking system liquidity has kept money market rates elevated above the policy repo rate. Injecting one-month durable liquidity helps lower bank short-term borrowing costs, easing quarter-end yield pressure across short-duration debt instruments.",
+      "action": "Monitor bid-to-cover ratio at the December 21 VRR auction to evaluate structural liquidity demand across commercial banks.",
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 8,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+        "published": "2026-12-19T09:02:52.904454+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "8a3beddc3823",
+      "bucket": "india_economy",
+      "headline": "RBI recalibrates FCNR(B) swap facility to manage bank dollar liquidity and cushion INR flows",
+      "what_happened": "The Reserve Bank of India issued operational amendments regarding its Swap Facility for FCNR(B) Deposits for Authorised Dealer Category-I banks.",
+      "why_it_matters": "Adjusting the FCNR(B) deposit swap parameters fine-tunes how banks manage non-resident foreign currency liabilities. This gives the central bank tighter control over systemic foreign exchange liquidity and helps buffer USD/INR volatility during flow imbalances.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 3,
+        "business": 6,
+        "market": 7,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+        "published": "2026-12-19T09:02:52.597959+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "07deadc75c06",
+      "bucket": "markets",
+      "headline": "State bond supply of ₹36,550 crore risks steepening the Indian yield curve and lifting SDL spreads",
+      "what_happened": "Indian state governments announced stock auctions to raise an aggregate amount of ₹36,550 crore across multiple tenors.",
+      "why_it_matters": "Heavy state development loan (SDL) issuance coming alongside regular T-bill borrowing tests primary market absorption capacity. This elevated supply pressure threatens to widen SDL-to-G-sec yield spreads and keep long-end Indian yields elevated.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 8,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
+        "published": "2026-12-19T09:02:52.904715+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "9fbfc2b74dcf",
+      "bucket": "markets",
+      "headline": "US SEC's repeal of Reg NMS trade-through rule opens US equity execution to fragmented liquidity pools",
+      "what_happened": "The SEC adopted amendments rescinding Rule 611 (trade-through restriction) and Rule 610(e) (locking/crossing quotes restrictions) of Regulation NMS.",
+      "why_it_matters": "Removing national trade-through protection changes order-routing obligations and price execution standards across US equity trading venues. This regulatory shift impacts market microstructure, high-frequency execution strategies, and transaction costs for institutional equity portfolios.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 8,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEC",
+        "tier": "primary",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+        "published": "2026-12-18T21:12:39+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "dc6406563fdb",
+      "bucket": "ca_work",
+      "headline": "SEBI's EGR vaulting framework establishes formal operational standards for Indian physical gold financialization",
+      "what_happened": "SEBI released a comprehensive framework for Electronic Gold Receipts (EGR) alongside Standard Operating Procedures for vaulting services underlying bullion-related instruments.",
+      "why_it_matters": "Standardizing vaulting, custody, and receipt creation for physical gold reduces operational risk for exchange-traded bullion products. For portfolio management and wealth compliance, it creates a cleaner regulatory track for institutional gold allocations.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 6,
+        "business": 5,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+        "published": "2026-12-19T09:02:52.074096+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
