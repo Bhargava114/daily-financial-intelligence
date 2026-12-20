@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:47:05.048780+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 10,
+    "actions": 2,
+    "candidates": 145,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "US equities extended their rally despite Micron dropping 6% on weak guidance, highlighting growing market sensitivity to the AI capex cycle.",
+    "The release of the RBI MPC minutes offers critical clarity on member rate expectations and inflation assessments under Governor Sanjay Malhotra.",
+    "Emerging market allocators continue prioritizing North Asian semiconductor exporters over India, capping relative foreign capital flows into domestic equities.",
+    "SEBI notified a unified Common Advertisement Code, standardizing marketing compliance and disclosure rules across regulated market entities.",
+    "The RBI announced ₹23,000 crore in Treasury bill auctions across three tenors to anchor short-end sovereign yields heading into year-end."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "92444bccc616",
+      "bucket": "global",
+      "headline": "Micron's weak outlook exposes cracks in the AI hardware trade even as broader US equities gain",
+      "what_happened": "Wall Street extended its recovery into a third session with the Dow gaining over 600 points and the Nasdaq advancing nearly 2%, despite Micron sliding 6% after issuing lower-than-anticipated outlook numbers that flagged near-term memory demand questions.",
+      "why_it_matters": "For your global macro exposure, this shows broad equity resilience masking growing selectivity around AI infrastructure payback. If semiconductor guidance softens further, the foundational earnings narrative supporting global risk assets will face sustained repricing.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 1,
+        "business": 8,
+        "market": 9,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
+        "published": "2026-12-19T09:14:39+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "1c570662542d",
+      "bucket": "india_economy",
+      "headline": "RBI MPC minutes will clarify rate path and terminal rate debate under new leadership",
+      "what_happened": "The Reserve Bank of India published the detailed minutes of its 64th Monetary Policy Committee meeting held from December 2 to 4, 2026, chaired by Governor Sanjay Malhotra.",
+      "why_it_matters": "Individual member deliberations reveal whether the committee sees room for an easing cycle in early 2027 or remains constrained by core inflation and currency defense priorities. Any dovish shift in voting splits directly alters duration risk on your 10Y G-sec book and bank borrowing assumptions.",
+      "action": "Review voting breakdowns and individual statements for dissent or softer forward language on liquidity conditions.",
+      "priority": 8,
+      "scores": {
+        "ca": 3,
+        "business": 7,
+        "market": 8,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+        "published": "2026-12-20T09:14:32.540872+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "ebcffe7973ef",
+      "bucket": "india_economy",
+      "headline": "RBI Central Board review signals continued institutional focus on financial stability and growth balance",
+      "what_happened": "The 626th meeting of the Central Board of Directors of the RBI convened in Shillong under Governor Sanjay Malhotra, reviewing current domestic and global economic conditions and departmental activities.",
+      "why_it_matters": "Central Board deliberations frame the broader administrative backdrop for impending regulatory stances, system liquidity operations, and banking sector supervision heading into the next fiscal quarter.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 3,
+        "business": 5,
+        "market": 5,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+        "published": "2026-12-20T09:14:32.541030+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "7f6dc86f9284",
+      "bucket": "india_economy",
+      "headline": "State government advance reductions ease state-level fiscal liquidity strain on central balances",
+      "what_happened": "RBI Weekly Statistical Supplement data showed loans and advances to State Governments fell by ₹10,368 crore week-on-week to ₹24,075 crore as of December 11.",
+      "why_it_matters": "The drop in state reliance on ways-and-means facilities suggests interim relief from tax distributions or market borrowings, easing short-term cash flow pressures across state treasuries.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 3,
+        "business": 4,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+        "published": "2026-12-20T09:14:32.540151+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "db3041804f23",
+      "bucket": "india_economy",
+      "headline": "CII model projects $162 billion export lift from finalized trade pacts, spotlighting trade balance trajectory",
+      "what_happened": "A CII analysis indicated merchandise exports to key developed economies could rise by $162 billion to approximately $350 billion under free trade agreements.",
+      "why_it_matters": "Long-term trade deficit moderation via tariff-free market access is critical to curbing India's structural dollar demand and softening chronic depreciation pressure on the rupee.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 5,
+        "global": 6
+      },
+      "confidence": "medium",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms",
+        "published": "2026-12-20T05:47:08+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine",
+        "Economic Times"
+      ]
+    },
+    {
+      "id": "4c3d782f5cc8",
+      "bucket": "markets",
+      "headline": "Capital reallocation toward North Asian tech caps relative FII inflows into Indian equities",
+      "what_happened": "Comparative market performance showed Indian equities lagging behind the broader MSCI Emerging Markets index as global investors favored semiconductor-heavy markets like Taiwan and South Korea over India.",
+      "why_it_matters": "India's light exposure to the semiconductor supply chain means global tech-driven rallies bypass domestic large caps in favor of North Asian markets. This allocation friction dampens FII equity flows into the Nifty regardless of positive domestic macro stability.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 1,
+        "business": 6,
+        "market": 8,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/msci-india-index-vs-msci-em-index-can-indian-equities-outperform-emerging-markets-in-2027-experts-weigh-in-11797753311255.html",
+        "published": "2026-12-20T08:01:51+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "aa96b9dfa242",
+      "bucket": "markets",
+      "headline": "Essar Ports' ₹8,000 crore logistics hub win signals sustained private capex in multi-modal infrastructure",
+      "what_happened": "Essar Ports received a Letter of Award from DMIC Integrated Industrial Township Greater Noida Ltd to develop and operate an ₹8,000 crore greenfield logistics hub covering 769 acres.",
+      "why_it_matters": "Large-scale logistics infrastructure commitments confirm ongoing corporate balance sheet deployment into freight corridors, driving multi-year credit demand across Indian project finance lenders.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 3,
+        "business": 7,
+        "market": 5,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BusinessLine",
+        "tier": "paper",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/essar-ports-wins-8000-cr-bid-for-769-acre-logistics-hub-in-greater-noida/article71834857.ece",
+        "published": "2026-12-19T11:14:57+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times"
+      ]
+    },
+    {
+      "id": "cc1a94886737",
+      "bucket": "ca_work",
+      "headline": "SEBI's unified advertising code tightens marketing compliance standards across regulated market entities",
+      "what_happened": "The Securities and Exchange Board of India notified a Common Advertisement Code applicable to specified SEBI-regulated entities to enforce uniform promotional and performance standards.",
+      "why_it_matters": "For your CA and compliance practice, this framework codifies mandatory disclosures, disclaimers, and accountability for promotional representations across asset managers and intermediaries, increasing statutory exposure for non-compliant marketing.",
+      "action": "Audit marketing and investor communications across client entities against the unified SEBI advertising parameters.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 5,
+        "market": 5,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
+        "published": "2026-12-20T09:14:32.103037+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "3706080f12ea",
+      "bucket": "ca_work",
+      "headline": "RBI repeals standalone concentration risk management rules for rural cooperative lenders",
+      "what_happened": "The RBI issued the Rural Co-operative Banks – Concentration Risk Management Repeal Directions, 2026, officially revoking older standalone guidelines.",
+      "why_it_matters": "This statutory cleanup shifts compliance audits for rural cooperative lenders onto broader harmonized prudential exposure guidelines, altering single and group borrower concentration verification checklists.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 4,
+        "market": 4,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+        "published": "2026-12-20T09:14:32.073718+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "95dfd5d3987b",
+      "bucket": "watchlist",
+      "headline": "RBI's ₹23,000 crore short-term paper supply to test money market absorption ahead of year-end",
+      "what_happened": "The Reserve Bank of India announced auctions for ₹23,000 crore of Treasury Bills on December 23, comprising ₹8,000 crore each in 91-day and 182-day papers and ₹7,000 crore in 364-day instruments.",
+      "why_it_matters": "Cut-off yields will establish the short-term benchmark for bank CD issuances and commercial paper rates facing quarter-end balance sheet pressure. Absorbing this quantum tests primary dealer books amidst tight system liquidity.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 7,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
+        "published": "2026-12-20T09:14:32.539847+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
