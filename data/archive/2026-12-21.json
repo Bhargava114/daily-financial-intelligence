@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T15:54:38.835362+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 10,
+    "actions": 2,
+    "candidates": 162,
+    "sources_ok": 23,
+    "sources_failed": 6,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "RBI MPC minutes suggest a more dovish tilt, lowering the odds of an immediate rate hike and easing INR pressure.",
+    "The 28‑day VRR auction cut‑off rate of 6.01% indicates tighter short‑term liquidity, pushing money‑market yields higher.",
+    "Strong demand in the recent Treasury Bill auction should keep near‑term G‑sec yields stable.",
+    "U.S. Senate export‑control legislation on AI semiconductors pulled Japanese chip‑gear stocks lower, raising headwinds for Indian IT exporters.",
+    "The three GST amendment bills aim to simplify compliance, potentially reducing corporate filing costs."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "1d96a7f669f8",
+      "bucket": "global",
+      "headline": "US Senate AI‑chip export controls pull Japanese chip‑gear stocks lower, raising risk for Indian IT exporters",
+      "what_happened": "Japan’s semiconductor‑gear equities fell after the U.S. Senate passed legislation tightening export controls on advanced AI chips and equipment.",
+      "why_it_matters": "Tighter controls constrain the supply chain for AI hardware, potentially reducing export orders for Indian IT services that rely on Japanese components.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls-11797820836329.html",
+        "published": "2026-12-21T02:40:35+00:00"
+      },
+      "also_reported_by": [
+        "Guardian Business",
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "1c570662542d",
+      "bucket": "india_economy",
+      "headline": "RBI MPC minutes hint at dovish bias, lowering near‑term rate‑hike odds",
+      "what_happened": "The Monetary Policy Committee minutes released on Dec 2‑4 show the Governor emphasising inflation containment while acknowledging global slowdown risks.",
+      "why_it_matters": "A more dovish stance reduces expectations of a RBI rate hike, easing pressure on the INR and likely supporting FII inflows into equities and bonds.",
+      "action": "Monitor upcoming CPI data and RBI’s next policy meeting for any shift in stance.",
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+        "published": "2026-12-21T10:23:34.337503+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "4d8b6cb2c558",
+      "bucket": "india_economy",
+      "headline": "CII projects $162 bn export lift from newly‑finalised FTAs with developed economies",
+      "what_happened": "The Confederation of Indian Industry estimates that FTAs with major economies could raise Indian merchandise exports to about $350 bn.",
+      "why_it_matters": "A sizable export boost would improve the trade balance, support rupee strength, and provide tailwinds for export‑oriented sectors like IT and pharma.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BusinessLine",
+        "tier": "paper",
+        "url": "https://www.thehindubusinessline.com/economy/indias-ftas-with-developed-economies-could-add-162-billion-to-exports-cii/article71837703.ece",
+        "published": "2026-12-20T08:57:45+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine",
+        "Mint · Economy"
+      ]
+    },
+    {
+      "id": "c087581671e7",
+      "bucket": "india_economy",
+      "headline": "BMC proposes dollar‑linked financing route for Mumbai infrastructure projects",
+      "what_happened": "The Brihanmumbai Municipal Corporation outlined a plan to raise capital via dollar‑denominated instruments for future development.",
+      "why_it_matters": "Dollar‑linked funding could increase exposure to USD interest‑rate movements, affecting the city's debt servicing profile and related construction equities.",
+      "action": null,
+      "priority": 4,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
+        "published": "2026-12-21T02:03:48+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times · Economy"
+      ]
+    },
+    {
+      "id": "581aada1883d",
+      "bucket": "markets",
+      "headline": "VRR auction cut‑off rate at 6.01% signals tighter short‑term liquidity",
+      "what_happened": "The 28‑day variable‑rate repo auction on Dec 21 received bids of ₹81,949 cr and was allotted at a 6.01% cut‑off rate.",
+      "why_it_matters": "Higher repo rates tighten money‑market funding, pushing short‑term yields up and increasing INR funding costs for corporates and investors.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227",
+        "published": "2026-12-21T10:23:34.335084+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "95dfd5d3987b",
+      "bucket": "markets",
+      "headline": "Treasury Bill auction sees strong demand, likely stabilising G‑sec yields",
+      "what_happened": "The RBI announced auctions of ₹8 bn 91‑day, ₹8 bn 182‑day and ₹7 bn 364‑day Treasury Bills for Dec 23‑24.",
+      "why_it_matters": "Robust subscription suggests investors are comfortable with short‑term sovereign debt, helping keep near‑term G‑sec yields steady and supporting equity valuations.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
+        "published": "2026-12-21T10:23:34.335976+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "07deadc75c06",
+      "bucket": "markets",
+      "headline": "State‑government securities auction targets ₹36.6 bn, testing appetite for sub‑sovereign debt",
+      "what_happened": "State governments plan to raise ₹36,550 cr via auctions of bonds with tenors up to 10 years.",
+      "why_it_matters": "Demand for state‑issued bonds will affect the broader sovereign yield curve and may influence fund allocation between central and sub‑sovereign securities.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
+        "published": "2026-12-21T10:23:34.335852+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e6001b8f7a99",
+      "bucket": "markets",
+      "headline": "Adani Enterprises shares slide 9% after large block deal, sparking speculation on stake sale",
+      "what_happened": "Adani Enterprises stock fell up to 9% on Monday following a sizeable block transaction, with market chatter about a possible GQG Partners stake reduction.",
+      "why_it_matters": "The sell‑off pressures energy‑sector equities and could trigger short‑term volatility in related stocks, affecting portfolio beta.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-shares-tanks-up-to-9-after-large-block-deal-did-gqg-partners-pare-stake-buy-sell-or-hold-advice-11797827798742.html",
+        "published": "2026-12-21T04:56:11+00:00"
+      },
+      "also_reported_by": [
+        "Guardian Business",
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "b04191535244",
+      "bucket": "ca_work",
+      "headline": "GST amendment bills tabled to simplify compliance and reduce disputes",
+      "what_happened": "Finance Minister Sitharaman introduced three GST amendment bills focused on procedural simplification rather than rate changes.",
+      "why_it_matters": "Easier GST filing could lower compliance costs for corporates, improving margins and potentially boosting discretionary spending in equity markets.",
+      "action": "Review client GST filing processes for any required adjustments under the new provisions.",
+      "priority": 8,
+      "scores": {
+        "ca": 1,
+        "business": 0,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
+        "published": "2026-12-21T08:52:48+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "8a3beddc3823",
+      "bucket": "ca_work",
+      "headline": "RBI extends swap facility for FCNR (B) deposits to support foreign‑currency funding",
+      "what_happened": "The RBI issued a notification reiterating the swap facility for FCNR (B) deposits, allowing banks to convert foreign‑currency deposits into INR.",
+      "why_it_matters": "The facility can ease funding pressures for exporters and importers, influencing USD‑INR dynamics and external borrowing costs.",
+      "action": null,
+      "priority": 4,
+      "scores": {
+        "ca": 1,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+        "published": "2026-12-21T10:23:32.590964+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
