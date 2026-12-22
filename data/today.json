@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T15:54:38.835362+05:30",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:34:57.720236+05:30",
   "scoring": "groq",
   "stats": {
-    "items": 10,
-    "actions": 2,
-    "candidates": 162,
-    "sources_ok": 23,
-    "sources_failed": 6,
+    "items": 12,
+    "actions": 0,
+    "candidates": 199,
+    "sources_ok": 24,
+    "sources_failed": 5,
     "sources_blocked": 10
   },
   "five_minutes": [
-    "RBI MPC minutes suggest a more dovish tilt, lowering the odds of an immediate rate hike and easing INR pressure.",
-    "The 28‑day VRR auction cut‑off rate of 6.01% indicates tighter short‑term liquidity, pushing money‑market yields higher.",
-    "Strong demand in the recent Treasury Bill auction should keep near‑term G‑sec yields stable.",
-    "U.S. Senate export‑control legislation on AI semiconductors pulled Japanese chip‑gear stocks lower, raising headwinds for Indian IT exporters.",
-    "The three GST amendment bills aim to simplify compliance, potentially reducing corporate filing costs."
+    "Fed keeps extra capital buffers for large banks unchanged through 2027, limiting US credit growth and easing USD pressure on INR.",
+    "ECB rolls out a stricter macro‑prudential policy, likely raising euro‑zone bank funding costs and supporting a stronger USD versus INR.",
+    "Japan core CPI remains modest, keeping BoJ on an easy‑policy stance and leaving the yen vulnerable, which can sustain USD/INR upside.",
+    "EU natural‑gas storage falls to its lowest level since 2012, pushing energy prices higher and adding to India’s import bill, pressuring the rupee and G‑sec yields.",
+    "RBI launches a swap facility for FCNR(B) deposits, giving Indian investors a new tool to hedge USD exposure and potentially stabilising INR amid a strong dollar."
   ],
   "theses": [
     {
@@ -68,125 +68,167 @@
   ],
   "items": [
     {
-      "id": "1d96a7f669f8",
+      "id": "6a79377e088e",
       "bucket": "global",
-      "headline": "US Senate AI‑chip export controls pull Japanese chip‑gear stocks lower, raising risk for Indian IT exporters",
-      "what_happened": "Japan’s semiconductor‑gear equities fell after the U.S. Senate passed legislation tightening export controls on advanced AI chips and equipment.",
-      "why_it_matters": "Tighter controls constrain the supply chain for AI hardware, potentially reducing export orders for Indian IT services that rely on Japanese components.",
+      "headline": "Fed keeps additional capital requirement for large banks at 2026 level through 2027",
+      "what_happened": "The Federal Reserve announced that the heightened capital requirement for the largest banks will remain unchanged until the end of 2027.",
+      "why_it_matters": "Maintaining high capital buffers limits banks’ balance‑sheet expansion, dampening credit growth and risk‑on sentiment, which can curb USD demand and ease pressure on INR.",
+      "action": null,
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 2,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Federal Reserve · All",
+        "tier": "primary",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+        "published": "2026-12-21T21:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "581f8a5eca31",
+      "bucket": "global",
+      "headline": "ECB updates macroprudential strategy, emphasizing higher capital buffers for banks",
+      "what_happened": "The European Central Bank released an updated macroprudential policy focusing on building releasable capital buffers.",
+      "why_it_matters": "Higher buffers raise funding costs for euro‑zone banks, supporting higher euro yields and potentially driving capital towards USD, which can increase pressure on INR via the USD/INR carry trade.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 2,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "ECB",
+        "tier": "primary",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+        "published": "2026-12-21T11:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "48374a1f4f2f",
+      "bucket": "global",
+      "headline": "RBI’s Financial Stability Council reviews global macro risks, signalling vigilance on external shocks",
+      "what_happened": "The Financial Stability and Development Council sub‑committee met and reviewed major global and domestic macroeconomic trends.",
+      "why_it_matters": "RBI’s focus on global rate moves and commodity volatility suggests readiness to intervene in INR or adjust liquidity if external shocks intensify. This could affect FII flows and Indian bond yields.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 2,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
+        "published": "2026-12-22T10:01:25.173200+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "1dcb016c67bb",
+      "bucket": "global",
+      "headline": "ECB proposes reforms to EU prudential framework, aiming at stronger bank resilience",
+      "what_happened": "The ECB published a position paper outlining concrete proposals for reforming the EU prudential framework.",
+      "why_it_matters": "Stricter prudential rules could tighten credit conditions in Europe, lifting euro funding spreads and influencing global risk appetite, which feeds into USD strength and INR pressure.",
       "action": null,
       "priority": 7,
       "scores": {
         "ca": 0,
         "business": 0,
-        "market": 1,
-        "global": 1
+        "market": 2,
+        "global": 3
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "Mint · Markets",
-        "tier": "paper",
-        "url": "https://www.livemint.com/market/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls-11797820836329.html",
-        "published": "2026-12-21T02:40:35+00:00"
-      },
-      "also_reported_by": [
-        "Guardian Business",
-        "Mint · Markets"
-      ]
-    },
-    {
-      "id": "1c570662542d",
-      "bucket": "india_economy",
-      "headline": "RBI MPC minutes hint at dovish bias, lowering near‑term rate‑hike odds",
-      "what_happened": "The Monetary Policy Committee minutes released on Dec 2‑4 show the Governor emphasising inflation containment while acknowledging global slowdown risks.",
-      "why_it_matters": "A more dovish stance reduces expectations of a RBI rate hike, easing pressure on the INR and likely supporting FII inflows into equities and bonds.",
-      "action": "Monitor upcoming CPI data and RBI’s next policy meeting for any shift in stance.",
-      "priority": 9,
-      "scores": {
-        "ca": 0,
-        "business": 0,
-        "market": 1,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Carried over from yesterday with new reporting.",
-      "source": {
-        "name": "RBI",
+        "name": "ECB",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-        "published": "2026-12-21T10:23:34.337503+00:00"
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+        "published": "2026-12-21T11:00:00+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "4d8b6cb2c558",
-      "bucket": "india_economy",
-      "headline": "CII projects $162 bn export lift from newly‑finalised FTAs with developed economies",
-      "what_happened": "The Confederation of Indian Industry estimates that FTAs with major economies could raise Indian merchandise exports to about $350 bn.",
-      "why_it_matters": "A sizable export boost would improve the trade balance, support rupee strength, and provide tailwinds for export‑oriented sectors like IT and pharma.",
+      "id": "3ef775ec92a3",
+      "bucket": "global",
+      "headline": "Japan core CPI shows modest rise, keeping BoJ on easy‑policy track",
+      "what_happened": "The Bank of Japan released core CPI data indicating a modest increase year‑on‑year.",
+      "why_it_matters": "Persistently low inflation reduces pressure on the BoJ to tighten, leaving the yen vulnerable and supporting a stronger USD, which influences USD/INR dynamics.",
       "action": null,
-      "priority": 5,
+      "priority": 7,
       "scores": {
         "ca": 0,
-        "business": 1,
-        "market": 0,
-        "global": 0
+        "business": 0,
+        "market": 2,
+        "global": 4
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "BusinessLine",
-        "tier": "paper",
-        "url": "https://www.thehindubusinessline.com/economy/indias-ftas-with-developed-economies-could-add-162-billion-to-exports-cii/article71837703.ece",
-        "published": "2026-12-20T08:57:45+00:00"
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+        "published": "2026-12-22T05:00:00+00:00"
       },
-      "also_reported_by": [
-        "BusinessLine",
-        "Mint · Economy"
-      ]
+      "also_reported_by": []
     },
     {
-      "id": "c087581671e7",
-      "bucket": "india_economy",
-      "headline": "BMC proposes dollar‑linked financing route for Mumbai infrastructure projects",
-      "what_happened": "The Brihanmumbai Municipal Corporation outlined a plan to raise capital via dollar‑denominated instruments for future development.",
-      "why_it_matters": "Dollar‑linked funding could increase exposure to USD interest‑rate movements, affecting the city's debt servicing profile and related construction equities.",
-      "action": null,
-      "priority": 4,
-      "scores": {
-        "ca": 0,
-        "business": 1,
-        "market": 0,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Economic Times",
-        "tier": "paper",
-        "url": "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
-        "published": "2026-12-21T02:03:48+00:00"
-      },
-      "also_reported_by": [
-        "Economic Times · Economy"
-      ]
-    },
-    {
-      "id": "581aada1883d",
-      "bucket": "markets",
-      "headline": "VRR auction cut‑off rate at 6.01% signals tighter short‑term liquidity",
-      "what_happened": "The 28‑day variable‑rate repo auction on Dec 21 received bids of ₹81,949 cr and was allotted at a 6.01% cut‑off rate.",
-      "why_it_matters": "Higher repo rates tighten money‑market funding, pushing short‑term yields up and increasing INR funding costs for corporates and investors.",
+      "id": "0b39679ea02f",
+      "bucket": "global",
+      "headline": "BoJ holds steady on Japanese Government Bonds, signalling no immediate shift in yield curve",
+      "what_happened": "Data showed the Bank of Japan’s holdings of Japanese Government Bonds remained unchanged.",
+      "why_it_matters": "Stable JGB holdings keep yen funding costs flat, reinforcing current USD/JPY dynamics and affecting global FX carry that is relevant for INR positioning.",
       "action": null,
       "priority": 6,
       "scores": {
         "ca": 0,
         "business": 0,
-        "market": 1,
+        "market": 2,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+        "published": "2026-12-22T08:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "08234e79c3b6",
+      "bucket": "india_economy",
+      "headline": "Money market rates stay near 6% as RBI liquidity operations show tight short‑term funding",
+      "what_happened": "RBI reported overnight money‑market volumes of ₹7.01 trn at a weighted average rate of 5.98% and a 28‑day repo cut‑off at 6.01%.",
+      "why_it_matters": "Elevated short‑term funding costs support 6% G‑sec yields and limit cheap financing for banks, affecting credit growth and bank‑heavy Nifty stocks. The data also signals limited excess liquidity that could otherwise flow into risk assets.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 4,
         "global": 0
       },
       "confidence": "high",
@@ -195,24 +237,25 @@
       "source": {
         "name": "RBI",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227",
-        "published": "2026-12-21T10:23:34.335084+00:00"
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234",
+        "published": "2026-12-22T10:01:25.173052+00:00"
       },
       "also_reported_by": [
+        "Bank of England",
         "RBI"
       ]
     },
     {
-      "id": "95dfd5d3987b",
-      "bucket": "markets",
-      "headline": "Treasury Bill auction sees strong demand, likely stabilising G‑sec yields",
-      "what_happened": "The RBI announced auctions of ₹8 bn 91‑day, ₹8 bn 182‑day and ₹7 bn 364‑day Treasury Bills for Dec 23‑24.",
-      "why_it_matters": "Robust subscription suggests investors are comfortable with short‑term sovereign debt, helping keep near‑term G‑sec yields steady and supporting equity valuations.",
+      "id": "8a3beddc3823",
+      "bucket": "india_economy",
+      "headline": "RBI introduces swap facility for FCNR(B) deposits, offering banks a new tool to manage USD liabilities",
+      "what_happened": "RBI issued a notification allowing authorised dealers to offer a swap facility for FCNR(B) deposits.",
+      "why_it_matters": "The facility enables Indian corporates and HNIs to hedge USD exposure, likely attracting more foreign‑currency deposits and supporting INR stability amid a strong dollar.",
       "action": null,
-      "priority": 6,
+      "priority": 5,
       "scores": {
         "ca": 0,
-        "business": 0,
+        "business": 3,
         "market": 1,
         "global": 0
       },
@@ -220,104 +263,24 @@
       "is_update": true,
       "update_note": "Carried over from yesterday with new reporting.",
       "source": {
-        "name": "RBI",
+        "name": "RBI Notifications",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
-        "published": "2026-12-21T10:23:34.335976+00:00"
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+        "published": "2026-12-22T10:01:24.695062+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "07deadc75c06",
-      "bucket": "markets",
-      "headline": "State‑government securities auction targets ₹36.6 bn, testing appetite for sub‑sovereign debt",
-      "what_happened": "State governments plan to raise ₹36,550 cr via auctions of bonds with tenors up to 10 years.",
-      "why_it_matters": "Demand for state‑issued bonds will affect the broader sovereign yield curve and may influence fund allocation between central and sub‑sovereign securities.",
-      "action": null,
-      "priority": 5,
-      "scores": {
-        "ca": 0,
-        "business": 0,
-        "market": 1,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
-        "published": "2026-12-21T10:23:34.335852+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "e6001b8f7a99",
-      "bucket": "markets",
-      "headline": "Adani Enterprises shares slide 9% after large block deal, sparking speculation on stake sale",
-      "what_happened": "Adani Enterprises stock fell up to 9% on Monday following a sizeable block transaction, with market chatter about a possible GQG Partners stake reduction.",
-      "why_it_matters": "The sell‑off pressures energy‑sector equities and could trigger short‑term volatility in related stocks, affecting portfolio beta.",
-      "action": null,
-      "priority": 5,
-      "scores": {
-        "ca": 0,
-        "business": 1,
-        "market": 1,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Mint · Markets",
-        "tier": "paper",
-        "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-shares-tanks-up-to-9-after-large-block-deal-did-gqg-partners-pare-stake-buy-sell-or-hold-advice-11797827798742.html",
-        "published": "2026-12-21T04:56:11+00:00"
-      },
-      "also_reported_by": [
-        "Guardian Business",
-        "Mint · Markets"
-      ]
-    },
-    {
-      "id": "b04191535244",
-      "bucket": "ca_work",
-      "headline": "GST amendment bills tabled to simplify compliance and reduce disputes",
-      "what_happened": "Finance Minister Sitharaman introduced three GST amendment bills focused on procedural simplification rather than rate changes.",
-      "why_it_matters": "Easier GST filing could lower compliance costs for corporates, improving margins and potentially boosting discretionary spending in equity markets.",
-      "action": "Review client GST filing processes for any required adjustments under the new provisions.",
-      "priority": 8,
-      "scores": {
-        "ca": 1,
-        "business": 0,
-        "market": 0,
-        "global": 0
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Economic Times · Economy",
-        "tier": "paper",
-        "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
-        "published": "2026-12-21T08:52:48+00:00"
-      },
-      "also_reported_by": [
-        "BusinessLine"
-      ]
-    },
-    {
-      "id": "8a3beddc3823",
-      "bucket": "ca_work",
-      "headline": "RBI extends swap facility for FCNR (B) deposits to support foreign‑currency funding",
-      "what_happened": "The RBI issued a notification reiterating the swap facility for FCNR (B) deposits, allowing banks to convert foreign‑currency deposits into INR.",
-      "why_it_matters": "The facility can ease funding pressures for exporters and importers, influencing USD‑INR dynamics and external borrowing costs.",
+      "id": "c338057d0308",
+      "bucket": "india_economy",
+      "headline": "RBI amends rural co‑operative bank branch authorisation rules, easing expansion",
+      "what_happened": "The RBI issued amendment directions simplifying branch authorisation for rural co‑operative banks.",
+      "why_it_matters": "Easier branch approvals can boost rural credit outreach, supporting agricultural loan growth and improving earnings of bank‑heavy portfolios, with downstream effects on NBFC exposure.",
       "action": null,
       "priority": 4,
       "scores": {
-        "ca": 1,
-        "business": 0,
+        "ca": 0,
+        "business": 3,
         "market": 1,
         "global": 0
       },
@@ -327,8 +290,85 @@
       "source": {
         "name": "RBI Notifications",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
-        "published": "2026-12-21T10:23:32.590964+00:00"
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+        "published": "2026-12-22T10:01:24.687909+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "3706080f12ea",
+      "bucket": "india_economy",
+      "headline": "RBI repeals concentration‑risk limits for rural co‑ops, potentially widening credit risk",
+      "what_happened": "The RBI announced the repeal of its concentration‑risk management directions for rural co‑operative banks.",
+      "why_it_matters": "Removal of caps may allow larger exposure concentrations in the rural banking sector, raising systemic risk and prompting closer monitoring of financial‑stability indicators.",
+      "action": null,
+      "priority": 4,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+        "published": "2026-12-22T10:01:24.695199+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "9eeea3616712",
+      "bucket": "markets",
+      "headline": "EU natural gas inventories hit lowest level since 2012, raising energy price concerns",
+      "what_happened": "EU gas storage was reported at 75% of capacity, the lowest for this time of year since 2012.",
+      "why_it_matters": "Tight gas supplies can lift European crude demand and push oil prices higher, increasing India’s import bill and adding upward pressure on the rupee and G‑sec yields.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 4,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "US EIA (energy)",
+        "tier": "data",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+        "published": "2026-12-21T14:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e96ee250cf3c",
+      "bucket": "ca_work",
+      "headline": "SEBI warns against unregulated fractional real‑estate platforms, flagging investor risk",
+      "what_happened": "SEBI issued a cautionary notice to the public about platforms offering fractional ownership in real estate without regulation.",
+      "why_it_matters": "The notice highlights regulatory scrutiny that may affect funds or clients holding exposures to such platforms, prompting compliance checks and risk‑assessment updates.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 1,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+        "published": "2026-12-22T10:01:25.073288+00:00"
       },
       "also_reported_by": []
     }

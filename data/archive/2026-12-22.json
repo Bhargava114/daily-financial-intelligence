@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:34:57.720236+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 12,
+    "actions": 0,
+    "candidates": 199,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "Fed keeps extra capital buffers for large banks unchanged through 2027, limiting US credit growth and easing USD pressure on INR.",
+    "ECB rolls out a stricter macro‑prudential policy, likely raising euro‑zone bank funding costs and supporting a stronger USD versus INR.",
+    "Japan core CPI remains modest, keeping BoJ on an easy‑policy stance and leaving the yen vulnerable, which can sustain USD/INR upside.",
+    "EU natural‑gas storage falls to its lowest level since 2012, pushing energy prices higher and adding to India’s import bill, pressuring the rupee and G‑sec yields.",
+    "RBI launches a swap facility for FCNR(B) deposits, giving Indian investors a new tool to hedge USD exposure and potentially stabilising INR amid a strong dollar."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "6a79377e088e",
+      "bucket": "global",
+      "headline": "Fed keeps additional capital requirement for large banks at 2026 level through 2027",
+      "what_happened": "The Federal Reserve announced that the heightened capital requirement for the largest banks will remain unchanged until the end of 2027.",
+      "why_it_matters": "Maintaining high capital buffers limits banks’ balance‑sheet expansion, dampening credit growth and risk‑on sentiment, which can curb USD demand and ease pressure on INR.",
+      "action": null,
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 2,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Federal Reserve · All",
+        "tier": "primary",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+        "published": "2026-12-21T21:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "581f8a5eca31",
+      "bucket": "global",
+      "headline": "ECB updates macroprudential strategy, emphasizing higher capital buffers for banks",
+      "what_happened": "The European Central Bank released an updated macroprudential policy focusing on building releasable capital buffers.",
+      "why_it_matters": "Higher buffers raise funding costs for euro‑zone banks, supporting higher euro yields and potentially driving capital towards USD, which can increase pressure on INR via the USD/INR carry trade.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 2,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "ECB",
+        "tier": "primary",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+        "published": "2026-12-21T11:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "48374a1f4f2f",
+      "bucket": "global",
+      "headline": "RBI’s Financial Stability Council reviews global macro risks, signalling vigilance on external shocks",
+      "what_happened": "The Financial Stability and Development Council sub‑committee met and reviewed major global and domestic macroeconomic trends.",
+      "why_it_matters": "RBI’s focus on global rate moves and commodity volatility suggests readiness to intervene in INR or adjust liquidity if external shocks intensify. This could affect FII flows and Indian bond yields.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 2,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
+        "published": "2026-12-22T10:01:25.173200+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "1dcb016c67bb",
+      "bucket": "global",
+      "headline": "ECB proposes reforms to EU prudential framework, aiming at stronger bank resilience",
+      "what_happened": "The ECB published a position paper outlining concrete proposals for reforming the EU prudential framework.",
+      "why_it_matters": "Stricter prudential rules could tighten credit conditions in Europe, lifting euro funding spreads and influencing global risk appetite, which feeds into USD strength and INR pressure.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 2,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "ECB",
+        "tier": "primary",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+        "published": "2026-12-21T11:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "3ef775ec92a3",
+      "bucket": "global",
+      "headline": "Japan core CPI shows modest rise, keeping BoJ on easy‑policy track",
+      "what_happened": "The Bank of Japan released core CPI data indicating a modest increase year‑on‑year.",
+      "why_it_matters": "Persistently low inflation reduces pressure on the BoJ to tighten, leaving the yen vulnerable and supporting a stronger USD, which influences USD/INR dynamics.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 2,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+        "published": "2026-12-22T05:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "0b39679ea02f",
+      "bucket": "global",
+      "headline": "BoJ holds steady on Japanese Government Bonds, signalling no immediate shift in yield curve",
+      "what_happened": "Data showed the Bank of Japan’s holdings of Japanese Government Bonds remained unchanged.",
+      "why_it_matters": "Stable JGB holdings keep yen funding costs flat, reinforcing current USD/JPY dynamics and affecting global FX carry that is relevant for INR positioning.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 2,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+        "published": "2026-12-22T08:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "08234e79c3b6",
+      "bucket": "india_economy",
+      "headline": "Money market rates stay near 6% as RBI liquidity operations show tight short‑term funding",
+      "what_happened": "RBI reported overnight money‑market volumes of ₹7.01 trn at a weighted average rate of 5.98% and a 28‑day repo cut‑off at 6.01%.",
+      "why_it_matters": "Elevated short‑term funding costs support 6% G‑sec yields and limit cheap financing for banks, affecting credit growth and bank‑heavy Nifty stocks. The data also signals limited excess liquidity that could otherwise flow into risk assets.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 4,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234",
+        "published": "2026-12-22T10:01:25.173052+00:00"
+      },
+      "also_reported_by": [
+        "Bank of England",
+        "RBI"
+      ]
+    },
+    {
+      "id": "8a3beddc3823",
+      "bucket": "india_economy",
+      "headline": "RBI introduces swap facility for FCNR(B) deposits, offering banks a new tool to manage USD liabilities",
+      "what_happened": "RBI issued a notification allowing authorised dealers to offer a swap facility for FCNR(B) deposits.",
+      "why_it_matters": "The facility enables Indian corporates and HNIs to hedge USD exposure, likely attracting more foreign‑currency deposits and supporting INR stability amid a strong dollar.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+        "published": "2026-12-22T10:01:24.695062+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "c338057d0308",
+      "bucket": "india_economy",
+      "headline": "RBI amends rural co‑operative bank branch authorisation rules, easing expansion",
+      "what_happened": "The RBI issued amendment directions simplifying branch authorisation for rural co‑operative banks.",
+      "why_it_matters": "Easier branch approvals can boost rural credit outreach, supporting agricultural loan growth and improving earnings of bank‑heavy portfolios, with downstream effects on NBFC exposure.",
+      "action": null,
+      "priority": 4,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+        "published": "2026-12-22T10:01:24.687909+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "3706080f12ea",
+      "bucket": "india_economy",
+      "headline": "RBI repeals concentration‑risk limits for rural co‑ops, potentially widening credit risk",
+      "what_happened": "The RBI announced the repeal of its concentration‑risk management directions for rural co‑operative banks.",
+      "why_it_matters": "Removal of caps may allow larger exposure concentrations in the rural banking sector, raising systemic risk and prompting closer monitoring of financial‑stability indicators.",
+      "action": null,
+      "priority": 4,
+      "scores": {
+        "ca": 0,
+        "business": 3,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+        "published": "2026-12-22T10:01:24.695199+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "9eeea3616712",
+      "bucket": "markets",
+      "headline": "EU natural gas inventories hit lowest level since 2012, raising energy price concerns",
+      "what_happened": "EU gas storage was reported at 75% of capacity, the lowest for this time of year since 2012.",
+      "why_it_matters": "Tight gas supplies can lift European crude demand and push oil prices higher, increasing India’s import bill and adding upward pressure on the rupee and G‑sec yields.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 2,
+        "market": 4,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "US EIA (energy)",
+        "tier": "data",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+        "published": "2026-12-21T14:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e96ee250cf3c",
+      "bucket": "ca_work",
+      "headline": "SEBI warns against unregulated fractional real‑estate platforms, flagging investor risk",
+      "what_happened": "SEBI issued a cautionary notice to the public about platforms offering fractional ownership in real estate without regulation.",
+      "why_it_matters": "The notice highlights regulatory scrutiny that may affect funds or clients holding exposures to such platforms, prompting compliance checks and risk‑assessment updates.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 1,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+        "published": "2026-12-22T10:01:25.073288+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
