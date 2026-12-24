@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:43:53.357785+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 10,
+    "actions": 4,
+    "candidates": 177,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "US Q3 GDP growth accelerated to 4.3% annualized, pushing back aggressive Fed rate cut expectations and keeping upward pressure on Treasury yields.",
+    "US and China extended their trade truce by six months, temporarily easing immediate tariff escalation risks.",
+    "US personal income rose 0.3% in November, pointing to ongoing resilience in US household consumption.",
+    "Indian money market rates held elevated at 6.03% weighted average as short-term banking system liquidity conditions remained tight.",
+    "RBI issued the ARC Second Amendment Directions 2026, advancing regulatory updates for bad debt resolution frameworks."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "challenges",
+      "note": "US Q3 GDP growth accelerated to 4.3% annualized, directly contradicting expectations of an imminent global recession."
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "challenges",
+      "note": "US Q3 GDP printed at 4.3% annualized growth alongside a 0.3% monthly gain in personal income, showing economic strength rather than contraction."
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "692632013b77",
+      "bucket": "global",
+      "headline": "US Q3 GDP acceleration to 4.3% tempers Fed rate cut timing and reinforces higher global yield floors",
+      "what_happened": "The US BEA released its third estimate for Q3 2026 real GDP, showing an annualized expansion of 4.3%, up sharply from 2.2% in Q2.",
+      "why_it_matters": "Stronger US growth reduces urgency for near-term Fed policy easing and supports US Treasury yields. The resulting rate differential keeps capital anchored in USD assets, maintaining subtle depreciation pressure on emerging market currencies including the INR.",
+      "action": "Revisit global duration positioning assumptions following the upward GDP revision.",
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 6,
+        "market": 9,
+        "global": 10
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "US BEA (GDP, PCE)",
+        "tier": "data",
+        "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+        "published": "2026-12-23T13:30:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "37bcd6f40187",
+      "bucket": "global",
+      "headline": "US-China six-month trade truce extension lowers immediate tariff risk premia across global supply chains",
+      "what_happened": "The US and China agreed to extend their bilateral trade truce by six months while the US evaluates tighter export restrictions on semiconductor technology.",
+      "why_it_matters": "A temporary trade freeze provides near-term clarity for global supply networks and export-reliant sectors. It averts an immediate spike in retaliatory tariffs, though impending US chip curbs maintain underlying tech trade friction.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 0,
+        "business": 7,
+        "market": 8,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T04:50:47+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times",
+        "Guardian Business",
+        "MarketWatch"
+      ]
+    },
+    {
+      "id": "a6da008cfb42",
+      "bucket": "global",
+      "headline": "US November personal income growth of 0.3% confirms steady consumer spending momentum",
+      "what_happened": "US personal income and disposable personal income both grew by 0.3% month-on-month in November 2026, according to the Bureau of Economic Analysis.",
+      "why_it_matters": "Stable disposable income expansion supports US consumer demand, underpinning broad macro resilience and giving the Fed scope to maintain a cautious approach toward rate cuts.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "US BEA (GDP, PCE)",
+        "tier": "data",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "published": "2026-12-23T13:30:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "327ba23b8e61",
+      "bucket": "global",
+      "headline": "ECB's Schnabel reiterates cautious stance on inflation risks, signaling sustained policy restraint",
+      "what_happened": "ECB Executive Board member Isabel Schnabel outlined monetary policy perspectives in an interview, highlighting persistent inflation risks in the euro area.",
+      "why_it_matters": "Hawkish signals from senior ECB officials limit room for aggressive rate cuts in Europe, supporting euro yields and influencing global fixed-income sentiment.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 4,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "ECB",
+        "tier": "primary",
+        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+        "published": "2026-12-24T07:00:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e1a639a3dffa",
+      "bucket": "global",
+      "headline": "BoJ Governor Ueda emphasizes AI productivity potential amid broader Japanese policy normalization context",
+      "what_happened": "Bank of Japan Governor Ueda delivered a speech at Keidanren focusing on AI adoption and macro economic structural shifts in Japan.",
+      "why_it_matters": "Structural productivity gains remain central to Japan's wage-growth dynamics and the BoJ's gradual shift away from ultra-accommodative monetary policy.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 5,
+        "market": 6,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+        "published": "2026-12-24T03:47:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "f481b6f93f5e",
+      "bucket": "india_economy",
+      "headline": "Short-term funding costs remained elevated for a second day as weighted average call money rates held at 6.03%",
+      "what_happened": "RBI money market data for December 23 showed overnight volume of ₹6.89 lakh crore with a weighted average call rate of 6.03% and triparty repo at 6.00%.",
+      "why_it_matters": "Tight banking system liquidity keeps short-end money market yields pegged near the upper boundary of the RBI corridor, raising short-term borrowing costs for NBFCs and corporate treasuries.",
+      "action": "Track system liquidity deficit and upcoming RBI liquidity operations this week.",
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 8,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+        "published": "2026-12-24T10:09:37.767087+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "945389a041ce",
+      "bucket": "india_economy",
+      "headline": "Primary dealer underwriting commission rates set as sovereign debt supply faces continued auction absorption pressures",
+      "what_happened": "RBI finalized cut-off commission rates for Primary Dealers in the Additional Competitive Underwriting auction for upcoming Government Stock.",
+      "why_it_matters": "Reflects dealer compensation required to absorb state debt supply, directly influencing primary auction clearing yields on India 10Y G-Secs.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 1,
+        "business": 4,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+        "published": "2026-12-24T10:09:37.766824+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "859b35cb5e54",
+      "bucket": "ca_work",
+      "headline": "RBI updated ARC regulatory guidelines for the second time, refining asset reconstruction compliance standards",
+      "what_happened": "RBI issued the Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026, amending the baseline 2025 framework.",
+      "why_it_matters": "Refines operational and governance compliance parameters for ARCs and financial institutions resolving stressed loans, impacting audit review procedures for bad debt provisioning.",
+      "action": "Review updated RBI ARC amendment clauses for client compliance compliance and bad-debt valuation disclosures.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 5,
+        "market": 6,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+        "published": "2026-12-24T10:09:37.075698+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "8763e5a7f7f4",
+      "bucket": "ca_work",
+      "headline": "SEBI Board decisions modify regulatory oversight across market intermediaries and governance structures",
+      "what_happened": "SEBI released key decisions taken during its December 22, 2026 Board meeting spanning capital market regulations and intermediary frameworks.",
+      "why_it_matters": "Changes capital market compliance obligations and governance standards, requiring updating of regulatory audit checklists for regulated entities.",
+      "action": "Examine SEBI board meeting outcomes for prospective regulatory compliance changes.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 7,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+        "published": "2026-12-24T10:09:24.511626+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "35023e515237",
+      "bucket": "ca_work",
+      "headline": "SEBI framework for Clearing Corporation fund deployment tightens risk and liquidity rules for market infrastructure",
+      "what_happened": "SEBI issued a formal framework governing how Clearing Corporations deploy their core funds and cash collateral.",
+      "why_it_matters": "Standardizes permissible deployment avenues and exposure limits for clearing entities, impacting liquidity management and risk auditing in exchange infrastructure.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 4,
+        "market": 7,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+        "published": "2026-12-24T10:09:24.511458+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
