@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:17:54.843804+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 10,
+    "actions": 3,
+    "candidates": 150,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "US chip legislation faces Chinese warnings of global economic disruption as Trump acknowledges elevated trade war risks.",
+    "India-US trade pact safeguards sensitive domestic policies while treating the $500 billion purchase target as non-binding.",
+    "Bank Nifty slips below its 20-day moving average after a 1,000-point drop, signalling near-term fatigue in domestic financial heavyweights.",
+    "SEBI issues a cautionary notice against unregulated fractional real estate platforms, nudging investor capital toward formal SM REITs.",
+    "RBI amends asset reconstruction directions and customer protection rules, tightening distressed debt and digital payment operations."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "supports",
+      "note": "Trump acknowledged that upcoming US chip legislation risks triggering a large-scale trade war and worse, supporting concerns over policy-induced economic damage."
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "1b91113e6aba",
+      "bucket": "global",
+      "headline": "Escalating US-China chip rhetoric heightens risks of broad-based trade war escalation",
+      "what_happened": "China warned of global economic chaos over proposed US chip legislation, while Trump publicly acknowledged the measures would likely trigger a large-scale trade war.",
+      "why_it_matters": "Renewed tech tariff friction threatens cross-border capital goods trade and complicates global supply chains, raising the risk premium on international growth assets.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 1,
+        "business": 8,
+        "market": 8,
+        "global": 9
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-25T14:01:20+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "378652c79d8d",
+      "bucket": "india_economy",
+      "headline": "Non-binding purchase pledges in interim US deal protect Indian fiscal and trade flexibility",
+      "what_happened": "Details on the interim India-US trade deal show India safeguarded agriculture, energy, and data localization, with the headline $500 billion purchase figure framed as intent rather than an enforceable commitment.",
+      "why_it_matters": "Firmed up details following yesterday's RBI export tariff analysis confirm India avoided rigid import quotas, shielding the current account and domestic food sectors from abrupt dollar outflows.",
+      "action": null,
+      "priority": 8,
+      "scores": {
+        "ca": 3,
+        "business": 7,
+        "market": 7,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
+        "published": "2026-12-26T05:03:13+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "5a569ecd999d",
+      "bucket": "india_economy",
+      "headline": "RBI fortnightly money supply release tracks domestic systemic liquidity expansion",
+      "what_happened": "The Reserve Bank of India released Reserve Money and Money Supply data for the fortnight ended December 15, 2026.",
+      "why_it_matters": "Broad money growth trends show how domestic credit deployment and RBI intervention in the FX market are interacting with headline liquidity.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 5,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+        "published": "2026-12-26T09:46:08.755534+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "e06c0a655ba4",
+      "bucket": "markets",
+      "headline": "Bank Nifty breach of 20-DMA signals near-term technical fatigue across financial heavyweights",
+      "what_happened": "The Bank Nifty dropped 1,000 points (1.5%) over the week, breaking below its 20-day moving average into the 61,800 to 62,500 support band.",
+      "why_it_matters": "Weakness in banking index constituents removes key support from the Nifty 50, limiting domestic equity upside despite stable macro readings.",
+      "action": "Review long banking beta exposures and observe whether 61,800 support holds on weekly closing.",
+      "priority": 6,
+      "scores": {
+        "ca": 1,
+        "business": 6,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/bank-nifty-prediction-index-crashes-1-000-points-this-week-falls-below-20-dma-check-support-resistance-levels-11798191506579.html",
+        "published": "2026-12-25T09:52:03+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Markets"
+      ]
+    },
+    {
+      "id": "9e7355497ba9",
+      "bucket": "markets",
+      "headline": "Scheduled ₹23,000 crore Treasury bill auction tests short-end money market liquidity",
+      "what_happened": "RBI announced the auction of ₹23,000 crore of Treasury bills on December 30 across 91-day, 182-day, and 364-day maturities.",
+      "why_it_matters": "Cut-off yields will indicate whether short-term institutional cash is tightening ahead of calendar year-end balance sheet closures.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 4,
+        "market": 6,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+        "published": "2026-12-26T09:46:08.755480+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "38a616b6eb12",
+      "bucket": "markets",
+      "headline": "Consortium victory in AMCA fighter bid underscores multi-year domestic defence order visibility",
+      "what_happened": "A Bharat Forge-led group secured the L1 bid for the Advanced Medium Combat Aircraft (AMCA) fighter jet project.",
+      "why_it_matters": "High-value indigenisation awards anchor multi-year capex cycles and revenue visibility for participating domestic industrial engineering firms.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 6,
+        "market": 6,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/defence/bharat-forge-led-consortium-selected-as-l1-bidder-for-indias-amca-fifth-generation-fighter-programme/articleshow/137039395.cms",
+        "published": "2026-12-25T11:28:51+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "859b35cb5e54",
+      "bucket": "ca_work",
+      "headline": "RBI ARC amendment directions tighten governance and asset transfer mechanics for bad-debt resolution",
+      "what_happened": "The Reserve Bank of India issued the Asset Reconstruction Companies Second Amendment Directions, 2026, updating regulatory norms from the 2025 framework.",
+      "why_it_matters": "The changes directly affect statutory audits and provisioning treatment for distressed loan sales from commercial banks to ARCs.",
+      "action": "Review updated RBI directions against client ARC acquisition agreements and balance-sheet asset derecognition checklists.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+        "published": "2026-12-26T09:46:07.031684+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "8763e5a7f7f4",
+      "bucket": "ca_work",
+      "headline": "SEBI board meeting outcomes foreshadow adjustments across market intermediary and listing frameworks",
+      "what_happened": "SEBI published key policy decisions taken in its board meeting held on December 22, 2026.",
+      "why_it_matters": "Board decisions set the directional framework for primary market issuances, intermediary compliance burdens, and corporate governance norms before circulars are drafted.",
+      "action": "Check detailed board memorandums for changes impacting client listing obligations or intermediary licensing.",
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 6,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+        "published": "2026-12-26T09:46:07.979068+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e96ee250cf3c",
+      "bucket": "ca_work",
+      "headline": "SEBI caution on unregulated fractional property schemes accelerates transition to registered SM REITs",
+      "what_happened": "SEBI issued a cautionary notice alerting investors against unregulated online platforms offering fractional ownership in real estate.",
+      "why_it_matters": "Enforcement scrutiny cuts off grey-market fractional syndications, forcing promoters to comply with Small and Medium REIT guidelines or exit the segment.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+        "published": "2026-12-26T09:46:07.979366+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "92200779c8c2",
+      "bucket": "ca_work",
+      "headline": "RBI digital payment customer protection norms codify operational liabilities for payment operators",
+      "what_happened": "RBI issued the Digital Payments Customer Protection Directions, 2026, alongside general payment system directives covering dispute resolution and customer liability.",
+      "why_it_matters": "The directions mandate defined turnaround times and liability ceilings on banks and fintech payment aggregators, requiring tighter operational and audit controls.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 3,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+        "published": "2026-12-26T09:46:07.028693+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
