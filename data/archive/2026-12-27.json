@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T15:38:30.762955+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 10,
+    "actions": 2,
+    "candidates": 152,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "RBI's December Bulletin highlights domestic growth resilience while closely evaluating monetary transmission dynamics under inflation targeting.",
+    "Abundant short-term banking liquidity pushed overnight money market rates down to 6.03%, well below the repo rate.",
+    "State governments announced ₹24,800 crore in fresh bond sales, threatening to widen SDL yield spreads over benchmark G-secs.",
+    "SEBI issued strict collateral deployment rules for clearing corporations and cautioned against unregulated real estate fractional ownership schemes.",
+    "RBI notified comprehensive customer protection and operational directions across digital payment operators, creating new compliance obligations for banks."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "e79e8ca409bd",
+      "bucket": "global",
+      "headline": "India-EU FTA digital and service provisions point to structural trade tailwinds",
+      "what_happened": "Policy evaluation of the ongoing India-EU FTA negotiations indicates substantial economic scope in digital trade, cross-border services, intellectual property, and customs harmonization beyond tariff lines.",
+      "why_it_matters": "Services and digital market integration with the EU would structurally support Indian IT services exporters and bolster India's invisibles surplus over the medium term.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 3,
+        "business": 6,
+        "market": 5,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
+        "published": "2026-12-26T10:35:15+00:00"
+      },
+      "also_reported_by": [
+        "Mint · Economy"
+      ]
+    },
+    {
+      "id": "5ca64a534a4f",
+      "bucket": "global",
+      "headline": "UK Boxing Day retail footfall drops 11%, signaling persistent European consumer fatigue",
+      "what_happened": "Data from MRI Software showed that footfall across all UK retail destinations contracted by 11% year-on-year on Boxing Day.",
+      "why_it_matters": "Underlines ongoing discretionary consumer retrenchment in the UK under elevated real rates, corroborating a subdued growth profile across major European economies.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 4,
+        "market": 4,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-26T18:08:04+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "280e979da5d6",
+      "bucket": "india_economy",
+      "headline": "RBI Bulletin flags domestic macro resilience and monetary transmission efficacy",
+      "what_happened": "The Reserve Bank of India released its December 2026 Bulletin, featuring articles on the State of the Economy and monetary indicators under the flexible inflation-targeting regime.",
+      "why_it_matters": "Provides you with the central bank's internal assessment of growth-inflation trade-offs, shaping expectations around the timing of domestic rate cuts and 10Y G-sec yield trajectory.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 2,
+        "business": 6,
+        "market": 7,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+        "published": "2026-12-27T10:05:52.980719+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "f481b6f93f5e",
+      "bucket": "markets",
+      "headline": "Overnight money market rates ease to 6.03% on comfortable systemic liquidity",
+      "what_happened": "RBI reported overnight money market volume of ₹6,88,862.41 crore on December 23 with a weighted average rate of 6.03%, triparty repo trading at 6.00%, and call money at 6.15%.",
+      "why_it_matters": "Subdued interbank and repo borrowing rates indicate ample banking liquidity, anchoring bank short-term funding costs and easing pressure on near-term corporate paper yields.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 7,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+        "published": "2026-12-27T10:05:52.981619+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "930f92ab8146",
+      "bucket": "markets",
+      "headline": "Upcoming ₹24,800 crore state debt supply risks widening SDL yield spreads over G-secs",
+      "what_happened": "State governments announced an aggregate auction of State Development Loans for ₹24,800 crore face value, including a ₹500 crore re-issue of 7.95% Delhi SGS.",
+      "why_it_matters": "Lumpy year-end state borrowing tests institutional absorption capacity, which can drain liquidity from primary markets and widen the spread between SDLs and central G-secs.",
+      "action": "Track cutoff cut-off yields at the auction to reassess relative value in short-to-medium dated SDLs versus 10Y G-secs.",
+      "priority": 6,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+        "published": "2026-12-27T10:05:52.980485+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "35023e515237",
+      "bucket": "markets",
+      "headline": "SEBI restricts clearing corporation fund deployment to mitigate systemic collateral risk",
+      "what_happened": "SEBI established a comprehensive regulatory framework governing how clearing corporations deploy and invest funds held in their custody.",
+      "why_it_matters": "Tighter investment mandates on market infrastructure institutions reduce reinvestment yield risk on client margins, prioritizing liquidity preservation over returns in domestic clearing ecosystems.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 4,
+        "business": 5,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+        "published": "2026-12-27T10:05:52.327336+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "92200779c8c2",
+      "bucket": "ca_work",
+      "headline": "RBI tightens digital payments liability framework and customer protection mandates",
+      "what_happened": "The Reserve Bank of India issued the Digital Payments – Customer Protection Directions, 2026, establishing binding norms on customer liability, dispute resolution, and grievance redressal.",
+      "why_it_matters": "Demands internal audit reviews of partner banks, payment aggregators, and NBFC clients to update liability provisions, dispute settlement turnaround times, and statutory reporting.",
+      "action": "Review payment aggregator and retail bank client compliance with dispute resolution workflows before statutory audit sign-offs.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 4,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+        "published": "2026-12-27T10:05:52.223634+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e96ee250cf3c",
+      "bucket": "ca_work",
+      "headline": "SEBI warning on fractional real estate curbs grey-market property syndication",
+      "what_happened": "SEBI issued a cautionary notice alerting investors against transacting on unregulated web platforms offering fractional ownership in real estate outside the registered SM REIT regime.",
+      "why_it_matters": "Enforces regulatory compliance by driving real estate syndicators into regulated Small and Medium REIT structures, affecting private real estate deal structures and client advisory.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+        "published": "2026-12-27T10:05:52.327874+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "859b35cb5e54",
+      "bucket": "ca_work",
+      "headline": "RBI ARC directions firmed further after second amendment clarifies implementation mechanics",
+      "what_happened": "The Reserve Bank of India notified the Asset Reconstruction Companies Second Amendment Directions, 2026, modifying the core ARC Directions previously issued.",
+      "why_it_matters": "Clarifies governance and asset acquisition rules for bad-debt resolution vehicles, directly impacting provisioning assessments and asset transfer mechanics for banking sector exposures.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+        "published": "2026-12-27T10:05:52.226625+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "956c51a63ac2",
+      "bucket": "ca_work",
+      "headline": "RBI consolidates payment system operational standards under omnibus directions",
+      "what_happened": "The RBI issued the Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026, formalizing general administrative and operational rules for authorized payment system operators.",
+      "why_it_matters": "Affects regulatory governance and annual compliance filings for fintech entities, payment system operators, and banking clearing interfaces.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 4,
+        "market": 3,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+        "published": "2026-12-27T10:05:52.222974+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    }
+  ]
+}
