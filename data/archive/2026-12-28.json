@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T16:46:36.319821+05:30",
+  "scoring": "groq",
+  "stats": {
+    "items": 12,
+    "actions": 0,
+    "candidates": 184,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "BOJ minutes signal continued ultra‑easy stance, keeping yen weak and supporting risk‑off assets, which can pressure INR via carry‑trade dynamics.",
+    "RBI will auction ₹23,000 cr of Treasury Bills and ₹24,800 cr of state bonds, likely absorbing liquidity and nudging short‑term rates and SDL spreads higher.",
+    "FICCI forecasts FY27 GDP at 7.5% with 5.3% inflation, suggesting RBI may keep rates higher longer, sustaining G‑sec yields.",
+    "Government expects export growth to stay robust through FY27, bolstering the rupee and earnings of export‑oriented sectors.",
+    "SEBI's new clearing‑corp fund deployment framework and tighter adviser rules aim to improve market liquidity but add compliance layers for brokers."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "a575587a07e1",
+      "bucket": "global",
+      "headline": "BOJ minutes signal continued ultra‑easy stance, keeping yen weak and supporting risk‑off assets",
+      "what_happened": "The Bank of Japan released the summary of opinions from its Dec 17‑18 monetary policy meeting.",
+      "why_it_matters": "The guidance shapes expectations for yen movements and influences carry‑trade flows that affect USD/INR and global risk appetite.",
+      "action": null,
+      "priority": 9,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 0,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Bank of Japan",
+        "tier": "primary",
+        "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+        "published": "2026-12-27T23:50:00+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "6fa016ec8772",
+      "bucket": "india_economy",
+      "headline": "Export outlook brightens, underpinning INR and export‑linked equities",
+      "what_happened": "The government said wider market access via trade pacts will sustain export growth through FY27.",
+      "why_it_matters": "Stronger exports improve the trade balance and support the rupee, while boosting earnings for IT services and commodity exporters.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms",
+        "published": "2026-12-27T10:50:21+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "0d3ec679332d",
+      "bucket": "india_economy",
+      "headline": "FICCI forecasts 7.5% FY27 growth, implying RBI may keep rates higher longer",
+      "what_happened": "A survey of economists projects 7.5% GDP growth and 5.3% inflation for FY27.",
+      "why_it_matters": "Robust growth expectations could delay monetary easing, keeping G‑sec yields elevated and influencing FII inflows.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms",
+        "published": "2026-12-28T09:48:45+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "3d9d16227bb0",
+      "bucket": "india_economy",
+      "headline": "Nov overseas direct investment data released, informing capital‑flow outlook",
+      "what_happened": "RBI published ODI figures for November 2026.",
+      "why_it_matters": "ODI trends signal foreign investor sentiment, affecting rupee pressure and equity/ debt market inflows.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+        "published": "2026-12-28T11:13:09.476525+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "280e979da5d6",
+      "bucket": "india_economy",
+      "headline": "RBI Bulletin underscores resilient economy, hinting at steady policy stance",
+      "what_happened": "The RBI’s December 2026 bulletin was issued, containing macro commentary and policy analysis.",
+      "why_it_matters": "RBI’s view on monetary transmission and inflation informs expectations for rate moves and G‑sec yield trajectory.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+        "published": "2026-12-28T11:13:09.477323+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "2224ff15280b",
+      "bucket": "india_economy",
+      "headline": "Weekly RBI stats show loan growth slowdown, hinting at credit tightening",
+      "what_happened": "The RBI’s weekly statistical supplement reported a decline in loan disbursements.",
+      "why_it_matters": "Weaker loan growth may signal tightening credit conditions, impacting bank earnings and NBFC funding outlook.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 1,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+        "published": "2026-12-28T11:13:09.477045+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "9e7355497ba9",
+      "bucket": "markets",
+      "headline": "RBI to auction ₹23,000 cr of Treasury Bills, likely tightening money‑market rates",
+      "what_happened": "The RBI announced auctions of 91‑day, 182‑day and 364‑day T‑bills totaling ₹23,000 cr.",
+      "why_it_matters": "Absorbing this liquidity can lift overnight repo rates, raising funding costs for banks and pushing short‑term yields higher.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+        "published": "2026-12-28T11:13:09.477393+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "930f92ab8146",
+      "bucket": "markets",
+      "headline": "₹24,800 cr state‑bond auction adds supply, may widen SDL‑G‑sec spread",
+      "what_happened": "State governments will auction securities worth ₹24,800 cr, including a 7.95% Delhi SDL.",
+      "why_it_matters": "Increased SDL supply can pressure SDL yields relative to central‑government bonds, affecting credit spreads and FII appetite.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+        "published": "2026-12-28T11:13:09.477196+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "35023e515237",
+      "bucket": "markets",
+      "headline": "SEBI introduces new fund‑deployment rules for clearing corporations",
+      "what_happened": "SEBI issued a framework governing how clearing corporations may deploy funds.",
+      "why_it_matters": "Enhanced collateral efficiency can improve market liquidity and reduce funding strain for brokers, supporting smoother equity trading.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+        "published": "2026-12-28T11:13:08.950889+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "debe83556e2a",
+      "bucket": "markets",
+      "headline": "SEBI tightens rules for investment advisers and research analysts",
+      "what_happened": "SEBI issued an order tightening the regulatory framework for advisers and analysts.",
+      "why_it_matters": "Stricter oversight may curb biased research, influencing equity price discovery and broker compliance costs.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 0,
+        "business": 0,
+        "market": 1,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
+        "published": "2026-12-28T11:13:08.950904+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "8763e5a7f7f4",
+      "bucket": "ca_work",
+      "headline": "SEBI board adopts new market‑regulation measures, adding compliance tasks",
+      "what_happened": "Key decisions were taken at the SEBI Board meeting on 22 Dec 2026.",
+      "why_it_matters": "New regulations will affect brokerage operations and reporting, relevant for audit and compliance checks.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 0,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+        "published": "2026-12-28T11:13:08.951034+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "92200779c8c2",
+      "bucket": "ca_work",
+      "headline": "RBI issues digital‑payments consumer‑protection directives",
+      "what_happened": "The RBI released directions on customer protection for digital payment systems.",
+      "why_it_matters": "Payment firms will need to enhance dispute‑resolution and data‑security processes, raising compliance costs.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 1,
+        "business": 0,
+        "market": 0,
+        "global": 0
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+        "published": "2026-12-28T11:13:08.397527+00:00"
+      },
+      "also_reported_by": []
+    }
+  ]
+}
