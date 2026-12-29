@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:18:03.759049+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 10,
+    "actions": 5,
+    "candidates": 189,
+    "sources_ok": 24,
+    "sources_failed": 5,
+    "sources_blocked": 10
+  },
+  "five_minutes": [
+    "India's November IIP growth plunged to 2.8% from 14.2%, cooling momentum in industrial activity and testing growth resilience assumptions.",
+    "State development bond yields cleared near 8.08% for long tenors, confirming elevated borrowing spreads following heavy state supply.",
+    "SEBI issued a comprehensive framework governing fund deployment by clearing corporations, tightening liquidity and credit risk controls on clearing house floats.",
+    "RBI updated prudential directions for commercial banks undertaking financial services and asset reconstruction companies, refining structural capital requirements.",
+    "RBI cautioned authorised dealers on cross-border service delivery under FEMA, raising transaction scrutiny for corporate import-export remittances."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "2c99f9802436",
+      "bucket": "india_economy",
+      "headline": "November industrial output growth collapses to 2.8%, challenging resilient GDP projections",
+      "what_happened": "India's industrial production growth dropped sharply to 2.8% in November from a revised 14.2% in October, as core sector growth decelerated to 4.5% on contractions in energy, cement, and fertilizers.",
+      "why_it_matters": "A sharp deceleration in manufacturing and core infrastructure challenges the MPC's thesis of unyielding domestic momentum. If sustained into Q4, weakening factory volumes will erode corporate top-line assumptions and build pressure on the RBI to soften its policy stance.",
+      "action": "Review industrial and core sector exposure in your domestic equity book, particularly cement and capital goods names.",
+      "priority": 8,
+      "scores": {
+        "ca": 2,
+        "business": 7,
+        "market": 8,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Economy",
+        "tier": "paper",
+        "url": "https://www.livemint.com/economy/indias-industrial-output-growth-slows-to-2-8-in-november-11798438781181.html",
+        "published": "2026-12-28T11:07:35+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "02e8f114b30c",
+      "bucket": "markets",
+      "headline": "State bond cut-offs clear up to 8.08%, keeping SDL-G-sec spreads wide following heavy supply",
+      "what_happened": "State government bond auction results showed cut-off yields between 7.98% for Delhi 10-year and 8.08% for the 2041 paper, absorbing scheduled state borrowing.",
+      "why_it_matters": "Following yesterday's heavy auction slate, long-end state papers pricing around 8% highlight the absorption concession states must pay. This keeps SDL spreads elevated over benchmark 10Y G-secs, limiting downward momentum in sovereign yields.",
+      "action": "Check institutional debt mandates for relative-value opportunities in high-rated SDLs offering an attractive spread over G-sec paper.",
+      "priority": 7,
+      "scores": {
+        "ca": 3,
+        "business": 6,
+        "market": 8,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273",
+        "published": "2026-12-29T10:46:27.859067+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "35023e515237",
+      "bucket": "markets",
+      "headline": "SEBI tightens liquidity norms for clearing corporation floats, constraining settlement risk",
+      "what_happened": "SEBI issued an updated regulatory framework governing how clearing corporations can park and deploy member funds and collateral.",
+      "why_it_matters": "Clearing corporations hold substantial systemic margin floats; restricting their eligible treasury investments curtails credit exposure to commercial paper and non-sovereign instruments while potentially trimming CC investment yields.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 5,
+        "business": 6,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+        "published": "2026-12-29T10:46:26.339503+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "c1f84834dd0f",
+      "bucket": "markets",
+      "headline": "Overnight money market rates anchor at 6.01%, maintaining stable banking liquidity conditions",
+      "what_happened": "RBI reported overnight money market turnover of ₹6,98,925 crore on December 28 with a weighted average call rate of 6.01% and triparty repo averaging 5.99%.",
+      "why_it_matters": "Interbank liquidity remains balanced within the policy corridor, keeping short-end corporate borrowing costs and commercial paper yields aligned with the repo rate without signs of quarter-end systemic strain.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 4,
+        "market": 6,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+        "published": "2026-12-29T10:46:27.859476+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "8763e5a7f7f4",
+      "bucket": "ca_work",
+      "headline": "SEBI Board approves regulatory amendments across market infrastructure and intermediary disclosures",
+      "what_happened": "The SEBI Board concluded its policy meeting, approving revisions across market participant governance, intermediary compliance frameworks, and primary market disclosure standards.",
+      "why_it_matters": "Board decisions set the regulatory trajectory for securities issuance, intermediary compliance, and sponsor obligations over the coming quarter. For your CA practice, corporate clients planning capital market transactions must account for these amended norms.",
+      "action": "Review the detailed SEBI Board press release annexures to identify client compliance updates for Q4 FY27.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 6,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Carried over from yesterday with new reporting.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+        "published": "2026-12-29T10:46:26.339767+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "2d08936a466b",
+      "bucket": "ca_work",
+      "headline": "RBI tightens framework for commercial bank subsidiaries and financial services undertakings",
+      "what_happened": "The RBI issued the Commercial Banks – Undertaking of Financial Services Fourth Amendment Directions, 2026, updating governance and scope rules for bank-sponsored financial entities.",
+      "why_it_matters": "Banks face stricter boundary conditions between core lending and affiliate activities such as broking, wealth management, and distribution. This impacts capital allocation and consolidation accounting for banking conglomerates.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+        "published": "2026-12-29T10:46:27.559206+00:00"
+      },
+      "also_reported_by": [
+        "RBI"
+      ]
+    },
+    {
+      "id": "859b35cb5e54",
+      "bucket": "ca_work",
+      "headline": "RBI updates ARC Directions, stiffening resolution and governance standards for distressed debt vehicles",
+      "what_happened": "The Reserve Bank notified the Asset Reconstruction Companies Second Amendment Directions, 2026, modifying operating rules under the master regulatory framework.",
+      "why_it_matters": "ARCs face refined capital and asset acquisition standards, directly altering resolution accounting, valuation of security receipts, and bad-debt disposition pipelines for private and public sector lenders.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+        "published": "2026-12-29T10:46:27.563312+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    },
+    {
+      "id": "a11595f121d8",
+      "bucket": "ca_work",
+      "headline": "RBI demands stricter FEMA compliance from Authorised Persons on cross-border trade transactions",
+      "what_happened": "The RBI issued an AP (DIR Series) circular under Regulation 19 of Foreign Exchange Management (Export and Import of Goods and Services) Regulations, reinforcing customer service and transaction processing standards for cross-border operations.",
+      "why_it_matters": "Authorised dealers will step up due diligence and documentary verification on corporate outward and inward remittances. This raises audit and documentation requirements for export/import clients managing foreign currency payables and receivables.",
+      "action": "Alert corporate clients involved in heavy cross-border goods and services remittances to ensure their FEMA transaction documentation matches AD bank compliance checklists.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 5,
+        "market": 4,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+        "published": "2026-12-29T10:46:27.559355+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "e96ee250cf3c",
+      "bucket": "ca_work",
+      "headline": "SEBI warns investors off unregulated fractional real estate platforms, signalling imminent enforcement",
+      "what_happened": "SEBI issued a formal cautionary notice advising the public against investing through unregulated fractional ownership real estate platforms outside the registered Small and Medium REIT (SM REIT) framework.",
+      "why_it_matters": "Unregistered fractional platforms face enforcement or regulatory shut-down. Wealth advisory clients with property syndication or SPV structures must transition into registered SM REIT models or face structural invalidation.",
+      "action": "Audit HNI and corporate client balance sheets for exposure to unlisted fractional property SPVs and recommend migration to compliant SM REIT vehicles.",
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 5,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+        "published": "2026-12-29T10:46:26.340061+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "956c51a63ac2",
+      "bucket": "ca_work",
+      "headline": "RBI consolidates Payment Systems directions, overhauling non-bank payment operator compliance",
+      "what_happened": "The Department of Payment and Settlement Systems issued the Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026, codifying baseline operational and governance rules.",
+      "why_it_matters": "Payment aggregators and system operators face consolidated regulatory mandates covering capital adequacy, reporting, and operational resilience, impacting statutory audit workflows for fintech clients.",
+      "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 3,
+        "global": 1
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+        "published": "2026-12-29T10:46:27.560317+00:00"
+      },
+      "also_reported_by": [
+        "RBI Notifications"
+      ]
+    }
+  ]
+}
