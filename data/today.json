@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T16:11:40.086071+05:30",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:27:08.225363+05:30",
   "scoring": "gemini",
   "stats": {
-    "items": 13,
-    "actions": 4,
-    "candidates": 182,
-    "sources_ok": 24,
+    "items": 11,
+    "actions": 6,
+    "candidates": 174,
+    "sources_ok": 23,
     "sources_failed": 5,
-    "sources_blocked": 10
+    "sources_blocked": 11
   },
   "five_minutes": [
-    "Federal Reserve minutes anchor the policy baseline for rate cut timing and dollar trajectory, governing global liquidity and FPI appetite for Indian assets.",
-    "President Trump's 15% tariff on refined copper imports from January 1 escalates industrial protectionism, triggering sharp gains across Indian wire and metal producers.",
-    "The Ministry of Corporate Affairs extended the annual financial statement filing deadline under the Companies Act to January 31, providing immediate breathing room for statutory audit closures.",
-    "Second straight day of undersubscribed VRR auctions and 6.7% one-year T-bill yields show Indian lenders and sovereign paper navigating tight year-end funding conditions.",
-    "EIA assessment confirms Persian Gulf bypass pipelines through Yanbu and Fujairah are insulating crude transit from Strait of Hormuz disruption risks, capping supply premia for India."
+    "India's fiscal deficit hit 63.2% of the full-year target through November, signaling potential borrowing pressures on G-sec yields as subsidy spending outpaces revenue collection.",
+    "US auto tariff increases against Canada escalate North American trade friction, reinforcing stagflationary supply chain risks under Trump's trade agenda.",
+    "Renewed maritime attacks in the Strait of Hormuz inject a fresh risk premium into Brent crude, posing direct import-cost risks for India.",
+    "SEBI's amended Foreign Portfolio Investor regulations and revised ICDR guidelines update compliance baselines for foreign capital flows and domestic primary issuances.",
+    "RBI's updated export-import FEMA regulations and AIFI securitisation rules adjust trade settlement operational parameters and wholesale liquidity management."
   ],
   "theses": [
     {
@@ -25,8 +25,8 @@
     },
     {
       "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
-      "verdict": "no_signal",
-      "note": ""
+      "verdict": "supports",
+      "note": "Tariff escalation on Canadian auto imports threatens North American automotive supply chain integration, adding cost pressures and trade friction."
     },
     {
       "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
@@ -68,45 +68,18 @@
   ],
   "items": [
     {
-      "id": "52425f7e7b29",
+      "id": "fb2bec4cd797",
       "bucket": "global",
-      "headline": "FOMC minutes will anchor terminal rate expectations and set the baseline for dollar liquidity",
-      "what_happened": "The Federal Reserve released the minutes of its December 8-9, 2026 FOMC meeting, detailing committee discussions on policy trajectory and balance sheet runoff.",
-      "why_it_matters": "Fed policy calibration governs the US-India rate differential and sets the baseline for FPI debt and equity flows. Any hawkish signals will firm the dollar index and restrict RBI's domestic monetary maneuvering space.",
-      "action": "Review FOMC minute details for consensus on rate cut timing and quantitative tightening adjustments.",
+      "headline": "Tariff expansion to Canadian auto supply chains risks North American cost-push inflation and retaliatory friction",
+      "what_happened": "The US raised auto tariffs on Canada, escalating regional trade tensions across the world's second-largest automotive manufacturing hub.",
+      "why_it_matters": "Disrupting integrated North American auto parts supply chains adds stagflationary cost pressures to US manufacturing, complicating terminal policy rate paths for the Fed.",
+      "action": null,
       "priority": 8,
       "scores": {
-        "ca": 3,
+        "ca": 2,
         "business": 8,
-        "market": 9,
-        "global": 10
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Federal Reserve",
-        "tier": "primary",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-        "published": "2026-12-30T19:00:00+00:00"
-      },
-      "also_reported_by": [
-        "Federal Reserve · All"
-      ]
-    },
-    {
-      "id": "bbc84eea3669",
-      "bucket": "global",
-      "headline": "US ban on Chinese cars escalates bilateral trade barriers and deepens automotive supply chain fragmentation",
-      "what_happened": "President Trump signed legislation prohibiting Chinese automobiles from entering the US market, citing national security threats and domestic manufacturing protection.",
-      "why_it_matters": "Aggressive auto trade restrictions hasten the bifurcation of global supply chains and invite retaliatory trade barriers, elevating macro policy uncertainty for multinational industrial supply networks.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 1,
-        "business": 6,
-        "market": 6,
-        "global": 8
+        "market": 7,
+        "global": 9
       },
       "confidence": "high",
       "is_update": false,
@@ -114,135 +87,25 @@
       "source": {
         "name": "BBC Business",
         "tier": "wire",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T07:20:23+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T04:10:27+00:00"
       },
       "also_reported_by": [
-        "Guardian Business"
+        "Guardian Business",
+        "Mint · Economy"
       ]
     },
     {
-      "id": "c6ff19f309eb",
+      "id": "91a02d8dff92",
       "bucket": "india_economy",
-      "headline": "Second straight day of undersubscribed VRR auctions confirms banks' cautious short-term liquidity posture",
-      "what_happened": "RBI's 1-day Overnight Variable Rate Repo auction saw bids of ₹42,060 crore against a notified ₹50,000 crore, allotted at a cut-off rate of 6.02% and a weighted average rate of 6.11%.",
-      "why_it_matters": "Domestic lenders continue to underutilize the RBI repo window despite overnight money market rates averaging 6.07%, reflecting conservative liquidity management and muted appetite to lock in central bank funds over calendar year-end.",
-      "action": null,
-      "priority": 7,
-      "scores": {
-        "ca": 3,
-        "business": 6,
-        "market": 8,
-        "global": 4
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
-        "published": "2026-12-31T10:38:43.921255+00:00"
-      },
-      "also_reported_by": [
-        "RBI"
-      ]
-    },
-    {
-      "id": "b245503d7926",
-      "bucket": "india_economy",
-      "headline": "One-year T-bill yields anchor near 6.7% as full auction allotment keeps short-end borrowing elevated",
-      "what_happened": "RBI completed its T-bill auction with cut-off yields at 6.0870% for 91-day, 6.6192% for 182-day, and 6.7% for 364-day paper, seeing healthy bid-to-cover across all maturities.",
-      "why_it_matters": "Persistently sticky short-term sovereign paper keeps CP and CD benchmark rates high, sustaining funding costs for domestic NBFCs and banks despite adequate systemic balance sheet liquidity.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 2,
-        "business": 5,
-        "market": 7,
-        "global": 3
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
-      "source": {
-        "name": "RBI",
-        "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
-        "published": "2026-12-31T10:38:43.922059+00:00"
-      },
-      "also_reported_by": [
-        "RBI"
-      ]
-    },
-    {
-      "id": "a87f2199301d",
-      "bucket": "india_economy",
-      "headline": "Centre pushes back on El Niño crop shortage fears, easing headline food inflation overhang",
-      "what_happened": "Agriculture Minister Shivraj Singh Chouhan affirmed that official data shows no looming foodgrain deficit despite El Niño conditions, citing state-specific drought mitigation plans and export-aligned strategies.",
-      "why_it_matters": "Food supply stability directly influences headline CPI prints; by damping panic over agricultural deficits, the government reduces the probability of inflation spikes that would prevent RBI rate easing.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 2,
-        "business": 5,
-        "market": 6,
-        "global": 3
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
-      "source": {
-        "name": "BusinessLine",
-        "tier": "paper",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/despite-el-nino-impacting-crops-no-shortage-of-foodgrains-shivraj-singh-chouhan/article71872618.ece",
-        "published": "2026-12-30T11:55:36+00:00"
-      },
-      "also_reported_by": [
-        "BusinessLine"
-      ]
-    },
-    {
-      "id": "03bb3c48c149",
-      "bucket": "markets",
-      "headline": "US 15% copper tariff from January 1 triggers rally across Indian metal and cable manufacturers",
-      "what_happened": "President Trump announced a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% a year later, driving sharp intraday gains in Hindustan Copper (up 8.5%), Polycab (up 8.0%), and KEI Industries (up 6.5%).",
-      "why_it_matters": "US import tariffs distort global refined metal flows and lift domestic producer realizations. However, higher input costs will pressure margins for Indian electrical and infrastructure equipment fabricators reliant on imported cathodes.",
-      "action": "Review portfolio exposure to cable and wire manufacturers to gauge pass-through capacity against volatile copper input costs.",
+      "headline": "Faster deficit exhaustion raises supply pressure on G-sec curve into Q4 borrowing",
+      "what_happened": "India's fiscal deficit reached 63.2% of the full-year target during April-November on the back of rising subsidy expenditure outstripping revenue growth.",
+      "why_it_matters": "Higher spending run-rates reduce the government's fiscal headroom, elevating the risk of additional market borrowing or cutbacks in capex, which will keep 10-year G-sec yields sticky.",
+      "action": "Track upcoming central government borrowing calendar adjustments and Q4 advance tax collections to evaluate fiscal slippage risk.",
       "priority": 8,
       "scores": {
-        "ca": 2,
-        "business": 8,
-        "market": 9,
-        "global": 8
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "Economic Times · Economy",
-        "tier": "paper",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
-        "published": "2026-12-31T02:57:52+00:00"
-      },
-      "also_reported_by": [
-        "Economic Times",
-        "Guardian Business",
-        "MarketWatch",
-        "Mint · Markets"
-      ]
-    },
-    {
-      "id": "25b1c6803ce4",
-      "bucket": "markets",
-      "headline": "Yes Bank falls 6% post-board approval of SMBC's ₹53,180 crore buyout on dilution realities",
-      "what_happened": "Yes Bank shares dropped 6% after its board approved a deal allowing Japan's Sumitomo Mitsui Banking Corporation (SMBC) to invest up to ₹53,180 crore and acquire a controlling 62% stake.",
-      "why_it_matters": "While an influx of foreign institutional capital resolves long-term balance sheet durability, the market is discounting substantial equity dilution and prolonged regulatory scrutiny before turnaround benefits materialize.",
-      "action": null,
-      "priority": 7,
-      "scores": {
-        "ca": 4,
-        "business": 8,
+        "ca": 6,
+        "business": 7,
         "market": 8,
         "global": 5
       },
@@ -250,80 +113,28 @@
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "Mint · Markets",
+        "name": "Mint · Economy",
         "tier": "paper",
-        "url": "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html",
-        "published": "2026-12-31T04:40:55+00:00"
-      },
-      "also_reported_by": [
-        "Mint · Markets"
-      ]
-    },
-    {
-      "id": "75324d208b01",
-      "bucket": "markets",
-      "headline": "SEBI issues advertisement code for Online Bond Platform Providers to curb retail mis-selling",
-      "what_happened": "SEBI issued a dedicated Advertisement Code for Online Bond Platform Providers (OBPPs) establishing stringent standards on debt yield representations and risk disclosures.",
-      "why_it_matters": "Stricter promotional standards will slow aggressive retail customer acquisition by unlisted debt platforms, tightening compliance oversight on high-yield and structured retail bond distribution.",
-      "action": null,
-      "priority": 6,
-      "scores": {
-        "ca": 6,
-        "business": 5,
-        "market": 6,
-        "global": 1
-      },
-      "confidence": "high",
-      "is_update": true,
-      "update_note": "Carried over from yesterday with new reporting.",
-      "source": {
-        "name": "SEBI",
-        "tier": "primary",
-        "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
-        "published": "2026-12-31T10:38:39.830510+00:00"
-      },
-      "also_reported_by": []
-    },
-    {
-      "id": "6f91af5c6767",
-      "bucket": "ca_work",
-      "headline": "Corporate affairs ministry extends financial statement filing deadline to January 31",
-      "what_happened": "The Ministry of Corporate Affairs extended the deadline for companies to submit their annual financial statements under the Companies Act, 2013, until January 31, 2027, following stakeholder representations.",
-      "why_it_matters": "This relieves immediate filing bottlenecks and late-fee liabilities for unlisted and corporate clients. You gain an additional month to finalize pending statutory audit disclosures, board reports, and filing approvals.",
-      "action": "Reschedule client statutory filing deadlines and update corporate compliance calendars to January 31.",
-      "priority": 8,
-      "scores": {
-        "ca": 10,
-        "business": 7,
-        "market": 4,
-        "global": 1
-      },
-      "confidence": "high",
-      "is_update": false,
-      "update_note": null,
-      "source": {
-        "name": "BusinessLine",
-        "tier": "paper",
-        "url": "https://www.thehindubusinessline.com/economy/corp-affairs-ministry-extends-deadline-for-cos-to-submit-annual-financial-statements-till-jan-31/article71872244.ece",
-        "published": "2026-12-30T09:57:26+00:00"
+        "url": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html",
+        "published": "2026-12-31T11:28:43+00:00"
       },
       "also_reported_by": [
         "BusinessLine"
       ]
     },
     {
-      "id": "f66d5bc46fa0",
-      "bucket": "ca_work",
-      "headline": "RBI mandates centralized digital repository reconciliation for legacy FDI filings on FIRMS",
-      "what_happened": "The RBI issued A.P. (DIR Series) Circular No. 33 directing AD Category-I banks to implement a centralized digital repository for FC-GPR records filed by companies between June 1, 2000, and August 2018.",
-      "why_it_matters": "Corporate clients with historic FDI equity issuances must reconcile pre-FIRMS physical and legacy digital filings. Mismatches will complicate future downstream investment reporting, compounding applications, and share transfers.",
-      "action": "Initiate legacy FDI compliance audits for corporate clients incorporated prior to August 2018 to confirm FC-GPR data integrity on FIRMS.",
-      "priority": 7,
+      "id": "730040c8dc18",
+      "bucket": "india_economy",
+      "headline": "Revised securitisation directions for AIFIs adjust balance-sheet liquidity and wholesale loan transfers",
+      "what_happened": "RBI released the All India Financial Institutions - Securitisation Transactions Amendment Directions, 2026, updating the 2025 regulatory framework.",
+      "why_it_matters": "Altering securitisation criteria for wholesale financial institutions modifies balance-sheet risk weights, minimum retention norms, and secondary asset-backed liquidity across institutional credit.",
+      "action": null,
+      "priority": 6,
       "scores": {
-        "ca": 9,
+        "ca": 7,
         "business": 6,
-        "market": 4,
-        "global": 4
+        "market": 6,
+        "global": 3
       },
       "confidence": "high",
       "is_update": false,
@@ -331,89 +142,222 @@
       "source": {
         "name": "RBI Notifications",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0",
-        "published": "2026-12-31T10:38:41.103155+00:00"
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+        "published": "2027-01-01T10:55:21.826974+00:00"
       },
       "also_reported_by": [
-        "RBI"
+        "RBI Notifications"
       ]
     },
     {
-      "id": "8e915c471a2a",
-      "bucket": "ca_work",
-      "headline": "SEBI formalizes clearing corporation amendments following tightened float deployment rules",
-      "what_happened": "SEBI notified the Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026, putting statutory force behind market infrastructure governance changes.",
-      "why_it_matters": "Following restrictions on clearing corporation fund deployment, this codification formalizes compliance obligations and structural ring-fencing for exchange clearing houses and institutional trading members.",
+      "id": "05e095e6844d",
+      "bucket": "india_economy",
+      "headline": "Moderating inflation trajectory toward 4.5% widens domestic monetary easing window",
+      "what_happened": "Economic forecasts indicate Indian GDP growth moderating to 7% alongside an easing of headline inflation into the 4.5-5% band.",
+      "why_it_matters": "Slowing headline inflation combined with a cooling growth trajectory establishes fundamental room for the RBI to adjust policy rates without compromising price stability.",
       "action": null,
       "priority": 6,
       "scores": {
-        "ca": 7,
-        "business": 5,
-        "market": 6,
-        "global": 2
+        "ca": 3,
+        "business": 6,
+        "market": 7,
+        "global": 5
       },
       "confidence": "high",
-      "is_update": true,
-      "update_note": "Continues yesterday's story.",
+      "is_update": false,
+      "update_note": null,
       "source": {
-        "name": "SEBI",
-        "tier": "primary",
-        "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
-        "published": "2026-12-31T10:38:39.830280+00:00"
+        "name": "BusinessLine",
+        "tier": "paper",
+        "url": "https://www.thehindubusinessline.com/economy/indias-growth-seen-moderating-to-7-in-2027-inflation-may-ease-to-45-5/article71878868.ece",
+        "published": "2027-01-01T03:09:20+00:00"
       },
       "also_reported_by": [
-        "SEBI"
+        "Economic Times · Economy"
       ]
     },
     {
-      "id": "45222562643d",
-      "bucket": "ca_work",
-      "headline": "RBI operationalizes structured customer service interface for cross-border and FX transactions",
-      "what_happened": "In line with its December monetary policy statement, the RBI established a formal, structured customer service interface mechanism across regional Foreign Exchange Department offices.",
-      "why_it_matters": "This provides your corporate clients and AD banks a direct institutional escalation path for chronic cross-border remittance delays, compounding queries, and FEMA regulatory bottlenecks.",
+      "id": "cedaf3cae79e",
+      "bucket": "india_economy",
+      "headline": "Extended duty-free cotton imports through June 30 cushion raw material costs for textile exporters",
+      "what_happened": "The government extended duty-free cotton imports until June 30 to lower input costs across the domestic textile and apparel value chain.",
+      "why_it_matters": "Eliminating customs levies mitigates raw cotton cost spikes, stabilizing operating margins for textile exporters contending with softer overseas demand.",
       "action": null,
-      "priority": 6,
+      "priority": 5,
       "scores": {
-        "ca": 8,
-        "business": 5,
-        "market": 4,
+        "ca": 4,
+        "business": 7,
+        "market": 5,
         "global": 4
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "RBI",
+        "name": "BusinessLine",
+        "tier": "paper",
+        "url": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece",
+        "published": "2026-12-31T16:17:01+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "437befcf5a20",
+      "bucket": "markets",
+      "headline": "SEBI amends FPI framework to update registration standards and capital flow disclosures",
+      "what_happened": "SEBI notified amendments to the Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, updating compliance baselines for foreign participants.",
+      "why_it_matters": "Refinements in FPI operational criteria directly impact registration maintenance, documentation requirements, and flow stability for institutional equity allocations into India.",
+      "action": "Review the amended text for revised investor category definitions or beneficial ownership disclosure operational changes.",
+      "priority": 7,
+      "scores": {
+        "ca": 7,
+        "business": 6,
+        "market": 8,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
         "tier": "primary",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
-        "published": "2026-12-31T10:38:43.921211+00:00"
+        "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html",
+        "published": "2027-01-01T10:55:21.023005+00:00"
       },
       "also_reported_by": []
     },
     {
-      "id": "ef9539f2652b",
-      "bucket": "watchlist",
-      "headline": "Hormuz bypass pipelines cap geopolitical crude disruption risk for net importers like India",
-      "what_happened": "US EIA data shows bypass pipelines across Saudi Arabia, UAE, and Iraq carrying crude to Yanbu and Fujairah have provided vital export routes avoiding the Strait of Hormuz since March 2026.",
-      "why_it_matters": "Physical bypass capacity limits the geopolitical risk premium baked into Brent crude prices during regional friction, shielding India's current account deficit and imported inflation from severe supply-chokepoint shocks.",
+      "id": "55382bce067f",
+      "bucket": "markets",
+      "headline": "Market cap growth despite headline index drop highlights small- and mid-cap valuation expansion",
+      "what_happened": "Total NSE market capitalization climbed 5.9% to ₹501 lakh crore in 2026, even as the benchmark Nifty 50 contracted 3.1%.",
+      "why_it_matters": "This divergence reflects heavy institutional and domestic retail liquidity concentrating in broader-market and non-benchmark equities, sustaining elevated beta dispersion.",
       "action": null,
+      "priority": 5,
+      "scores": {
+        "ca": 2,
+        "business": 5,
+        "market": 7,
+        "global": 2
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Mint · Markets",
+        "tier": "paper",
+        "url": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html",
+        "published": "2027-01-01T05:56:35+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "6f2b8b5e6f65",
+      "bucket": "ca_work",
+      "headline": "FEMA amendment recalibrates corporate trade compliance and settlement operational protocols",
+      "what_happened": "The Reserve Bank of India notified the Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 under Sections 7 and 8.",
+      "why_it_matters": "The changes govern realization, repatriation, and transactional documentation for cross-border goods and services trade, requiring corporate CA audit and reporting updates.",
+      "action": "Audit current export-import trade realization aging schedules and EDPMS/IDPMS reporting protocols against the second amendment rules.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 5,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
+        "published": "2027-01-01T10:55:21.830288+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "9487b18cc861",
+      "bucket": "ca_work",
+      "headline": "SEBI updates ICDR disclosure norms, shifting compliance baselines for corporate primary issuances",
+      "what_happened": "SEBI notified the Issue of Capital and Disclosure Requirements (Second Amendment) Regulations, 2026.",
+      "why_it_matters": "Any modification to ICDR directly shifts primary due diligence checklists, offer document disclosure thresholds, and capital mobilization timelines for issuers and advisors.",
+      "action": "Incorporate the second amendment modifications into capital raising and due diligence advisory templates.",
       "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 5,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+        "published": "2027-01-01T10:55:21.022688+00:00"
+      },
+      "also_reported_by": [
+        "SEBI"
+      ]
+    },
+    {
+      "id": "2292a61aae2c",
+      "bucket": "ca_work",
+      "headline": "RBI mandates stricter cyber resilience frameworks for non-bank payment system operators",
+      "what_happened": "The RBI issued Master Directions on Cyber Resilience and Digital Payment Security Controls specifically applicable to non-bank Payment System Operators (PSOs).",
+      "why_it_matters": "Non-bank fintech and payment entities face tightened IT governance, mandatory periodic system audit requirements, and elevated board-level compliance accountability.",
+      "action": "Ensure non-bank PSO audit clients map internal control environments against the new master directions before the upcoming audit cycle.",
+      "priority": 6,
+      "scores": {
+        "ca": 8,
+        "business": 5,
+        "market": 4,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "RBI Notifications",
+        "tier": "primary",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+        "published": "2027-01-01T10:55:21.830113+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "ae74fc2aa70d",
+      "bucket": "watchlist",
+      "headline": "Fresh Strait of Hormuz disruption elevates geopolitical risk premium on Brent crude and Indian landed oil costs",
+      "what_happened": "A new maritime assault in the Strait of Hormuz left two Indian crew members missing, reigniting transit safety concerns along the critical Middle Eastern shipping corridor.",
+      "why_it_matters": "Any sustained transit risk through Hormuz directly feeds Brent crude spot premiums, worsening India's oil import bill and feeding INR depreciation pressures.",
+      "action": "Monitor crude freight rates and Brent prompt spreads for signs of sustained maritime supply pricing disruptions.",
+      "priority": 7,
       "scores": {
         "ca": 1,
         "business": 6,
-        "market": 7,
+        "market": 8,
         "global": 8
       },
       "confidence": "high",
       "is_update": false,
       "update_note": null,
       "source": {
-        "name": "US EIA (energy)",
-        "tier": "data",
-        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
-        "published": "2026-12-30T14:00:00+00:00"
+        "name": "Economic Times",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/articleshow/137213746.cms",
+        "published": "2027-01-01T01:49:34+00:00"
       },
-      "also_reported_by": []
+      "also_reported_by": [
+        "BusinessLine"
+      ]
     }
   ]
 }
