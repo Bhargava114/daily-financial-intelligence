@@ -1,0 +1,334 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:45:04.106989+05:30",
+  "scoring": "gemini",
+  "stats": {
+    "items": 10,
+    "actions": 5,
+    "candidates": 154,
+    "sources_ok": 22,
+    "sources_failed": 5,
+    "sources_blocked": 12
+  },
+  "five_minutes": [
+    "Direct military conflict between the US and Iran escalates Brent crude supply-disruption risk and threatens Indian landed energy import costs.",
+    "The Centre reduces the windfall profit tax on diesel exports to nil, improving net operating margins for domestic refiners.",
+    "SEBI rolls back its additional disclosure framework, lowering operational friction for foreign portfolio inflows.",
+    "RBI expands acquisition financing norms and eases oversight on large NBFCs as foreign capital flows into the banking sector.",
+    "Exporters face interim tax-remission uncertainty following the December 31 expiry of RoDTEP and RoSCTL while the Commerce Ministry finalises replacement rates."
+  ],
+  "theses": [
+    {
+      "thesis": "Crypto is rising because markets expect a global recession (crypto trading as the recession hedge)",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "US policy decisions under Trump are pushing the US economy toward decline, contrary to the stated growth narrative",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Gold and silver will NOT rise further even in a recession, because they are already at all-time highs",
+      "verdict": "no_signal",
+      "note": ""
+    },
+    {
+      "thesis": "Nifty 29-Sep futures will fall below 23,000 before expiry",
+      "verdict": "no_signal",
+      "note": ""
+    }
+  ],
+  "markets": [],
+  "buckets": [
+    {
+      "id": "must_know",
+      "label": "What you need to know today"
+    },
+    {
+      "id": "global",
+      "label": "Central banks & global macro"
+    },
+    {
+      "id": "india_economy",
+      "label": "India · macro, flows and policy"
+    },
+    {
+      "id": "markets",
+      "label": "Markets · cross-asset context"
+    },
+    {
+      "id": "ca_work",
+      "label": "Tax, audit & compliance"
+    },
+    {
+      "id": "watchlist",
+      "label": "Worth monitoring, not yet urgent"
+    }
+  ],
+  "items": [
+    {
+      "id": "97eccb2ce549",
+      "bucket": "global",
+      "headline": "UK energy price cap jump of 26% threatens renewed cost-push inflation and tightens household real incomes",
+      "what_happened": "Ofgem raised the British household energy price cap by 26%, directly increasing winter power bills despite temporary government offset payments.",
+      "why_it_matters": "Surging domestic utilities will stall the UK disinflation trend through Q1, complicating the Bank of England's rate-cutting trajectory and dampening consumer spending.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 1,
+        "business": 5,
+        "market": 6,
+        "global": 8
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BBC Business",
+        "tier": "wire",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T10:43:50+00:00"
+      },
+      "also_reported_by": [
+        "BBC Business"
+      ]
+    },
+    {
+      "id": "f089245f08fb",
+      "bucket": "india_economy",
+      "headline": "Elimination of diesel windfall levy enhances refining margins and removes fiscal drag on fuel exporters",
+      "what_happened": "The Indian government reduced the special additional excise duty on diesel exports to nil, effective January 1, following prior cuts on petrol and aviation turbine fuel.",
+      "why_it_matters": "Domestic refiners recover full export margin realisation without government clawbacks, improving cash flows for energy majors even as global product cracks remain volatile.",
+      "action": "Adjust earnings estimates and net margin forecasts for domestic refining companies to reflect the nil levy.",
+      "priority": 8,
+      "scores": {
+        "ca": 7,
+        "business": 8,
+        "market": 8,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BusinessLine",
+        "tier": "paper",
+        "url": "https://www.thehindubusinessline.com/economy/after-petrol-and-atf-diesel-to-attract-nil-windfall-gain-levy/article71880434.ece",
+        "published": "2027-01-01T16:01:24+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "3fa503e86a9a",
+      "bucket": "india_economy",
+      "headline": "Relaxed acquisition financing and large-NBFC oversight expand credit capacity across domestic financial institutions",
+      "what_happened": "The Reserve Bank of India expanded acquisition financing limits for corporate buyouts and moderated supervisory stringency for large non-banking financial companies amidst substantial foreign capital inflows.",
+      "why_it_matters": "Higher lending ceilings for corporate M&A unlock balance-sheet deployment for Indian private banks and upper-tier NBFCs, supporting wholesale credit expansion through 2027.",
+      "action": null,
+      "priority": 7,
+      "scores": {
+        "ca": 5,
+        "business": 8,
+        "market": 8,
+        "global": 5
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BusinessLine",
+        "tier": "paper",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/2026-foreign-capital-floods-indian-lenders-liquidity-and-cyber-risks-test-2027/article71880024.ece",
+        "published": "2027-01-01T13:11:26+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "f7e136fbaab9",
+      "bucket": "india_economy",
+      "headline": "Extended cotton import duty waiver protects mill margins against a domestic crop deficit",
+      "what_happened": "The government extended the duty-free import window for raw cotton as domestic mill consumption for the 2026-27 season is projected to outstrip production by over 10.5 million bales.",
+      "why_it_matters": "Eliminates import tariff cost hurdles for spinning and apparel exporters, mitigating input inflation and raw material supply pinches ahead of anticipated bilateral trade agreements.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 6,
+        "business": 7,
+        "market": 6,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "BusinessLine",
+        "tier": "paper",
+        "url": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece",
+        "published": "2027-01-01T11:51:50+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "eb62c39d8119",
+      "bucket": "india_economy",
+      "headline": "Bilateral investment treaty negotiations post-FTA determine capital protection frameworks for European investors",
+      "what_happened": "Following the conclusion of the India-EU Free Trade Agreement, negotiators shifted focus to an independent investment protection pact addressing foreign equity treatment and domestic sector restrictions.",
+      "why_it_matters": "The dispute settlement provisions and bilateral investment treaty terms will dictate long-term foreign direct investment stability and cross-border corporate governance standards between the two economic blocs.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 6,
+        "business": 6,
+        "market": 6,
+        "global": 7
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+        "published": "2027-01-02T07:13:42+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "c4050dc9d893",
+      "bucket": "markets",
+      "headline": "Removal of additional disclosure framework eases compliance burden on foreign institutional portfolio flows",
+      "what_happened": "SEBI withdrew the additional disclosure framework previously mandated for foreign portfolio investors holding concentrated exposures in single corporate groups.",
+      "why_it_matters": "Second straight day of regulatory adjustments to foreign investment rules reduces operational frictions and custody compliance overhead, marginally supporting FPI risk appetite for Indian equities.",
+      "action": "Verify custodian and client compliance checklists to retire defunct reporting workflows for offshore feeder funds.",
+      "priority": 8,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 8,
+        "global": 6
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+        "published": "2027-01-02T10:12:33.375950+00:00"
+      },
+      "also_reported_by": [
+        "Economic Times"
+      ]
+    },
+    {
+      "id": "34903872b6e8",
+      "bucket": "ca_work",
+      "headline": "Expiry of RoDTEP creates short-term tariff remission gap while revised export rates are drafted",
+      "what_happened": "The RoDTEP and RoSCTL export duty refund regimes expired on December 31, 2026, prompting the Commerce and Textile ministries to formulate updated remission schedules and e-scrip trading mechanisms.",
+      "why_it_matters": "Exporters face a transitional documentation gap and temporary working capital friction on embedded duty refunds until the replacement rates and e-scrip procedures are formally notified.",
+      "action": "Advise export clients to track unrecovered duty accumulations in transit accounts pending retrospective notification of new RoDTEP rates.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 7,
+        "market": 5,
+        "global": 4
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "Economic Times · Economy",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/commerce-dept-textile-ministry-understood-to-be-working-on-new-rodtep-framework-for-exporters-sources/articleshow/137228357.cms",
+        "published": "2027-01-01T15:33:53+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine"
+      ]
+    },
+    {
+      "id": "9487b18cc861",
+      "bucket": "ca_work",
+      "headline": "Second ICDR amendment recalibrates primary capital-raising protocols and issuer disclosure thresholds",
+      "what_happened": "SEBI notified the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026.",
+      "why_it_matters": "Second straight day of updates to primary issuance baselines adjusts offer document disclosures and compliance lead-times for companies preparing initial and rights offerings.",
+      "action": "Review the Gazette notification text to align ongoing IPO and rights issue due diligence checklists with the Second Amendment changes.",
+      "priority": 7,
+      "scores": {
+        "ca": 8,
+        "business": 6,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+        "published": "2027-01-02T10:12:33.376299+00:00"
+      },
+      "also_reported_by": [
+        "SEBI"
+      ]
+    },
+    {
+      "id": "8e915c471a2a",
+      "bucket": "ca_work",
+      "headline": "Amended SECC regulations tighten governance structures and capital requirements for clearing corporations",
+      "what_happened": "SEBI notified the Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026.",
+      "why_it_matters": "Modifies regulatory architecture, risk management reserves, and institutional compliance standards for domestic trading venues and central counterparty clearers.",
+      "action": null,
+      "priority": 6,
+      "scores": {
+        "ca": 7,
+        "business": 5,
+        "market": 6,
+        "global": 3
+      },
+      "confidence": "high",
+      "is_update": false,
+      "update_note": null,
+      "source": {
+        "name": "SEBI",
+        "tier": "primary",
+        "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+        "published": "2027-01-02T10:12:33.376349+00:00"
+      },
+      "also_reported_by": []
+    },
+    {
+      "id": "2cce7fc1df2e",
+      "bucket": "watchlist",
+      "headline": "Direct US-Iran military escalation threatens supply routes and risks a sharp crude price spike for net importers",
+      "what_happened": "The US conducted heavy air strikes inside Iran, triggering immediate retaliatory military operations from Tehran and severe regional flight disruptions across West Asia.",
+      "why_it_matters": "Second straight day of escalating Middle Eastern conflict severely magnifies the risk premium on Brent crude; sustained higher oil prices would widen India's trade deficit, pressure the rupee, and restrict the RBI's room to loosen monetary policy.",
+      "action": "Check upstream and downstream exposure limits and review sensitivity models for Brent breaking higher.",
+      "priority": 9,
+      "scores": {
+        "ca": 1,
+        "business": 8,
+        "market": 9,
+        "global": 10
+      },
+      "confidence": "high",
+      "is_update": true,
+      "update_note": "Continues yesterday's story.",
+      "source": {
+        "name": "Economic Times",
+        "tier": "paper",
+        "url": "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms",
+        "published": "2027-01-02T00:42:19+00:00"
+      },
+      "also_reported_by": [
+        "BusinessLine",
+        "Economic Times"
+      ]
+    }
+  ]
+}
