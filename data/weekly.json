@@ -1,40 +1,39 @@
 {
   "kind": "weekly",
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T16:09:01.147401+05:30",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T16:21:13.461294+05:30",
   "scoring": "gemini",
   "days_covered": 7,
-  "title": "US yields anchor above 5% as domestic money market liquidity tightens",
+  "title": "Middle East Crude Risks, Domestic Growth Deceleration, and Tightening Financial Regulations",
   "changed": [
-    "US macroeconomic strength anchored global yield floors higher this week. US Q3 GDP growth accelerated to 4.3% alongside November personal income growth of 0.3%, maintaining the 10-year US Treasury yield above 5%. While a six-month US-China trade truce extension temporarily reduced tariff risk premia, expanding US chip export controls and Micron's soft outlook highlighted growing cracks in the global AI hardware trade. This combination of strong US macro prints and elevated Treasury yields preserved the dollar yield advantage and sustained foreign capital outflow pressure across emerging market equities.",
-    "Central bank actions elsewhere reinforced a tight macroprudential stance without immediate interest rate adjustments. The ECB signaled sustained policy restraint and updated macroprudential frameworks to push for higher European bank capital buffers, matching the Fed's decision to maintain elevated capital requirements for large banks through 2027. The BoJ stuck to its gradual normalization path, issuing its Q1 2027 bond-buying schedule while modest Japanese CPI growth kept immediate yield curve shifts on hold.",
-    "Domestic funding conditions tightened as banking system money market rates held near 6.03%. The RBI rejected longer short-term T-bill bids at 6.11% to cap short-end sovereign borrowing costs, even as bank participation in overnight VRR auctions remained muted. Despite short-term liquidity friction, institutional demand fully absorbed a ₹33,000 crore sovereign bond auction, keeping 10-year G-sec yields steady ahead of an upcoming ₹24,800 crore state government bond issuance.",
-    "Indian equities faced pressure from both global technology supply shifts and domestic financial heavyweights. US export curbs on Japanese chip-making equipment threatened supply chains for Indian IT exporters, accelerating FII capital reallocation out of Indian large caps toward North Asian semiconductor hardware markets. Domestically, a Bank Nifty breach of its 20-DMA signaled technical fatigue among large lenders facing elevated short-term funding costs.",
-    "For your accounting and audit practice, financial regulators executed a broad sweep of operational rules. SEBI mandated a uniform advertising code across all regulated entities, restricted clearing corporation treasury fund deployment, and issued warnings on unregulated fractional property schemes that accelerate a shift toward registered SM REITs. Concurrently, the RBI updated asset reconstruction company directions twice within the week, altering statutory audit mechanics and bad-debt resolution provisioning."
+    "Direct US-Iran military escalation and friction in the Strait of Hormuz added a geopolitical risk premium to Brent crude, though physical bypass pipelines limited immediate supply disruptions. Global supply chains faced further friction as the US introduced 15% copper tariffs and expanded auto tariffs to Canada, while a 26% energy price cap increase in the UK renewed European cost-push inflation concerns. Meanwhile, Bank of Japan minutes confirmed an ultra-easy policy stance, preserving yen-funded carry-trade dynamics.",
+    "Domestic economic data diverged from upbeat full-year GDP projections. November industrial output growth decelerated to 2.8%, and October services growth slowed to 9.9%, even as headline inflation moderated toward 4.5%. Domestic money market liquidity remained tightly managed, evidenced by two consecutive days of undersubscribed VRR auctions and 1-year T-bill yields holding near 6.72%. Heavy state debt issuance of ₹24,800 crore pushed SDL cut-off yields up to 8.08%, widening spreads over central G-secs as faster fiscal deficit exhaustion heightened Q4 borrowing concerns.",
+    "In asset markets, gold declined 36% from record highs under persistent global interest rate expectations. Domestic equities saw small- and mid-cap market capitalizations expand despite drops in headline benchmark indices. In banking, Yes Bank shares fell 6% following board approval of SMBC's ₹53,180 crore buyout due to equity dilution, while updated regulatory frameworks relaxed acquisition financing limits for commercial banks and upper-tier NBFCs.",
+    "For your audit and advisory practice, the Ministry of Corporate Affairs extended financial statement filing deadlines to January 31. However, regulatory compliance demands expanded: SEBI finalized structural fund deployment limits for clearing corporations, implemented an advertisement code for online bond platforms, and updated ICDR primary issuance disclosure standards twice. Simultaneously, the RBI mandated legacy FDI reconciliation on the FIRMS portal, issued dual FEMA trade compliance circulars for Authorised Persons, and tightened cyber resilience mandates for non-bank payment operators."
   ],
   "threads": [
     {
-      "name": "US Treasury yield floor above 5%",
-      "note": "Sustained by 4.3% US Q3 GDP growth and 0.3% personal income expansion. Broken if US economic growth decelerates significantly below trend."
+      "name": "State Debt Supply and Sovereign Yields",
+      "note": "Cut-offs reaching 8.08% on ₹24,800 crore of state paper and sticky 1-year T-bill yields at 6.72% reflect elevated short-end borrowing costs. Faster central deficit exhaustion maintains supply pressure on the G-sec curve into Q4."
     },
     {
-      "name": "Domestic short-term money market deficit",
-      "note": "Call money rates anchored near 6.03% despite RBI liquidity operations. Confirmed if upcoming ₹23,000 crore T-bill cut-offs clear above 6.11%."
+      "name": "Crude Volatility and Geopolitical Escalation",
+      "note": "US-Iran military friction elevates Brent crude risk premiums and threatens Indian landed oil costs. Active Hormuz bypass pipelines limit physical supply bottlenecks unless regional conflict expands."
     },
     {
-      "name": "SEBI crackdown on fractional real estate",
-      "note": "Repeated regulatory warnings force syndicators into regulated SM REIT structures. Confirmed by increased formal SM REIT filings; broken by enforcement delays."
+      "name": "Domestic Industrial and Services Slowdown",
+      "note": "November industrial production falling to 2.8% alongside slowing services growth challenges aggressive FY27 GDP projections. Moderating headline inflation toward 4.5% expands the window for domestic rate cuts if weakness persists."
     },
     {
-      "name": "Bank Nifty technical fatigue",
-      "note": "Breached 20-DMA as compressed money market spreads limit net interest margin expansion. Confirmed by sustained relative underperformance against Nifty 50."
+      "name": "Market Infrastructure and Trade Compliance",
+      "note": "Tightened SEBI float restrictions for clearing corporations and RBI requirements for legacy FIRMS FDI reconciliations increase client compliance workloads. Expiry of RoDTEP creates temporary working capital friction for exporters pending replacement rates."
     }
   ],
   "next_week": [
-    "Cut-off yields and institutional demand at the ₹23,000 crore Treasury bill auction",
-    "Market absorption of the announced ₹24,800 crore state government bond (SDL) issuance",
-    "Corporate implementation of SEBI's unified advertising compliance code",
-    "Progress on GST amendment bills introduced to simplify corporate filing and disputes",
-    "Uptake of the RBI's new FCNR(B) deposit swap facility by commercial banks"
+    "Monitor upcoming FOMC minutes for signals on terminal rate expectations and global dollar liquidity.",
+    "Track institutional absorption of primary G-sec supply following state debt cut-offs reaching 8.08%.",
+    "Initiate corporate client reconciliations for legacy pre-FIRMS FDI filings ahead of RBI enforcement.",
+    "Manage working capital requirements for export clients navigating the RoDTEP tariff remission gap.",
+    "Assess margin impacts on textile exporters following the duty-free cotton import extension through June 30."
   ]
 }
